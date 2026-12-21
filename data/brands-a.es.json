@@ -1,0 +1,5888 @@
+{
+ "brands": [
+  {
+   "id": "biobizz",
+   "name": "Biobizz",
+   "method": "organico",
+   "intro": "Línea orgánica holandesa para tierra y coco: nutrición base Bio-Grow y Bio-Bloom, booster Top-Max y estimulantes (Root-Juice, Bio-Heaven, Acti-Vera, Alg-A-Mic, Microbes). Programa oficial 2026 con dos variantes según el sustrato: Light-Mix/Coco-Mix (ligero) y All-Mix (ya fertilizado). pH recomendado 6,2-6,5; semana 9 solo agua, semana 10 cosecha.",
+   "products": [
+    {
+     "name": "Root-Juice",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante radicular: 4 ml/L en propagación y crecimiento vegetativo, 2 ml/L en las semanas 1-2 de floración; después se interrumpe."
+    },
+    {
+     "name": "Bio-Grow",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "4-3-6",
+     "tips": "Fertilizante base de crecimiento y floración, en cada riego según el programa. Como alternativa a Fish-Mix (no juntos)."
+    },
+    {
+     "name": "Fish-Mix",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Alternativa a Bio-Grow con las mismas dosis del programa 2026. También foliar 1-3 veces por semana hasta la 2.ª semana de floración: 1-2 ml/L si se usa solo o con otro foliar, máx. 1 ml/L si se combina con Alg-A-Mic y Acti-Vera."
+    },
+    {
+     "name": "Bio-Bloom",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "2-7-4",
+     "tips": "Fertilizante base de floración, en cada riego desde la 1.ª semana de floración según el programa."
+    },
+    {
+     "name": "Top-Max",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster de floración: se añade a Bio-Bloom según el programa, de 1 ml/L en Floración 1 hasta 4 ml/L."
+    },
+    {
+     "name": "Bio-Heaven",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster energético a base de aminoácidos: presente en todas las fases del programa 2026 (2-5 ml/L), se reduce al final de la floración."
+    },
+    {
+     "name": "Acti-Vera",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Activador botánico (aloe vera): presente en todas las fases del programa 2026 (1-5 ml/L). También foliar hasta la 2.ª semana de floración: 1-2 ml/L, máx. 1 ml/L si se combina con Alg-A-Mic y Fish-Mix."
+    },
+    {
+     "name": "Alg-A-Mic",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Extracto de algas para vitalidad y recuperación del estrés: solo en el programa Light-Mix/Coco-Mix, desde el crecimiento vegetativo (2-4 ml/L). También foliar hasta la 2.ª semana de floración: 1-2 ml/L, máx. 1 ml/L si se combina con Acti-Vera y Fish-Mix."
+    },
+    {
+     "name": "Microbes",
+     "group": "Microbios",
+     "application": "Agua · g/L",
+     "doseBasis": "water_g_l",
+     "tips": "Inóculo microbiano en polvo: 0,4 g/L en propagación, crecimiento vegetativo y Floración 3-5; 0,2 g/L en las demás semanas de floración, según el programa 2026."
+    },
+    {
+     "name": "Calmag",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Calcio y magnesio para agua blanda u ósmosis, o para corregir carencias. Dosis de prevención en sustrato: 0,3 ml/L semanas 1-6, 0,5 ml/L semanas 6-8, 0,8 ml/L semanas 8-10; corrección de carencia: 0,3-0,8 / 0,5-0,8 / 0,8-1,2 ml/L en los mismos periodos. En hidro/coco: prevención 0,5 / 1 / 1 ml/L. Se añade al agua antes que los demás productos."
+    },
+    {
+     "name": "Bio-Up",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Regulador para subir el pH de la solución. Dosis según la etiqueta: el programa 2026 lo indica sin dosis semanal."
+    },
+    {
+     "name": "Bio-Down",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Regulador para bajar el pH con agua dura. Dosis según la etiqueta: el programa 2026 lo indica sin dosis semanal."
+    },
+    {
+     "name": "Light-Mix",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Sustrato ligero poco fertilizado: usar el programa Light-Mix/Coco-Mix."
+    },
+    {
+     "name": "All-Mix",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Sustrato ya fertilizado: usar el programa All-Mix, con dosis de Bio-Grow reducidas."
+    },
+    {
+     "name": "Coco-Mix",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Sustrato de coco: usar el programa Light-Mix/Coco-Mix."
+    },
+    {
+     "name": "Pre-Mix",
+     "group": "Sustrato",
+     "application": "Mezclado en el sustrato",
+     "doseBasis": "mix_in",
+     "tips": "Fertilizante seco para mezclar con el sustrato y potenciarlo. Dosis según la etiqueta: no está en el programa semanal 2026."
+    },
+    {
+     "name": "Worm-Humus",
+     "group": "Sustrato",
+     "application": "Mezclado en el sustrato",
+     "doseBasis": "mix_in",
+     "tips": "Humus de lombriz para mezclar con el sustrato. Dosis según la etiqueta: no está en el programa semanal 2026."
+    }
+   ],
+   "variants": [
+    {
+     "id": "light-mix",
+     "name": "Light-Mix / Coco-Mix",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial Biobizz 2026 para Light-Mix y Coco-Mix: dosis en ml/L de agua (Microbes en g/L), pH 6,2-6,5, semana 9 solo agua y semana 10 cosecha.",
+     "notes": [
+      "Correspondencia declarada: el programa oficial tiene dos columnas de crecimiento (Propagación y Crecimiento); aquí Crecimiento 1 = Propagación, Crecimiento 2-4 = columna Crecimiento repetida.",
+      "Fish-Mix es la alternativa oficial a Bio-Grow con las mismas dosis: usar solo uno.",
+      "Calmag: dosis opcionales solo con agua blanda/ósmosis o carencias; la correspondencia con las semanas del ciclo está declarada (semanas 1-6 → Crecimiento 1-Floración 2; 6-8 → Floración 3-4; 8-10 → Floración 5-8).",
+      "Fin del ciclo: semana 9 solo agua, semana 10 cosecha (programa oficial)."
+     ],
+     "rows": [
+      {
+       "product": "Root-Juice",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Microbes",
+       "group": "Microbios",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.2,
+        0.2,
+        0.4,
+        0.4,
+        0.4,
+        0.2,
+        0.2,
+        0.2
+       ],
+       "end": null
+      },
+      {
+       "product": "Bio-Grow",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        1
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Fish-Mix",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        1
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Bio-Bloom",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        3
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Top-Max",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        1
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Bio-Heaven",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        3,
+        3,
+        2
+       ],
+       "end": null
+      },
+      {
+       "product": "Acti-Vera",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        3,
+        3,
+        2,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Alg-A-Mic",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        3,
+        2
+       ],
+       "end": null
+      },
+      {
+       "product": "Calmag",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        }
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "all-mix",
+     "name": "All-Mix",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial Biobizz 2026 para All-Mix (sustrato ya fertilizado): dosis en ml/L de agua (Microbes en g/L), pH 6,2-6,5, semana 9 solo agua y semana 10 cosecha. Sin Alg-A-Mic en esta variante.",
+     "notes": [
+      "Correspondencia declarada: Crecimiento 1 = Propagación oficial, Crecimiento 2-4 = columna Crecimiento repetida.",
+      "Fish-Mix es la alternativa oficial a Bio-Grow con las mismas dosis: usar solo uno.",
+      "Alg-A-Mic no aparece en el programa All-Mix 2026.",
+      "Calmag: dosis opcionales solo con agua blanda/ósmosis o carencias; correspondencia con las semanas del ciclo declarada como en la variante Light-Mix.",
+      "Fin del ciclo: semana 9 solo agua, semana 10 cosecha (programa oficial)."
+     ],
+     "rows": [
+      {
+       "product": "Root-Juice",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Microbes",
+       "group": "Microbios",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.2,
+        0.2,
+        0.4,
+        0.4,
+        0.4,
+        0.2,
+        0.2,
+        0.2
+       ],
+       "end": null
+      },
+      {
+       "product": "Bio-Grow",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Fish-Mix",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Bio-Bloom",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Top-Max",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Bio-Heaven",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        4,
+        4,
+        3
+       ],
+       "end": null
+      },
+      {
+       "product": "Acti-Vera",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        3,
+        3,
+        2,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Calmag",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.3,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        },
+        {
+         "v": 0.8,
+         "opt": true
+        }
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Cómo leer el programa",
+     "text": "Todas las dosis son por litro de agua, Microbes en gramos por litro. Con Light-Mix o Coco-Mix la planta depende casi solo de los líquidos; con All-Mix el sustrato ya está fertilizado y Bio-Grow se mantiene bajo (2 ml/L) durante casi toda la floración."
+    },
+    {
+     "title": "pH y EC",
+     "text": "pH objetivo 6,2-6,5. El programa 2026 no indica valores de EC: con lo orgánico se observa la planta. Agua dura: Bio-Down; pH por subir: Bio-Up; agua blanda u ósmosis: Calmag."
+    },
+    {
+     "title": "Reglas de parada",
+     "text": "Root-Juice se detiene después de la 2.ª semana de floración. Los foliares (Alg-A-Mic, Acti-Vera, Fish-Mix) se detienen en la 2.ª semana de floración. Semana 9 solo agua, semana 10 cosecha."
+    }
+   ],
+   "sourceNote": "Programa oficial Biobizz 2026 (biobizz.com) — traducción al español"
+  },
+  {
+   "id": "ecothrive",
+   "name": "Ecothrive",
+   "method": "living-soil",
+   "intro": "Marca británica para living soil y coco: nutrición en top-dress (Soil Food Grow/Bloom, Charge), microbios Biosys, extractos líquidos Flourish y Trace, declorador Neutralise. Dos sistemas oficiales distintos: Living Soil en macetas grandes (programa del generador oficial para macetas de 56 L) y Coco con base A&B de otra marca (programa oficial para macetas de 15 L, 3 semanas de crecimiento + 9 de floración).",
+   "products": [
+    {
+     "name": "Soil Food Grow",
+     "group": "Top-dress",
+     "application": "Top-dress · g/maceta",
+     "doseBasis": "pot_g",
+     "tips": "Top-dress de crecimiento: 1-2 g por litro de sustrato en los primeros 15 cm, incorporado en los primeros 2-4 cm y regado. Al final del crecimiento vegetativo/inicio de la transición; una segunda dosis al inicio de la floración solo si las flores aún no se han formado, después se pasa a Bloom. Para maceta de 56 L el generador oficial indica 25 g (parte baja del intervalo)."
+    },
+    {
+     "name": "Soil Food Bloom",
+     "group": "Top-dress",
+     "application": "Top-dress · g/maceta",
+     "doseBasis": "pot_g",
+     "tips": "Top-dress de floración: 1-2 g por litro de sustrato en los primeros 15 cm, a la formación de las flores; posible segunda dosis 2-3 semanas después. Ningún top-dress en las últimas 4-5 semanas antes de la cosecha. Para maceta de 56 L el generador oficial indica 25 g en Floración 4 como dosis única."
+    },
+    {
+     "name": "Soil Food Re-Gen",
+     "group": "Top-dress",
+     "application": "Top-dress · g/maceta",
+     "doseBasis": "pot_g",
+     "tips": "Regeneración del living soil después de la cosecha, antes de replantar: 2-4 g/L mezclado (macetas hasta 25 L: vaciar y volver a mezclar todo; macetas grandes/camas: trabajar en los primeros 20-25 cm). 2 g/L si la planta se ha desvanecido poco, 4 g/L si las hojas grandes se han amarilleado mucho. Para maceta de 56 L el generador indica 80 g al final del ciclo."
+    },
+    {
+     "name": "Charge",
+     "group": "Top-dress",
+     "application": "Top-dress · g/maceta",
+     "doseBasis": "pot_g",
+     "tips": "Frass de insecto (enmienda orgánica). Mezclado en el sustrato: tierra plántulas 1-2 g/L, tierra plantas adultas 3-4 g/L, coco plántulas 2-3 g/L, coco adultas 4-6 g/L. Top-dress cada 2-4 semanas: 3-6 g para macetas 15-20 L, 9-18 g para macetas 50-60 L, 50-100 g/m² en las camas. Última aplicación 5 semanas antes de la cosecha."
+    },
+    {
+     "name": "Biosys",
+     "group": "Microbios",
+     "application": "Agua · g/L",
+     "doseBasis": "water_g_l",
+     "tips": "Té microbiano instantáneo (bacterias, micorrizas, Trichoderma): 1 g/L en propagación, trasplante y estrés (posible segunda dosis después de 5 días); 0,5 g/L para plantas establecidas cada 1-2 semanas; 0,25 g/L en hidro con recirculación en cada cambio de depósito. Usar agua declorada (Neutralise), solución dentro de 24 horas, EC no superior a 1,5 mS/cm con los nutrientes."
+    },
+    {
+     "name": "Flourish",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Extracto de algas purificado. En solución (método usado en esta app): 0,5 ml/L de Crecimiento 1 a Floración 2, 0,25 ml/L de Floración 3 a Floración 6 (Living Soil) / Floración 8 (Coco). Alternativa foliar oficial 10 ml/L cada 10-14 días hasta la formación de las flores: elegir un solo método, nunca ambos."
+    },
+    {
+     "name": "Trace",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Micronutrientes quelatados. Living Soil: 0,25 ml/L en Crecimiento 1-2, 0,5 ml/L de Crecimiento 3 a Floración 6. Coco: opcional cuando la solución base es débil (EC 1,2 o inferior) a 0,25 ml/L. Alternativa foliar oficial 10 ml/L: elegir un solo método."
+    },
+    {
+     "name": "Neutralise",
+     "group": "Otros",
+     "application": "Agua · gotas/L",
+     "doseBasis": "drops_l",
+     "tips": "Declorador para agua del grifo: 1 gota/L (o 1 ml por 20 L) en cada riego, antes que los demás productos. Con agua de ósmosis se puede omitir. Protege los microbios de Biosys y los extractos."
+    },
+    {
+     "name": "Living Soil",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Living soil listo (coco, humus, biochar precargado): mínimo 20 L por planta, ideal 45-60 L. Riego aprox. 5% del volumen de la maceta, subiendo hacia 10%."
+    },
+    {
+     "name": "Coco Coir",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Coco Ecothrive: compatible con cualquier fertilizante líquido específico para coco; el programa Coco oficial añade Biosys, Charge, Flourish y Trace a la base A&B elegida."
+    },
+    {
+     "name": "Bio-Blend",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Extracto de compost líquido (dosis oficiales de referencia 25-50 ml/L en crecimiento, 50-100 ml/L en floración). Excluido del programa: la página oficial declara la no disponibilidad fuera del Reino Unido por restricciones a la importación en Europa; para Italia no se puede comprar."
+    }
+   ],
+   "variants": [
+    {
+     "id": "living-soil",
+     "name": "Living Soil (vasi 56 L)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Generador oficial Ecothrive Living Soil para macetas de 56 L, 4 semanas de crecimiento + 8 de floración, intensidad moderada: Soil Food Grow 25 g/maceta en Crecimiento 4 y Floración 2, Soil Food Bloom 25 g/maceta en Floración 4, Re-Gen 80 g/maceta al final del ciclo; líquidos Biosys, Flourish y Trace en solución.",
+     "notes": [
+      "Dosis top-dress para maceta de 56 L: la regla oficial es 1-2 g por litro de los primeros 15 cm de sustrato; 25 g es el valor moderado del generador (parte baja: con diámetro aprox. 44-45 cm el intervalo es 23-47 g). Para la dosis exacta hacen falta el diámetro y los litros reales de la maceta.",
+      "Segundo Soil Food Grow en Floración 2: solo si las flores aún no se han formado (ficha de producto); en caso contrario se pasa a Bloom.",
+      "Soil Food Bloom: dosis única en Floración 4 según el generador; la ficha de producto lo sitúa a la formación de las flores con posible segunda dosis 2-3 semanas después, pero ningún top-dress en las últimas 4-5 semanas antes de la cosecha: con fin de Floración 8, Floración 4 es la última fecha útil y no hay que añadir una segunda dosis.",
+      "Biosys, dos ritmos oficiales declarados: aquí el ritmo alternado del generador (C1 1 g/L, después 0,5 g/L en C2, C3, F1, F3, F5, F6); el PDF oficial para macetas 56 L es más intensivo (C2 = 1 g/L, después 0,5 g/L cada semana hasta F7); la ficha de producto indica 1 g/L al trasplante y después 0,5 g/L cada 1-2 semanas.",
+      "Flourish y Trace solo en solución, sin filas foliares (elección declarada): la alternativa foliar oficial es 10 ml/L cada 10-14 días hasta la formación de las flores, que no se suma al método en agua.",
+      "Bio-Blend excluido de las filas: no se envía a Europa (página oficial Ecothrive).",
+      "Charge y Neutralise son complementarios declarados, fuera del generador: Charge 9-18 g/maceta de 50-60 L cada 2-4 semanas, última aplicación 5 semanas antes de la cosecha (aquí Crecimiento 1 y Floración 3); Neutralise 1 gota/L solo con agua del grifo.",
+      "Fin del ciclo: Re-Gen 80 g/maceta después de la cosecha, antes de replantar."
+     ],
+     "rows": [
+      {
+       "product": "Soil Food Grow",
+       "group": "Top-dress",
+       "application": "Top-dress · g/maceta",
+       "doseBasis": "pot_g",
+       "weeks": [
+        null,
+        null,
+        null,
+        25,
+        null,
+        {
+         "v": 25,
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "basisLiters": 56
+      },
+      {
+       "product": "Soil Food Bloom",
+       "group": "Top-dress",
+       "application": "Top-dress · g/maceta",
+       "doseBasis": "pot_g",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        25,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "basisLiters": 56
+      },
+      {
+       "product": "Soil Food Re-Gen",
+       "group": "Top-dress",
+       "application": "Top-dress · g/maceta",
+       "doseBasis": "pot_g",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": 80,
+       "basisLiters": 56
+      },
+      {
+       "product": "Biosys",
+       "group": "Microbios",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        1,
+        0.5,
+        0.5,
+        null,
+        0.5,
+        null,
+        0.5,
+        null,
+        0.5,
+        0.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Flourish",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Trace",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Charge",
+       "group": "Top-dress",
+       "application": "Top-dress · g/maceta",
+       "doseBasis": "pot_g",
+       "weeks": [
+        [
+         9,
+         18
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+         9,
+         18
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "basisLiters": 56,
+       "reminder": false,
+       "rangePerBasis": [
+        9,
+        18
+       ]
+      },
+      {
+       "product": "Neutralise",
+       "group": "Otros",
+       "application": "Agua · gotas/L",
+       "doseBasis": "drops_l",
+       "weeks": [
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        }
+       ],
+       "end": null,
+       "reminder": false
+      }
+     ]
+    },
+    {
+     "id": "coco",
+     "name": "Coco (vasi 15 L)",
+     "vegWeeks": 3,
+     "flowerWeeks": 9,
+     "configSummary": "Programa oficial Ecothrive Coco para macetas de 15 L: 3 semanas de crecimiento + 9 de floración. La base es un fertilizante coco A&B de otra marca dosificado según su etiqueta; Ecothrive añade Charge, Biosys, Flourish, Trace (opcional) y Neutralise.",
+     "notes": [
+      "La base A&B para coco debe dosificarse según el programa de su fabricante durante todo el ciclo: Ecothrive no produce la base de este programa.",
+      "Charge: top-dress 3-6 g por maceta de 15 L en Crecimiento 3, Floración 2 y Floración 4; para otras dimensiones valen las dosis de la ficha de producto.",
+      "Biosys: 1 g/L en Crecimiento 1-2, después 0,5 g/L de Crecimiento 3 a Floración 7; parada en Floración 8-9.",
+      "Flourish en solución: 0,5 ml/L de Crecimiento 1 a Floración 2, 0,25 ml/L de Floración 3 a Floración 8; alternativa foliar oficial 10 ml/L hasta Floración 2, nunca los dos métodos juntos.",
+      "Trace no tiene una fila en el programa coco oficial: es opcional a 0,25 ml/L cuando la solución base es débil (EC 1,2 o inferior).",
+      "Neutralise: 1 gota/L en cada riego solo con agua del grifo; con ósmosis se omite.",
+      "Floración 9: Biosys y Flourish detenidos; quedan solo la base A&B y el posible Neutralise."
+     ],
+     "rows": [
+      {
+       "product": "Charge",
+       "group": "Top-dress",
+       "application": "Top-dress · g/maceta",
+       "doseBasis": "pot_g",
+       "weeks": [
+        null,
+        null,
+        [
+         3,
+         6
+        ],
+        null,
+        [
+         3,
+         6
+        ],
+        null,
+        [
+         3,
+         6
+        ],
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "basisLiters": 15
+      },
+      {
+       "product": "Biosys",
+       "group": "Microbios",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        1,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Flourish",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Trace",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Neutralise",
+       "group": "Otros",
+       "application": "Agua · gotas/L",
+       "doseBasis": "drops_l",
+       "weeks": [
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        },
+        {
+         "v": 1,
+         "opt": true
+        }
+       ],
+       "end": null,
+       "reminder": false
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Living soil: cómo funciona",
+     "text": "El sustrato ya está cargado: la planta se nutre del suelo y de los top-dress Soil Food. Macetas grandes (mínimo 20 L, ideal 45-60 L), riego aprox. 5% del volumen de la maceta subiendo hacia 10%. Los top-dress se calculan sobre los primeros 15 cm de sustrato (1-2 g/L), no sobre toda la maceta."
+    },
+    {
+     "title": "Reglas de parada",
+     "text": "Ningún top-dress Soil Food en las últimas 4-5 semanas antes de la cosecha; última aplicación de Charge 5 semanas antes de la cosecha. Flourish y Trace en solución se detienen después de Floración 6 en Living Soil; en Coco Biosys se detiene después de Floración 7 y Flourish después de Floración 8."
+    },
+    {
+     "title": "Agua y microbios",
+     "text": "Con agua del grifo usar siempre Neutralise (1 gota/L) antes de Biosys: el cloro y las cloraminas dañan los microbios. Biosys debe usarse dentro de 24 horas desde la preparación."
+    }
+   ],
+   "sourceNote": "Fichas de producto y programas oficiales Ecothrive (ecothrive.co.uk) y generador Living Soil — traducción al español"
+  },
+  {
+   "id": "biotabs",
+   "name": "BioTabs",
+   "method": "organico",
+   "intro": "Sistema orgánico holandés de liberación lenta: pastillas BioTabs en el sustrato (duración 10-12 semanas), Startrex mezclado, Mycotrex y Bactrex para la biología del suelo, Orgatrex líquido y Bio PK 5-8 en floración. Se riega casi solo con agua declorada: no se nutre la planta, se nutre el suelo. Solo tierra y coco, no hidroponía. Dos estrategias oficiales: Classic y Just Add Water.",
+   "products": [
+    {
+     "name": "BioTabs",
+     "group": "Base",
+     "application": "Pastillas por maceta",
+     "doseBasis": "tablets_pot",
+     "npk": "12-8-8",
+     "tips": "Pastillas de liberación lenta para insertar a 5-10 cm de profundidad en la maceta final, duración 10-12 semanas. Dosis por volumen: hasta 5 L = 1 pastilla; 10-15 L = 2; 20-25 L = 3; 30-45 L = 4; 50 L = 5; más de 50 L: 1 pastilla cada 10 L (redondeo no declarado por el fabricante: para 56 L no se especifica un número). +1 pastilla en Crecimiento 3 solo con crecimiento vegetativo largo; para floraciones muy largas o madres, +1 desde la semana 9. Nota: el programa gráfico oficial indica 30-35 L para 4 pastillas, la página de producto actual 30-45 L: aquí vale la página actual."
+    },
+    {
+     "name": "Startrex",
+     "group": "Sustrato",
+     "application": "Mezclado · g/L de sustrato",
+     "doseBasis": "substrate_g_l",
+     "tips": "Enmienda orgánica para mezclar con el sustrato: 50 g por 10 L (5 g/L), tanto en la maceta de pregrow como al trasplante a la maceta final."
+    },
+    {
+     "name": "Mycotrex",
+     "group": "Microbios",
+     "application": "Hoyo de trasplante · g/planta",
+     "doseBasis": "pot_g",
+     "tips": "Micorrizas en polvo: 5 g por planta en el hoyo al trasplante a la maceta final (1 g en la maceta de pregrow). Una sola aplicación."
+    },
+    {
+     "name": "Bactrex",
+     "group": "Microbios",
+     "application": "Agua · g/L",
+     "doseBasis": "water_g_l",
+     "tips": "Bacterias beneficiosas y Trichoderma: 0,5 g/L en la maceta de pregrow; 1 g/L en el primer riego de la maceta final junto con Orgatrex 10 ml/L; 1 g/L en Floración 3 junto con Orgatrex 20 ml/L (Classic). Usar la solución dentro de 6 horas."
+    },
+    {
+     "name": "Orgatrex",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "1,6-0-4,2",
+     "tips": "Líquido orgánico de crecimiento: 5 ml/L en la maceta de pregrow; 10 ml/L en el primer riego de la maceta final con Bactrex 1 g/L; 20 ml/L en Floración 3 con Bactrex 1 g/L (Classic). Fuera de la estrategia Classic, uso regular: 2 ml/L en cada riego. Obligatorio (5 ml/L) en el té de compost PK Booster."
+    },
+    {
+     "name": "Bio PK 5-8",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "2-5-8",
+     "tips": "Booster orgánico de floración, protocolo actual: 10 ml/L una sola vez en Floración 2, 4 y 6. Parada de los boosters 2 semanas antes de la cosecha. Aplicar a mano (con AutoPot: apagar 24 horas antes y después). Los métodos A (1-3 ml/L en cada riego desde Floración 2 hasta 1 semana antes de la cosecha) y B (10 ml por planta, Floración 2-6) son de la ficha anterior: legacy, no programa principal."
+    },
+    {
+     "name": "PK Booster Compost Tea",
+     "group": "Estimulantes",
+     "application": "Té · g/L",
+     "doseBasis": "water_g_l",
+     "tips": "Té de compost opcional en Floración 1, 3 y 5 (Classic): 15 g/L con Orgatrex 5 ml/L obligatorio, 0,5 L de té por planta. Se puede añadir Bio PK 5-8 (3 ml/L de té) después de la aireación."
+    },
+    {
+     "name": "Boom Boom Spray",
+     "group": "Estimulantes",
+     "application": "Foliares · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Spray foliar opcional en crecimiento vegetativo: 5 ml/L cada 2 semanas."
+    },
+    {
+     "name": "Silicium Flash",
+     "group": "Sustrato",
+     "application": "Mezclado · g/L de sustrato",
+     "doseBasis": "substrate_g_l",
+     "npk": "4-4-4",
+     "tips": "Solo estrategia Just Add Water, en lugar de Orgatrex: 75 g por 10 L de sustrato (7,5 g/L) mezclado al trasplante. Rescate en caso de carencia: 25 g cerca del tallo. Madres: 100 g/10 L + 100 g mensuales."
+    }
+   ],
+   "variants": [
+    {
+     "id": "classic",
+     "name": "Classic Strategy",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Estrategia Classic oficial: pregrow con Startrex 5 g/L, Mycotrex 1 g, Bactrex 0,5 g/L y Orgatrex 5 ml/L; al trasplante a la maceta final Startrex 50 g/10 L, Mycotrex 5 g, pastillas BioTabs según el volumen, primer riego Bactrex 1 g/L + Orgatrex 10 ml/L; después solo agua declorada hasta Floración 3 (Bactrex 1 g/L + Orgatrex 20 ml/L) y Bio PK 5-8 en Floración 2, 4, 6.",
+     "notes": [
+      "En las semanas sin dosis se riega solo con agua declorada: las pastillas liberan nutrientes durante 10-12 semanas.",
+      "Pastillas: dosis según el volumen de la maceta (tabla en la fila). La pastilla adicional en Crecimiento 3 es solo para crecimientos vegetativos largos; para floraciones muy largas o madres, +1 desde la semana 9.",
+      "Más de 50 L vale la regla 1 pastilla cada 10 L sin redondeo declarado: para una maceta de 56 L el fabricante no especifica el número.",
+      "Conflicto declarado: programa gráfico 30-35 L = 4 pastillas frente a página de producto actual 30-45 L = 4; aquí vale la página actual.",
+      "Bio PK 5-8: protocolo actual 10 ml/L en Floración 2, 4, 6; parada de los boosters 2 semanas antes de la cosecha (los métodos A/B de la ficha anterior son legacy).",
+      "El té de compost y Boom Boom Spray son opcionales oficiales.",
+      "Conflicto de parada de los boosters declarado: la FAQ actual indica parada 2 semanas antes de la cosecha, el Método A legacy 1 semana antes: aquí vale la FAQ actual (2 semanas)."
+     ],
+     "rows": [
+      {
+       "product": "BioTabs",
+       "group": "Base",
+       "application": "Pastillas por maceta",
+       "doseBasis": "tablets_pot",
+       "weeks": [
+        {
+         "v": "tab"
+        },
+        null,
+        {
+         "v": "tab",
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "tabletTable": [
+        [
+         5,
+         1
+        ],
+        [
+         15,
+         2
+        ],
+        [
+         25,
+         3
+        ],
+        [
+         45,
+         4
+        ],
+        [
+         50,
+         5
+        ]
+       ]
+      },
+      {
+       "product": "Startrex",
+       "group": "Sustrato",
+       "application": "Mezclado · g/L de sustrato",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Mycotrex",
+       "group": "Microbios",
+       "application": "Hoyo de trasplante · g/planta",
+       "doseBasis": "pot_g",
+       "weeks": [
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bactrex",
+       "group": "Microbios",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Orgatrex",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        10,
+        null,
+        null,
+        null,
+        null,
+        null,
+        20,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bio PK 5-8",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        10,
+        null,
+        10,
+        null,
+        10,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "PK Booster Compost Tea",
+       "group": "Estimulantes",
+       "application": "Té · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        {
+         "v": 15,
+         "opt": true
+        },
+        null,
+        {
+         "v": 15,
+         "opt": true
+        },
+        null,
+        {
+         "v": 15,
+         "opt": true
+        },
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Boom Boom Spray",
+       "group": "Estimulantes",
+       "application": "Foliares · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 5,
+         "opt": true
+        },
+        null,
+        {
+         "v": 5,
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "just-add-water",
+     "name": "Just Add Water Strategy",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Estrategia Just Add Water oficial: como Classic pero Silicium Flash (75 g/10 L mezclado) sustituye a Orgatrex; Bactrex 1 g/L en el primer riego y repetido en Floración 4; pastillas BioTabs según el volumen; después solo agua declorada.",
+     "notes": [
+      "Silicium Flash sustituye a Orgatrex: 75 g por 10 L de sustrato al trasplante; rescate 25 g cerca del tallo en caso de carencia.",
+      "Bactrex 1 g/L en el primer riego de la maceta final y repetido en Floración 4.",
+      "Pastillas: misma tabla por volumen que Classic; más de 50 L regla 1 cada 10 L sin redondeo declarado.",
+      "Bio PK 5-8 es compatible con Just Add Water: protocolo actual 10 ml/L en Floración 2, 4, 6, parada de los boosters 2 semanas antes de la cosecha.",
+      "En las demás semanas solo agua declorada."
+     ],
+     "rows": [
+      {
+       "product": "BioTabs",
+       "group": "Base",
+       "application": "Pastillas por maceta",
+       "doseBasis": "tablets_pot",
+       "weeks": [
+        {
+         "v": "tab"
+        },
+        null,
+        {
+         "v": "tab",
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "tabletTable": [
+        [
+         5,
+         1
+        ],
+        [
+         15,
+         2
+        ],
+        [
+         25,
+         3
+        ],
+        [
+         45,
+         4
+        ],
+        [
+         50,
+         5
+        ]
+       ]
+      },
+      {
+       "product": "Startrex",
+       "group": "Sustrato",
+       "application": "Mezclado · g/L de sustrato",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Silicium Flash",
+       "group": "Sustrato",
+       "application": "Mezclado · g/L de sustrato",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        7.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Mycotrex",
+       "group": "Microbios",
+       "application": "Hoyo de trasplante · g/planta",
+       "doseBasis": "pot_g",
+       "weeks": [
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bactrex",
+       "group": "Microbios",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bio PK 5-8",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        10,
+        null,
+        10,
+        null,
+        10,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "El principio BioTabs",
+     "text": "Las pastillas de liberación lenta y la biología del suelo (Bactrex, Mycotrex) nutren la planta durante 10-12 semanas: después de la preparación se riega casi solo con agua declorada. No hace falta regular el pH del agua: se nutre el suelo, no directamente la planta."
+    },
+    {
+     "title": "Preparación",
+     "text": "Pregrow: Startrex 5 g/L, Mycotrex 1 g en el hoyo, Bactrex 0,5 g/L y Orgatrex 5 ml/L. Maceta final: Startrex 50 g/10 L mezclado, Mycotrex 5 g en el hoyo, pastillas a 5-10 cm de profundidad según el volumen, primer riego con Bactrex 1 g/L + Orgatrex 10 ml/L."
+    },
+    {
+     "title": "Reglas de parada",
+     "text": "Boosters (Bio PK 5-8) detenidos 2 semanas antes de la cosecha. Con AutoPot, Bio PK 5-8 debe darse a mano apagando el sistema 24 horas antes y después."
+    }
+   ],
+   "sourceNote": "Páginas de producto y fichas técnicas oficiales BioTabs (biotabs.nl) — traducción al español. Límite residual declarado: los PDF Classic, Just Add Water y el manual Bio PK tienen fuentes no extraíbles; la franja gráfica 30-35 L, los litros por planta y los detalles gráficos deben verificarse visualmente antes de considerarlos oficiales."
+  },
+  {
+   "id": "canna",
+   "name": "CANNA",
+   "method": "minerale",
+   "intro": "Línea mineral holandesa con programas por sustrato: Terra para tierra y turba, Coco para coco (Aqua y Hydro para hidroponía). Dosis oficiales en intervalos ml/L (programa V25.01, impreso en ml por 10 L): la dosis dentro del intervalo se elige con la EC. Aditivos comunes: Rhizotonic, Cannazym, Boost, PK 13/14.",
+   "products": [
+    {
+     "name": "Terra Vega",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de crecimiento para tierra: 3,2-4,9 ml/L en los primeros 5 días, 4,5-6,2 ml/L hasta el día 25, 5,4-7,1 ml/L en las primeras 2 semanas a 12 horas. Continúa en Floración 1-2, después se pasa a Terra Flores (nunca juntos)."
+    },
+    {
+     "name": "Terra Flores",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de floración para tierra: 5,7-7,6 ml/L de Floración 3 a Floración 7, 3,4-5,3 ml/L en Floración 8 (última semana de fertilización)."
+    },
+    {
+     "name": "Coco A",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Parte A de la base para coco, siempre en partes iguales con Coco B: 2,6-3,3 ml/L en crecimiento, 2,9-3,7 ml/L en floración, 2,6-3,3 ml/L en las últimas semanas. Añadir A al agua y mezclar antes de B; nunca mezclar los concentrados puros."
+    },
+    {
+     "name": "Coco B",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Parte B de la base para coco, siempre en partes iguales con Coco A: 2,6-3,3 ml/L en crecimiento, 2,9-3,7 ml/L en floración, 2,6-3,3 ml/L en las últimas semanas."
+    },
+    {
+     "name": "Rhizotonic",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante radicular: 4 ml/L en los primeros 5 días, 2 ml/L hasta el final de la 2.ª semana a 12 horas, 0,5 ml/L hasta la semana 7; después se interrumpe. Sube el pH: regular el pH después de añadirlo."
+    },
+    {
+     "name": "Cannazym",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Enzimas que transforman las raíces muertas en nutrientes: 2,5 ml/L desde el día 6 hasta el final; en las últimas dos semanas 2,5-5 ml/L (duplicar a 5 si se reutiliza el sustrato). No mezclar con peróxido de hidrógeno."
+    },
+    {
+     "name": "Boost",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Acelerador de floración: 2 ml/L en las primeras 2 semanas a 12 horas, después 2-4 ml/L hasta el final (hasta 4 ml/L para mayor intensidad)."
+    },
+    {
+     "name": "PK 13/14",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster PK: 1,5 ml/L durante una sola semana, la 6.ª a 12 horas (3-4 semanas antes de la cosecha)."
+    },
+    {
+     "name": "CalMag Agent",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Calcio y magnesio para llevar la EC del agua de partida a 0,2-0,4 mS/cm: 0-1,1 ml/L según la EC del agua (el programa V25.01 asume agua regulada a EC 0,4)."
+    },
+    {
+     "name": "Silica",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Silicio: 1-2 ml/L en agua limpia antes de la base, en cada riego excepto cuando se usa PK 13/14. Llevar el pH a aprox. 6,5-7 después de añadirlo, después añadir el resto y volver a comprobar el pH. Dosis de la página de producto oficial, no de los programas de cultivo."
+    },
+    {
+     "name": "Start",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Para esquejes y plántulas antes del inicio del programa (el programa parte de esqueje/plántula de aprox. una semana): 2-4 ml/L."
+    },
+    {
+     "name": "Terra Professional Plus",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Sustrato para tierra CANNA: usar el programa Terra."
+    },
+    {
+     "name": "Coco Professional Plus",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Sustrato de coco CANNA: usar el programa Coco."
+    }
+   ],
+   "variants": [
+    {
+     "id": "terra",
+     "name": "Terra",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial CANNA Terra V25.01 para tierra y mezclas a base de turba: dosis en ml/L (impresas en ml/10 L), pH 5,8-6,2, EC total 1,2-2,5 con agua a EC 0,4. Terra Vega hasta Floración 2, Terra Flores desde Floración 3; semana 9 a 12 horas sin base.",
+     "notes": [
+      "Correspondencia declarada: Crecimiento 1 = enraizamiento días 1-5; Crecimiento 2-4 = periodo días 6-25 repetido (CANNA indica repetir las dosis de los días 6-25 para un crecimiento más largo); Floración 1-8 = semanas 1-8 a 12 horas; Fin del ciclo = semana 9 a 12 horas (sin base, Cannazym y Boost continúan).",
+      "Las dosis base son intervalos oficiales: elegir dentro del intervalo según la EC medida.",
+      "PK 13/14: solo Floración 6, 1,5 ml/L, 3-4 semanas antes de la cosecha.",
+      "Cannazym en Floración 8 y al final del ciclo: 2,5-5 ml/L; duplicar a 5 ml/L si se reutiliza el sustrato.",
+      "CalMag Agent: 0-1,1 ml/L solo para llevar la EC del agua a 0,2-0,4; con agua ya a EC 0,4 no hace falta.",
+      "Para floraciones más largas CANNA indica repetir las dosis de las semanas 3-5 a 12 horas."
+     ],
+     "rows": [
+      {
+       "product": "Terra Vega",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         3.2,
+         4.9
+        ],
+        [
+         4.5,
+         6.2
+        ],
+        [
+         4.5,
+         6.2
+        ],
+        [
+         4.5,
+         6.2
+        ],
+        [
+         5.4,
+         7.1
+        ],
+        [
+         5.4,
+         7.1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Terra Flores",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+         5.7,
+         7.6
+        ],
+        [
+         5.7,
+         7.6
+        ],
+        [
+         5.7,
+         7.6
+        ],
+        [
+         5.7,
+         7.6
+        ],
+        [
+         5.7,
+         7.6
+        ],
+        [
+         3.4,
+         5.3
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Rhizotonic",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Cannazym",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        [
+         2.5,
+         5
+        ]
+       ],
+       "end": [
+        2.5,
+        5
+       ]
+      },
+      {
+       "product": "Boost",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       "end": [
+        2,
+        4
+       ]
+      },
+      {
+       "product": "PK 13/14",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "CalMag Agent",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ]
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "coco",
+     "name": "Coco",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial CANNA Coco V25.01 para coco: Coco A y B en partes iguales durante todo el ciclo, dosis en ml/L (impresas en ml/10 L), pH 5,5-6,2, EC total 1,8-2,9 con agua a EC 0,4. Semana 9 a 12 horas sin base.",
+     "notes": [
+      "Correspondencia declarada: Crecimiento 1 = enraizamiento días 1-5; Crecimiento 2-4 = periodo días 6-25 repetido; Floración 1-8 = semanas 1-8 a 12 horas; Fin del ciclo = semana 9 a 12 horas (sin base, Cannazym y Boost continúan).",
+      "Coco A y B siempre en partes iguales: añadir A al agua, mezclar, después B; nunca mezclar los concentrados puros.",
+      "PK 13/14: solo Floración 6, 1,5 ml/L.",
+      "Cannazym en Floración 8 y al final del ciclo: 2,5-5 ml/L; duplicar a 5 ml/L si se reutiliza el coco.",
+      "CalMag Agent: 0-1,1 ml/L solo para llevar la EC del agua a 0,2-0,4."
+     ],
+     "rows": [
+      {
+       "product": "Coco A",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Coco B",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.9,
+         3.7
+        ],
+        [
+         2.6,
+         3.3
+        ],
+        [
+         2.6,
+         3.3
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Rhizotonic",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Cannazym",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        [
+         2.5,
+         5
+        ]
+       ],
+       "end": [
+        2.5,
+        5
+       ]
+      },
+      {
+       "product": "Boost",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       "end": [
+        2,
+        4
+       ]
+      },
+      {
+       "product": "PK 13/14",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "CalMag Agent",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ],
+        [
+         0,
+         1.1
+        ]
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Intervalos y EC",
+     "text": "CANNA imprime las dosis en ml por 10 L: aquí están divididas entre 10 (ml/L). Cada dosis base es un intervalo: se mezcla, se mide la EC y se corrige. Las EC del programa asumen agua a EC 0,4: sumar la EC de la propia agua."
+    },
+    {
+     "title": "Orden de mezcla",
+     "text": "Silica primero (si se usa), después A, mezclar, después B, después los aditivos; pH por último (Rhizotonic lo sube). Nunca mezclar A y B puros juntos."
+    },
+    {
+     "title": "Reglas de parada",
+     "text": "PK 13/14 una sola semana (la 6.ª a 12 horas). Rhizotonic se detiene después de la semana 7. La última semana a 12 horas (Fin del ciclo) no tiene base: quedan Cannazym y Boost."
+    }
+   ],
+   "sourceNote": "Programas oficiales CANNA Terra y Coco V25.01 (canna.com) — traducción al español"
+  },
+  {
+   "id": "plagron",
+   "name": "Plagron",
+   "method": "minerale",
+   "intro": "Línea mineral holandesa con programas 100% Terra (tierra) y 100% Coco (coco), edición PL-23-083/04: dosis impresas en ml por 10 L en cada riego, aquí en ml/L. Aditivos universales: Power Roots, Pure Zym, Sugar Royal, Power Buds, Green Sensation. EC máxima de la solución por debajo de 3,0 mS/cm.",
+   "products": [
+    {
+     "name": "Terra Grow",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de crecimiento para tierra ligera (Lightmix): 2,5 ml/L semana 1, 5 ml/L semana 2; para alargar el crecimiento se repite la dosis de la semana 2. Con Growmix (ya fertilizado) no se usa."
+    },
+    {
+     "name": "Terra Bloom",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de floración para tierra: en Lightmix desde Floración 1 (5, 5, 5, 4, 4,5, 5, 5, 5 ml/L); en Growmix desde Floración 2 con la misma secuencia."
+    },
+    {
+     "name": "Cocos A",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Parte A de la base para coco, siempre en partes iguales con Cocos B: 1,5 ml/L semana 1, 2 ml/L semana 2, 2,5 ml/L semana 3, 3 ml/L semana 4, 3,5 ml/L desde las semanas 5-10."
+    },
+    {
+     "name": "Cocos B",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Parte B de la base para coco, siempre en partes iguales con Cocos A: 1,5 / 2 / 2,5 / 3 / 3,5 ml/L según la semana."
+    },
+    {
+     "name": "Power Roots",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante radicular (riego manual): 1 ml/L durante las primeras 5 semanas del programa (semanas 1-5), después se interrumpe. También después de los trasplantes."
+    },
+    {
+     "name": "Pure Zym",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Enzimas (riego manual): 1 ml/L durante las primeras 6 semanas del programa (semanas 1-6), después se interrumpe."
+    },
+    {
+     "name": "Sugar Royal",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante orgánico (riego manual): 1 ml/L durante todas las semanas 1-10 del programa."
+    },
+    {
+     "name": "Power Buds",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante de floración: 1 ml/L desde las semanas 3-10 del programa (desde la 1.ª semana de floración)."
+    },
+    {
+     "name": "Green Sensation",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster PK concentrado: 1 ml/L desde las semanas 6-10 del programa (desde Floración 4). Añadirlo al agua antes de la base y completar con la base hasta la EC objetivo."
+    },
+    {
+     "name": "Hydro Roots",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Alternativa a Power Roots para riego por sistema (recirculación/goteo) en el programa Coco: 1 ml/L semanas 1-5. Con riego por sistema no se usan Pure Zym ni Sugar Royal."
+    },
+    {
+     "name": "Lightmix",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Tierra ligera poco fertilizada: programa Terra con Terra Grow desde la semana 1."
+    },
+    {
+     "name": "Growmix",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Tierra ya fertilizada: sin Terra Grow, Terra Bloom desde Floración 2."
+    },
+    {
+     "name": "Cocos Premium",
+     "group": "Sustrato",
+     "application": "Sustrato listo",
+     "doseBasis": "mix_in",
+     "tips": "Coco Plagron (también Cocos Slab, Cocos Brix, Cocos Perlite 70/30, Hydro Cocos 60/40): programa 100% Coco."
+    }
+   ],
+   "variants": [
+    {
+     "id": "terra-lightmix",
+     "name": "100% Terra · Lightmix",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial Plagron 100% Terra PL-23-083/04 en Lightmix: dosis en ml/L en cada riego (impresas en ml/10 L), pH 5,5-6,5, EC objetivo 1,0-2,0 (agua a EC 0,4 incluida), semana 11 solo agua.",
+     "notes": [
+      "Correspondencia declarada: el programa oficial tiene 2 semanas de crecimiento + 8 de floración + cosecha. Aquí Crecimiento 1 = semana 1, Crecimiento 2-4 = semana 2 repetida solo para la base (Plagron indica repetir la semana 2 para alargar el crecimiento); Floración 1-8 = semanas 3-10.",
+      "Duraciones oficiales no alargadas: Power Roots solo 5 semanas en total (Crecimiento 1-2 y Floración 1-3), Pure Zym solo 6 semanas en total (Crecimiento 1-2 y Floración 1-4).",
+      "Green Sensation desde Floración 4; Power Buds desde Floración 1; Sugar Royal durante todo el ciclo.",
+      "Fin del ciclo: semana 11 solo agua (cosecha).",
+      "Edición actual PL-23-083/04 declarada; la edición “100% Soil” con Floración 5-6 a 4,0 ml/L está superada."
+     ],
+     "rows": [
+      {
+       "product": "Terra Grow",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        5,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Terra Bloom",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        5,
+        5,
+        5,
+        4,
+        4.5,
+        5,
+        5,
+        5
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Power Roots",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Pure Zym",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sugar Royal",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Power Buds",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Green Sensation",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "terra-growmix",
+     "name": "100% Terra · Growmix",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial Plagron 100% Terra PL-23-083/04 en Growmix (ya fertilizado): sin Terra Grow, Terra Bloom desde Floración 2. Dosis en ml/L en cada riego, pH 5,5-6,5, EC objetivo 0,6 en crecimiento y 1,6-2,0 en floración, semana 11 solo agua.",
+     "notes": [
+      "Correspondencia declarada: Crecimiento 1 = semana 1, Crecimiento 2-4 = semana 2; Floración 1-8 = semanas 3-10. En Growmix la base empieza en Floración 2 (semana 4 oficial).",
+      "Duraciones oficiales no alargadas: Power Roots 5 semanas en total, Pure Zym 6 semanas en total.",
+      "Fin del ciclo: semana 11 solo agua (cosecha)."
+     ],
+     "rows": [
+      {
+       "product": "Terra Bloom",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        5,
+        5,
+        4,
+        4.5,
+        5,
+        5,
+        5
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Power Roots",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Pure Zym",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sugar Royal",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Power Buds",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Green Sensation",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "coco",
+     "name": "100% Coco",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial Plagron 100% Coco PL-23-083/04 (Cocos Premium, Slab, Brix, Perlite 70/30, Hydro Cocos 60/40), riego manual: Cocos A y B en partes iguales, dosis en ml/L en cada riego, pH 5,5-6,5, EC objetivo 1,3-2,5 (agua a EC 0,4 incluida), semana 11 solo agua.",
+     "notes": [
+      "Correspondencia declarada: Crecimiento 1 = semana 1, Crecimiento 2-4 = semana 2 repetida solo para la base; Floración 1-8 = semanas 3-10.",
+      "Duraciones oficiales no alargadas: Power Roots 5 semanas en total, Pure Zym 6 semanas en total.",
+      "Riego por sistema (recirculación/goteo): Hydro Roots 1 ml/L semanas 1-5 en lugar de Power Roots, sin Pure Zym ni Sugar Royal; EC objetivo ligeramente más alta (1,5-2,5).",
+      "Fin del ciclo: semana 11 solo agua (cosecha)."
+     ],
+     "rows": [
+      {
+       "product": "Cocos A",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1.5,
+        2,
+        2,
+        2,
+        2.5,
+        3,
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Cocos B",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1.5,
+        2,
+        2,
+        2,
+        2.5,
+        3,
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.5
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Power Roots",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Pure Zym",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sugar Royal",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Power Buds",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Green Sensation",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Lightmix o Growmix",
+     "text": "Lightmix es ligero: hace falta Terra Grow desde el principio. Growmix ya está fertilizado: sin Terra Grow y Terra Bloom empieza una semana después. Las dos vías son alternativas del mismo programa oficial."
+    },
+    {
+     "title": "EC y pH",
+     "text": "Dosis impresas en ml por 10 L en cada riego; las EC objetivo incluyen agua a EC 0,4. No superar EC 3,0 en la solución. pH 5,5-6,5. Con Green Sensation: ponerlo primero y completar con la base hasta la EC objetivo."
+    },
+    {
+     "title": "Reglas de parada",
+     "text": "Power Roots se detiene después de 5 semanas, Pure Zym después de 6. Semana 11 solo agua (cosecha)."
+    }
+   ],
+   "sourceNote": "Programas oficiales Plagron 100% Terra y 100% Coco PL-23-083/04 (plagron.com) — traducción al español"
+  },
+  {
+   "id": "terra-aquatica",
+   "name": "Terra Aquatica",
+   "method": "minerale",
+   "intro": "Marca francesa (antes GHE) con el sistema TriPart de tres componentes (Grow, Micro, Bloom) dosificados en proporciones distintas por fase, tablas oficiales 2025 para hidro/coco y para tierra. FinalPart para la maduración, FlashClean para la limpieza final. pH 5,5-6,5. Las tablas son por fases, no por semanas: la cuadrícula 4+8 es una correspondencia declarada.",
+   "products": [
+    {
+     "name": "TriPart Grow",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Componente nitrogenado del TriPart: hidro/coco 0,5 / 1 / 1,8 / 2 / 0,8 ml/L por fase (Primeras raíces, Primeras hojas, Crecimiento, Prefloración, Floración); tierra 0,2 / 0,6 / 1,5 / 1,5 / 0,7 ml/L."
+    },
+    {
+     "name": "TriPart Micro",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Componente de microelementos del TriPart (versiones agua dura y agua blanda): hidro/coco 0,5 / 1 / 1,2 / 2 / 1,6 ml/L por fase; tierra 0,2 / 0,6 / 1 / 1,5 / 1,4 ml/L."
+    },
+    {
+     "name": "TriPart Bloom",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Componente fósforo-potasio del TriPart: hidro/coco 0,5 / 1 / 0,6 / 1,5 / 2,4 ml/L por fase; tierra 0,2 / 0,6 / 0,5 / 1 / 2,1 ml/L."
+    },
+    {
+     "name": "FinalPart",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Maduración, solo durante aprox. los últimos 10 días (tierra aprox. 15 días): 5 ml/L hidro/coco, 4 ml/L tierra. Alternativa: HyperBloom. Induce la senescencia creando carencia de nitrógeno."
+    },
+    {
+     "name": "HyperBloom",
+     "group": "PK",
+     "application": "Agua · g/L",
+     "doseBasis": "water_g_l",
+     "tips": "Alternativa en polvo a FinalPart para la maduración: 2 g/L hidro/coco, 1,5 g/L tierra. Usar solo uno de los dos."
+    },
+    {
+     "name": "FlashClean",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Limpieza final: 2 ml/L en tabla (etiqueta 1,5-3 ml/L). Usado con regularidad evita acumulaciones de sales; puede combinarse con FinalPart."
+    },
+    {
+     "name": "Pro Roots",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante radicular: 0,2 ml/L en Primeras raíces y Primeras hojas. Alternativa: Roots Booster (usar solo uno)."
+    },
+    {
+     "name": "Roots Booster",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Alternativa a Pro Roots: 5 ml/L en Primeras raíces, 3 ml/L en Primeras hojas. Usar solo uno."
+    },
+    {
+     "name": "Pro Bloom",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante de floración: 0,2 ml/L de Prefloración a Maduración. Alternativa: Bloom Booster (usar solo uno). Nota: la tabla 2025 lo incluye también en Maduración; las indicaciones de FinalPart lo dan solo: en maduración elegir."
+    },
+    {
+     "name": "Bloom Booster",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Alternativa a Pro Bloom: 5 ml/L de Prefloración a Maduración. Usar solo uno."
+    },
+    {
+     "name": "Fulvic",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Ácidos fúlvicos, solo variante Hidro/Coco: 2 ml/L de Primeras raíces a Prefloración. En tierra se usa Humic en su lugar."
+    },
+    {
+     "name": "Humic",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Ácidos húmicos, solo variante Terra: 3 ml/L en Primeras raíces, 4 ml/L de Primeras hojas a Prefloración."
+    },
+    {
+     "name": "Seaweed",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Extracto de algas: 5 ml/L de Primeras hojas a Floración, ambas variantes."
+    },
+    {
+     "name": "Silicate",
+     "group": "Otros",
+     "application": "Agua · g/L",
+     "doseBasis": "water_g_l",
+     "tips": "Silicio: 0,4 g/L (4 g/10 L) de Primeras hojas a Floración. En floración el spray solo en las primeras 2 semanas; con microorganismos beneficiosos solo spray o localizado."
+    },
+    {
+     "name": "Oligo Spectrum",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Oligoelementos: no está en la tabla 2025; la página de producto indica 2 ml/L en hidro y 3 ml/L en tierra. Dosis declarada fuera de tabla."
+    },
+    {
+     "name": "Pro Organic Grow",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Línea orgánica certificada, tabla única: 0,25 / 0,5 / 2 / 1 ml/L (Primeras raíces, Primeras hojas, Crecimiento, Prefloración), después se detiene."
+    },
+    {
+     "name": "Pro Organic Bloom",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Línea orgánica certificada: 0,25 / 0,5 ml/L en las primeras fases, 1 ml/L en Prefloración, 2 ml/L en Floración y Maduración."
+    },
+    {
+     "name": "Urtimax",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Extracto de ortiga de la línea Pro Organic: 30 ml/L de Primeras hojas a Prefloración."
+    },
+    {
+     "name": "TrikoLogic",
+     "group": "Microbios",
+     "application": "Agua · g/L",
+     "doseBasis": "water_g_l",
+     "tips": "Trichoderma de la línea Pro Organic: 0,1 g/L en Primeras raíces y una sola aplicación en Crecimiento."
+    }
+   ],
+   "variants": [
+    {
+     "id": "tripart-idro",
+     "name": "TriPart Idro/Cocco",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Tabla oficial Terra Aquatica 2025 TriPart para hidroponía y coco: dosis en ml/L por fase, pH 5,5-6,5, EC de 0,3-0,6 (Primeras raíces) a 1,4-2,2 (Floración). FinalPart 5 ml/L en maduración, FlashClean 2 ml/L en limpieza.",
+     "notes": [
+      "Correspondencia declarada de las fases oficiales en la cuadrícula 4+8: Primeras raíces → Crecimiento 1, Primeras hojas → Crecimiento 2, Crecimiento → Crecimiento 3-4, Prefloración → Floración 1, Floración → Floración 2-7, Maduración → Floración 8, Limpieza → Fin del ciclo.",
+      "Parejas alternativas (usar solo una): Pro Roots o Roots Booster; Pro Bloom o Bloom Booster; FinalPart o HyperBloom.",
+      "Fulvic solo en esta variante; Humic es solo para tierra.",
+      "Pro Bloom/Bloom Booster en Floración 8: la tabla 2025 los incluye en Maduración, pero FinalPart está indicado solo: en Floración 8 elegir FinalPart solo o con el estimulante.",
+      "pH: la nota italiana indica 5,5-6,5; una nota en inglés indica 6,4-6,8 en prefloración/floración (conflicto declarado).",
+      "Parejas alternativas XOR (usar solo una, la calculadora cuenta solo una): Pro Roots o Roots Booster; Pro Bloom o Bloom Booster; FinalPart o HyperBloom. Las filas alternativas (Booster y HyperBloom) están declaradas en tabla sin recordatorio para no sumarlas a la fila principal: quien elige la alternativa sigue sus dosis en tabla.",
+      "FlashClean: tabla 2 ml/L en Limpieza (columna Fin del ciclo); etiqueta 1,5-3 ml/L (ambos declarados, en la cuadrícula vale el valor de tabla)."
+     ],
+     "rows": [
+      {
+       "product": "TriPart Grow",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        1,
+        1.8,
+        1.8,
+        2,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "TriPart Micro",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        1,
+        1.2,
+        1.2,
+        2,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "TriPart Bloom",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        1,
+        0.6,
+        0.6,
+        1.5,
+        2.4,
+        2.4,
+        2.4,
+        2.4,
+        2.4,
+        2.4,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "FinalPart",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5
+       ],
+       "end": null
+      },
+      {
+       "product": "HyperBloom",
+       "group": "PK",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+         "v": 2,
+         "opt": true
+        }
+       ],
+       "end": null,
+       "reminder": false
+      },
+      {
+       "product": "FlashClean",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": 2
+      },
+      {
+       "product": "Pro Roots",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Roots Booster",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 3,
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "reminder": false
+      },
+      {
+       "product": "Pro Bloom",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+       ],
+       "end": null
+      },
+      {
+       "product": "Bloom Booster",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        }
+       ],
+       "end": null,
+       "reminder": false
+      },
+      {
+       "product": "Fulvic",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Seaweed",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Silicate",
+       "group": "Otros",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "tripart-terra",
+     "name": "TriPart Terra",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Tabla oficial Terra Aquatica 2025 TriPart para tierra: dosis reducidas en ml/L por fase, pH 5,5-6,5, EC de 0,2-0,5 (Primeras raíces) a 1,3-1,7 (Floración). FinalPart 4 ml/L en maduración, FlashClean 2 ml/L en limpieza.",
+     "notes": [
+      "Correspondencia declarada: Primeras raíces → Crecimiento 1, Primeras hojas → Crecimiento 2, Crecimiento → Crecimiento 3-4, Prefloración → Floración 1, Floración → Floración 2-7, Maduración → Floración 8, Limpieza → Fin del ciclo.",
+      "Parejas alternativas (usar solo una): Pro Roots o Roots Booster; Pro Bloom o Bloom Booster; FinalPart o HyperBloom.",
+      "Humic solo en esta variante; Fulvic es solo para hidro/coco.",
+      "FinalPart en tierra: 4 ml/L durante aprox. 15 días (la tabla genérica indica 5 ml/L: aquí vale la dosis de tierra).",
+      "Parejas alternativas XOR (usar solo una, la calculadora cuenta solo una): Pro Roots o Roots Booster; Pro Bloom o Bloom Booster; FinalPart o HyperBloom. Las filas alternativas (Booster y HyperBloom) están declaradas en tabla sin recordatorio para no sumarlas a la fila principal: quien elige la alternativa sigue sus dosis en tabla.",
+      "FlashClean: tabla 2 ml/L en Limpieza (columna Fin del ciclo); etiqueta 1,5-3 ml/L, final Terra 3 ml/L: ambos declarados, en la cuadrícula vale el valor de tabla.",
+      "pH: la nota italiana indica 5,5-6,5; una nota en inglés indica 6,4-6,8 en prefloración/floración (conflicto declarado)."
+     ],
+     "rows": [
+      {
+       "product": "TriPart Grow",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.6,
+        1.5,
+        1.5,
+        1.5,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "TriPart Micro",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.6,
+        1,
+        1,
+        1.5,
+        1.4,
+        1.4,
+        1.4,
+        1.4,
+        1.4,
+        1.4,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "TriPart Bloom",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.6,
+        0.5,
+        0.5,
+        1,
+        2.1,
+        2.1,
+        2.1,
+        2.1,
+        2.1,
+        2.1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "FinalPart",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+       ],
+       "end": null
+      },
+      {
+       "product": "HyperBloom",
+       "group": "PK",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+         "v": 1.5,
+         "opt": true
+        }
+       ],
+       "end": null,
+       "reminder": false
+      },
+      {
+       "product": "FlashClean",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": 2
+      },
+      {
+       "product": "Pro Roots",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Roots Booster",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 3,
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "reminder": false
+      },
+      {
+       "product": "Pro Bloom",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+       ],
+       "end": null
+      },
+      {
+       "product": "Bloom Booster",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        },
+        {
+         "v": 5,
+         "opt": true
+        }
+       ],
+       "end": null,
+       "reminder": false
+      },
+      {
+       "product": "Humic",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Seaweed",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Silicate",
+       "group": "Otros",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "pro-organic",
+     "name": "Pro Organic",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Tabla oficial Terra Aquatica 2025 Pro Organic (línea orgánica, tabla única): dosis en ml/L por fase con la misma correspondencia declarada de las variantes TriPart (Primeras raíces → Crecimiento 1, Primeras hojas → Crecimiento 2, Crecimiento → Crecimiento 3-4, Prefloración → Floración 1, Floración → Floración 2-7, Maduración → Floración 8).",
+     "notes": [
+      "Correspondencia declarada de las fases oficiales en la cuadrícula 4+8, como para TriPart: la tabla Pro Organic usa fases, no semanas.",
+      "Fulvic o Humic son alternativas en la tabla Pro Organic: sus dosis en esta tabla no están recogidas en la especificación y no están codificadas en la cuadrícula (límite declarado; para las dosis TriPart ver las variantes TriPart).",
+      "Con agua osmótica la tabla prevé un suplemento Ca/Mg sin dosis indicada: solo nota, ningún valor codificado.",
+      "TrikoLogic: 0,1 g/L en Primeras raíces y una sola aplicación en Crecimiento (codificada en Crecimiento 3, no duplicada en Crecimiento 4)."
+     ],
+     "rows": [
+      {
+       "product": "Pro Organic Grow",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.5,
+        2,
+        2,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Pro Organic Bloom",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.5,
+        null,
+        null,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "end": null
+      },
+      {
+       "product": "Urtimax",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        30,
+        30,
+        30,
+        30,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "TrikoLogic",
+       "group": "Microbios",
+       "application": "Agua · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.1,
+        null,
+        0.1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Tres botellas, proporciones por fase",
+     "text": "Grow, Micro y Bloom se usan siempre juntos, cambiando las proporciones en cada fase: más Grow en crecimiento, más Bloom en floración. Las dosis de tierra son aprox. la mitad de las de hidro/coco. Las proporciones pueden modificarse por necesidades específicas (por ejemplo más Bloom para más fósforo)."
+    },
+    {
+     "title": "Alternativas que no se suman",
+     "text": "Pro Roots y Roots Booster son alternativas; Pro Bloom y Bloom Booster son alternativas; FinalPart y HyperBloom son alternativas. Calcular solo el producto elegido."
+    },
+    {
+     "title": "Maduración y limpieza",
+     "text": "FinalPart solo en los últimos aprox. 10 días (tierra aprox. 15) induce la senescencia; FlashClean 2 ml/L cierra el ciclo y, usado con regularidad, previene las acumulaciones de sales. Pueden combinarse."
+    }
+   ],
+   "sourceNote": "Tablas de aplicación oficiales Terra Aquatica 2025 (terraaquatica.com) — traducción al español"
+  },
+  {
+   "id": "advanced-nutrients",
+   "name": "Advanced Nutrients",
+   "method": "minerale",
+   "intro": "Línea mineral canadiense pH Perfect: base en dos partes Sensi Grow y Sensi Bloom (A y B en partes iguales) y receta Master con 13 aditivos, todos a 2 ml/L. Programa oficial en ml/L: crecimiento 4 semanas, floración 8 con flush final. La tecnología pH Perfect mantiene el pH en la zona ideal sin un valor numérico publicado.",
+   "products": [
+    {
+     "name": "Sensi Grow A",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de crecimiento parte A, siempre en partes iguales con B: 1 / 2 / 3 / 4 ml/L en las semanas 1-4 de crecimiento. Para crecimientos vegetativos más largos repetir la semana 4; para clones y plántulas repetir la semana 1."
+    },
+    {
+     "name": "Sensi Grow B",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de crecimiento parte B, siempre en partes iguales con A: 1 / 2 / 3 / 4 ml/L en las semanas 1-4 de crecimiento."
+    },
+    {
+     "name": "Sensi Bloom A",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de floración parte A, siempre en partes iguales con B: 4 ml/L en las semanas 1-7 de floración; semana 8 flush. Para floraciones de más de 8 semanas repetir la semana 4."
+    },
+    {
+     "name": "Sensi Bloom B",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base de floración parte B, siempre en partes iguales con A: 4 ml/L en las semanas 1-7 de floración; semana 8 flush."
+    },
+    {
+     "name": "Voodoo Juice",
+     "group": "Microbios",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Microbios para las raíces: 2 ml/L en Crecimiento 1-2 y Floración 1-2."
+    },
+    {
+     "name": "Tarantula",
+     "group": "Microbios",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Microbios para las raíces (receta Master): 2 ml/L en Crecimiento 1-2 y Floración 1-2."
+    },
+    {
+     "name": "Piranha",
+     "group": "Microbios",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Hongos beneficiosos para las raíces (receta Master): 2 ml/L en Crecimiento 1-2 y Floración 1-2."
+    },
+    {
+     "name": "Rhino Skin",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Silicio (receta Master): 2 ml/L en Crecimiento 1-4 y Floración 1-7."
+    },
+    {
+     "name": "B-52",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Vitaminas del grupo B: 2 ml/L en Crecimiento 1-4 y Floración 3-7."
+    },
+    {
+     "name": "Sensizym",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Enzimas (receta Master): 2 ml/L en Crecimiento 1-4 y Floración 1-7."
+    },
+    {
+     "name": "Bud Candy",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Azúcares y carbohidratos: 2 ml/L en Crecimiento 1-4 y Floración 1-7 según la receta Master."
+    },
+    {
+     "name": "Bud Factor X",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante de floración (receta Master): 2 ml/L en Floración 1-7."
+    },
+    {
+     "name": "Bud Ignitor",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Desencadenante de floración: 2 ml/L en Floración 1-2."
+    },
+    {
+     "name": "Big Bud",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster PK de mitad de floración: 2 ml/L en Floración 2-5."
+    },
+    {
+     "name": "Tasty Terpenes",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante de terpenos (receta Master): 2 ml/L en Floración 3-7."
+    },
+    {
+     "name": "Overdrive",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster de final de floración: 2 ml/L en Floración 6-7, antes del flush. No sustituye a Big Bud: cubren fases distintas."
+    },
+    {
+     "name": "Flawless Finish",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Producto para el flush final: 2 ml/L en la semana 8 de floración (flush sin base)."
+    },
+    {
+     "name": "Sensi Cal-Mag Xtra",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Calcio, magnesio y hierro: no está en el programa Sensi Master; usar según la etiqueta oficial del producto."
+    }
+   ],
+   "variants": [
+    {
+     "id": "sensi-master",
+     "name": "pH Perfect Sensi · Master Recipe",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Programa oficial Advanced Nutrients pH Perfect Sensi Grow & Bloom, receta Master: base A+B en partes iguales (crecimiento 1-4 ml/L, floración 4 ml/L), 13 aditivos a 2 ml/L, Floración 8 flush con Flawless Finish. Luz 18 horas en crecimiento, 12 en floración.",
+     "notes": [
+      "A y B siempre en partes iguales; mezclar bien después de cada producto.",
+      "Consejos oficiales: clones y plántulas repiten la dosis de la semana 1; crecimiento vegetativo más largo repite la semana 4; floración de más de 8 semanas repite la semana 4. Si las puntas se queman, reducir la base un 25%.",
+      "Floración 8: flush sin base, solo Flawless Finish 2 ml/L (la base es solo agua).",
+      "Receta Top Shelf oficial más ligera (mismas bases): solo B-52, Voodoo Juice, Bud Ignitor, Big Bud, Overdrive, Bud Candy y Flawless Finish, con las mismas semanas y dosis.",
+      "AN no publica EC/PPM objetivo ni un valor numérico de pH para pH Perfect: controlar de todos modos con un medidor de pH, sobre todo con agua del grifo dura."
+     ],
+     "rows": [
+      {
+       "product": "Sensi Grow A",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        3,
+        4,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sensi Grow B",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        3,
+        4,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sensi Bloom A",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Sensi Bloom B",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Voodoo Juice",
+       "group": "Microbios",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        null,
+        null,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Tarantula",
+       "group": "Microbios",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        null,
+        null,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Piranha",
+       "group": "Microbios",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        null,
+        null,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Rhino Skin",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B-52",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sensizym",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bud Candy",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bud Factor X",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bud Ignitor",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Big Bud",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Tasty Terpenes",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Overdrive",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Flawless Finish",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Master o Top Shelf",
+     "text": "La Master Recipe usa 13 aditivos a 2 ml/L; la Top Shelf oficial usa las mismas bases con 7 aditivos (B-52, Voodoo Juice, Bud Ignitor, Big Bud, Overdrive, Bud Candy, Flawless Finish). En tabla está codificada la Master: para la Top Shelf ignorar las filas Tarantula, Piranha, Rhino Skin, Sensizym, Bud Factor X y Tasty Terpenes."
+    },
+    {
+     "title": "Secuencia de los boosters",
+     "text": "Bud Ignitor en Floración 1-2, Big Bud en Floración 2-5, Overdrive en Floración 6-7, flush con Flawless Finish en Floración 8. Big Bud y Overdrive no se sustituyen: cubren fases distintas."
+    },
+    {
+     "title": "Reglas de parada",
+     "text": "Todos los aditivos se detienen después de Floración 7; la semana 8 es flush sin base. Si las puntas de las hojas se queman, AN indica reducir la base un 25%."
+    }
+   ],
+   "sourceNote": "Programa oficial Advanced Nutrients pH Perfect Sensi Grow & Bloom, Master Recipe (advancednutrients.com) — traducción al español"
+  },
+  {
+   "id": "atami",
+   "name": "Atami",
+   "method": "organo-minerale",
+   "intro": "Línea holandesa B’cuzz con los boosters Bastics (Rootbastic, Bloombastic, Rokzbastic): guías oficiales Bastics + B’cuzz (diciembre de 2024) para Soil, Coco y Hydro, dosis en intervalos ml/L en cada riego. Última columna (fin de maduración) solo agua. EC 1,2-2,8.",
+   "products": [
+    {
+     "name": "B’cuzz Soil A",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base para tierra parte A, en partes iguales con B: de 2-3 ml/L al inicio del crecimiento hasta 4-5 ml/L en floración plena, después 3,5-4,5 ml/L en maduración."
+    },
+    {
+     "name": "B’cuzz Soil B",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base para tierra parte B, en partes iguales con A: de 2-3 a 4-5 ml/L según la fase."
+    },
+    {
+     "name": "B’cuzz Coco A",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base para coco parte A, en partes iguales con B: de 1-2 ml/L al inicio del crecimiento hasta 2,4-3,4 ml/L al inicio de la floración, después 2-3 ml/L en maduración."
+    },
+    {
+     "name": "B’cuzz Coco B",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base para coco parte B, en partes iguales con A: de 1-2 a 2,4-3,4 ml/L según la fase."
+    },
+    {
+     "name": "B’cuzz Hydro A",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base hidropónica parte A, en partes iguales con B: mismas dosis que Coco, de 1-2 a 2,4-3,4 ml/L según la fase."
+    },
+    {
+     "name": "B’cuzz Hydro B",
+     "group": "Base",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Base hidropónica parte B, en partes iguales con A: mismas dosis que Coco."
+    },
+    {
+     "name": "ATA CalMag",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Calcio y magnesio: Coco 0,3-0,6 ml/L en crecimiento bajando a 0,1-0,2 en maduración; Hydro 0,2-0,4 → 0,2-0,3; Soil 0,2-0,3 → 0,1-0,2 ml/L."
+    },
+    {
+     "name": "Rootbastic",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante radicular concentrado: 0,1 ml/L en Crecimiento 1, 0,1-0,3 ml/L en Crecimiento 2; después se interrumpe. Dosis pequeña: usar pipeta o jeringa."
+    },
+    {
+     "name": "B’cuzz Soil Booster Uni",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster de crecimiento para tierra: 0,5 ml/L solo en Crecimiento 2 (segunda mitad del crecimiento)."
+    },
+    {
+     "name": "B’cuzz Coco Booster Uni",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster de crecimiento para coco: 0,5 ml/L solo en Crecimiento 2."
+    },
+    {
+     "name": "B’cuzz Hydro Booster Uni",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster de crecimiento hidropónico: 0,5 ml/L solo en Crecimiento 2."
+    },
+    {
+     "name": "B’cuzz Bloom Stimulator",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Estimulante de floración: 0,5-1 ml/L desde el inicio de la floración hasta la maduración (Floración 1-7)."
+    },
+    {
+     "name": "Bloombastic",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster PK con carbohidratos: 0,6-1,2 ml/L en Floración 1-3, 0,3-0,6 ml/L en Floración 4 (paso a Rokzbastic); después se interrumpe."
+    },
+    {
+     "name": "Rokzbastic",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Booster de maduración: 0,3-0,6 ml/L en Floración 4 (con Bloombastic a media dosis), 0,6-1,2 ml/L en Floración 5-7."
+    },
+    {
+     "name": "B’cuzz Silic Boost",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Silicio: 0,1 ml/L de Crecimiento 1 a Floración 4; después se interrumpe."
+    },
+    {
+     "name": "Atazyme",
+     "group": "Estimulantes",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Enzimas: 1 ml/L de Crecimiento 2 a Floración 7; ausente en Crecimiento 1 y en la semana final de solo agua."
+    },
+    {
+     "name": "ATA Clean",
+     "group": "Otros",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Limpiador para sistemas: 0,1 ml/L en un par de riegos por semana para bombas, filtros, goteros y tubos. Fila solo en la variante Hydro (nota oficial: sistemas automáticos también en Coco/Soil)."
+    },
+    {
+     "name": "B’cuzz Blossom Builder",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Programa Complete UE (separado de los Bastics): 0,4-0,8 ml/L en Floración 1-7, sin Bastics ni PK 13-14. En la cuadrícula es una fila alternativa declarada sin recordatorio: sustituye a Bloombastic y Rokzbastic, no se suma a ellos."
+    },
+    {
+     "name": "B’cuzz Root Stimulator",
+     "group": "Raíces",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Programa Complete UE: 1 ml/L en Crecimiento 1, 0,5-1 ml/L en Crecimiento 2 (Soil 1/1). En la cuadrícula es una fila alternativa declarada sin recordatorio: sustituye a Rootbastic."
+    },
+    {
+     "name": "PK 13-14",
+     "group": "PK",
+     "application": "Agua · ml/L",
+     "doseBasis": "water_ml_l",
+     "tips": "Solo variante USA (enero de 2025): 0,5-1 ml/L en Floración 1-2, 0,6-1,2 en Floración 3-4, 0,7-1,4 en Floración 5-7. Fila alternativa declarada sin recordatorio: la base codificada es Bastics UE, que usa Bloombastic y Rokzbastic en su lugar."
+    }
+   ],
+   "variants": [
+    {
+     "id": "soil",
+     "name": "B’cuzz Soil + Bastics",
+     "vegWeeks": 2,
+     "flowerWeeks": 8,
+     "configSummary": "Guía oficial Atami Bastics + B’cuzz Soil (diciembre de 2024): dosis en ml/L en cada riego, pH 5,8-6,5, EC 1,2-2,8. Base Soil A+B en partes iguales; última fase solo agua.",
+     "notes": [
+      "Correspondencia declarada: las guías Atami tienen 10 columnas (5 fases × 2): Crecimiento 1-2, después Floración 1-7 (inicio de floración, floración, inicio de maduración, maduración 1), Floración 8 = maduración 2 solo agua.",
+      "Dosis base en intervalos oficiales: empezar por el valor bajo y guiarse con la EC; los máximos valen para plantas fuertes en condiciones óptimas.",
+      "Bloombastic y Rokzbastic se solapan en Floración 4 ambos a 0,3-0,6 ml/L (relevo).",
+      "Atazyme desde Crecimiento 2; Booster Uni solo en Crecimiento 2; ATA Clean no está en esta variante (solo Hydro).",
+      "Conflictos declarados entre ediciones: Soil Floración 5 base 3,5-4,8 (Bastics) frente a 3,8-4,8 (Complete); Bloom Stimulator Soil 0,5-1 frente a 1 fijo. Aquí vale la guía Bastics UE.",
+      "Programa Complete UE alternativo (filas sin recordatorio): Blossom Builder sustituye a Bloombastic y Rokzbastic, Root Stimulator sustituye a Rootbastic; los dos programas no se suman. Las dosis base del Complete no están codificadas en la cuadrícula, salvo el conflicto Soil Floración 5 declarado (Complete 3,8-4,8 frente a Bastics 3,5-4,8).",
+      "PK 13-14 solo variante USA: fila alternativa declarada sin recordatorio; la base codificada sigue siendo Bastics UE."
+     ],
+     "rows": [
+      {
+       "product": "B’cuzz Soil A",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2,
+         3
+        ],
+        [
+         2.8,
+         3.8
+        ],
+        [
+         3.5,
+         4.5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         3.8,
+         4.8
+        ],
+        [
+         3.5,
+         4.8
+        ],
+        [
+         3.5,
+         4.5
+        ],
+        [
+         3.5,
+         4.5
+        ],
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Soil B",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2,
+         3
+        ],
+        [
+         2.8,
+         3.8
+        ],
+        [
+         3.5,
+         4.5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         3.8,
+         4.8
+        ],
+        [
+         3.5,
+         4.8
+        ],
+        [
+         3.5,
+         4.5
+        ],
+        [
+         3.5,
+         4.5
+        ],
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "ATA CalMag",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Rootbastic",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        [
+         0.1,
+         0.3
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Soil Booster Uni",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        0.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Bloom Stimulator",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bloombastic",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.3,
+         0.6
+        ],
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Rokzbastic",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+         0.3,
+         0.6
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Silic Boost",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Atazyme",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Blossom Builder",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        null,
+        null,
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Root Stimulator",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "PK 13-14",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        null,
+        null,
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "coco",
+     "name": "B’cuzz Coco + Bastics",
+     "vegWeeks": 2,
+     "flowerWeeks": 8,
+     "configSummary": "Guía oficial Atami Bastics + B’cuzz Coco (diciembre de 2024): dosis en ml/L en cada riego, pH 5,5-6,0, EC 1,2-2,8. Base Coco A+B en partes iguales; última fase solo agua.",
+     "notes": [
+      "Correspondencia declarada: 10 columnas Atami (5 fases × 2) → Crecimiento 1-2, Floración 1-7, Floración 8 solo agua.",
+      "Bloombastic y Rokzbastic se solapan en Floración 4 ambos a 0,3-0,6 ml/L.",
+      "Atazyme desde Crecimiento 2; Booster Uni solo en Crecimiento 2.",
+      "Programa Complete UE alternativo (filas sin recordatorio): Blossom Builder sustituye a Bloombastic y Rokzbastic, Root Stimulator sustituye a Rootbastic; los dos programas no se suman. Las dosis base del Complete no están codificadas en la cuadrícula, salvo el conflicto Soil Floración 5 declarado (Complete 3,8-4,8 frente a Bastics 3,5-4,8).",
+      "PK 13-14 solo variante USA: fila alternativa declarada sin recordatorio; la base codificada sigue siendo Bastics UE."
+     ],
+     "rows": [
+      {
+       "product": "B’cuzz Coco A",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         1,
+         2
+        ],
+        [
+         1.5,
+         2.5
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2.4,
+         3.4
+        ],
+        [
+         2.3,
+         3.3
+        ],
+        [
+         2.2,
+         3.2
+        ],
+        [
+         2.1,
+         3.1
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Coco B",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         1,
+         2
+        ],
+        [
+         1.5,
+         2.5
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2.4,
+         3.4
+        ],
+        [
+         2.3,
+         3.3
+        ],
+        [
+         2.2,
+         3.2
+        ],
+        [
+         2.1,
+         3.1
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "ATA CalMag",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         0.3,
+         0.6
+        ],
+        [
+         0.3,
+         0.6
+        ],
+        [
+         0.2,
+         0.4
+        ],
+        [
+         0.2,
+         0.4
+        ],
+        [
+         0.1,
+         0.3
+        ],
+        [
+         0.1,
+         0.3
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        [
+         0.1,
+         0.2
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Rootbastic",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        [
+         0.1,
+         0.3
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Coco Booster Uni",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        0.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Bloom Stimulator",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bloombastic",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.3,
+         0.6
+        ],
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Rokzbastic",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+         0.3,
+         0.6
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Silic Boost",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Atazyme",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Blossom Builder",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        null,
+        null,
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Root Stimulator",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        1,
+        [
+         0.5,
+         1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "PK 13-14",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        null,
+        null,
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "hydro",
+     "name": "B’cuzz Hydro + Bastics",
+     "vegWeeks": 2,
+     "flowerWeeks": 8,
+     "configSummary": "Guía oficial Atami Bastics + B’cuzz Hydro (diciembre de 2024): dosis en ml/L en cada riego, pH 5,5-5,8, EC 1,2-2,8. Base Hydro A+B en partes iguales (mismas dosis que Coco) más ATA Clean; última fase solo agua.",
+     "notes": [
+      "Correspondencia declarada: 10 columnas Atami (5 fases × 2) → Crecimiento 1-2, Floración 1-7, Floración 8 solo agua.",
+      "ATA Clean 0,1 ml/L: fila solo en esta variante; Atami indica un par de riegos por semana para limpiar bombas, filtros, goteros y tubos.",
+      "Bloombastic y Rokzbastic se solapan en Floración 4 ambos a 0,3-0,6 ml/L.",
+      "Atazyme desde Crecimiento 2; Booster Uni solo en Crecimiento 2.",
+      "Programa Complete UE alternativo (filas sin recordatorio): Blossom Builder sustituye a Bloombastic y Rokzbastic, Root Stimulator sustituye a Rootbastic; los dos programas no se suman. Las dosis base del Complete no están codificadas en la cuadrícula, salvo el conflicto Soil Floración 5 declarado (Complete 3,8-4,8 frente a Bastics 3,5-4,8).",
+      "PK 13-14 solo variante USA: fila alternativa declarada sin recordatorio; la base codificada sigue siendo Bastics UE."
+     ],
+     "rows": [
+      {
+       "product": "B’cuzz Hydro A",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         1,
+         2
+        ],
+        [
+         1.5,
+         2.5
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2.4,
+         3.4
+        ],
+        [
+         2.3,
+         3.3
+        ],
+        [
+         2.2,
+         3.2
+        ],
+        [
+         2.1,
+         3.1
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Hydro B",
+       "group": "Base",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         1,
+         2
+        ],
+        [
+         1.5,
+         2.5
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2.4,
+         3.4
+        ],
+        [
+         2.3,
+         3.3
+        ],
+        [
+         2.2,
+         3.2
+        ],
+        [
+         2.1,
+         3.1
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "ATA CalMag",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         0.2,
+         0.4
+        ],
+        [
+         0.2,
+         0.4
+        ],
+        [
+         0.2,
+         0.4
+        ],
+        [
+         0.2,
+         0.4
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        [
+         0.2,
+         0.3
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Rootbastic",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        [
+         0.1,
+         0.3
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Hydro Booster Uni",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        0.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Bloom Stimulator",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Bloombastic",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.3,
+         0.6
+        ],
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Rokzbastic",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+         0.3,
+         0.6
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Silic Boost",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Atazyme",
+       "group": "Estimulantes",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "ATA Clean",
+       "group": "Otros",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Blossom Builder",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        null,
+        null,
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        [
+         0.4,
+         0.8
+        ],
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "B’cuzz Root Stimulator",
+       "group": "Raíces",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        1,
+        [
+         0.5,
+         1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "PK 13-14",
+       "group": "PK",
+       "application": "Agua · ml/L",
+       "doseBasis": "water_ml_l",
+       "reminder": false,
+       "weeks": [
+        null,
+        null,
+        [
+         0.5,
+         1
+        ],
+        [
+         0.5,
+         1
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.6,
+         1.2
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        [
+         0.7,
+         1.4
+        ],
+        null
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Los tres Bastics",
+     "text": "Rootbastic para las raíces en crecimiento (0,1-0,3 ml/L), Bloombastic para la floración (0,6-1,2 ml/L), Rokzbastic para la maduración (0,6-1,2 ml/L): en Floración 4 se cruzan a media dosis. Son concentrados: medirlos con pipeta o jeringa."
+    },
+    {
+     "title": "Intervalos y EC",
+     "text": "Las dosis son indicaciones en intervalos: empezar por lo bajo, guiarse con la EC (1,2-2,8) y reservar los máximos para plantas fuertes en condiciones óptimas. Fertilizar en cada riego; con riego automático fertilizar en todos los riegos. pH: Soil 5,8-6,5, Coco 5,5-6,0, Hydro 5,5-5,8."
+    },
+    {
+     "title": "Reglas de parada",
+     "text": "Rootbastic se detiene después del crecimiento, Silic Boost después de Floración 4, Bloombastic después de Floración 4. La última fase (Floración 8) es solo agua. El programa Complete UE y el PK 13-14 de la variante USA son programas separados, no intercambiables con los Bastics."
+    }
+   ],
+   "sourceNote": "Guías oficiales Atami Bastics + B’cuzz Soil, Coco y Hydro UE (diciembre de 2024) como base, con programa Complete UE alternativo y PK 13-14 solo variante USA (enero de 2025) declarados — traducción al español."
+  }
+ ]
+}

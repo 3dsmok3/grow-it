@@ -1,0 +1,6554 @@
+{
+ "brands": [
+  {
+   "id": "hesi",
+   "name": "Hesi",
+   "method": "organo-minerale",
+   "intro": "Simple, concentrated Dutch line: a growth base (TNT Complex), dedicated flowering bases for soil, coco and hydroponics, plus a PK booster and enzymes. Low, steady doses, with the last week of flowering always on plain water only.",
+   "products": [
+    {
+     "name": "TNT Complex",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "3-2-3",
+     "tips": "Official dose 5 ml/L in the growth weeks, 2.5 ml/L for clones (Clone column of the schedule). Do not exceed the dose: Hesi warns that excess encourages stretching. Stop at the switch: in flowering, the flowering base takes over."
+    },
+    {
+     "name": "Bloom Complex",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "3-3-4",
+     "tips": "Flowering base for soil: 5 ml/L from Flowering 1 to Flowering 7. Flowering 8: plain water only (flush)."
+    },
+    {
+     "name": "Hesi Coco",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Flowering base for coco (single-component): 5 ml/L from Flowering 1 to Flowering 7. Available in versions for hard and soft water. Flowering 8: plain water only."
+    },
+    {
+     "name": "Hydro Growth",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Hydroponic growth base: 5 ml/L, 2.5 ml/L for very young plants and mother plants."
+    },
+    {
+     "name": "Hydro Bloom",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Hydroponic flowering base: 5 ml/L; PK 13/14 is added in the second half of flowering. Plain water only in the last week."
+    },
+    {
+     "name": "Phosphorus Plus",
+     "group": "PK booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "0-7-5",
+     "tips": "For the Terra line: 2.5 ml/L from Flowering 4 to Flowering 7, together with Bloom Complex. Stop in Flowering 8 (plain water only)."
+    },
+    {
+     "name": "PK 13/14",
+     "group": "PK booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "0-9-7",
+     "tips": "For Coco and Hydro: official steps 0.25 / 0.5 / 0.75 / 1.5 ml/L from Flowering 4 to Flowering 7. Stop one week before the end (Flowering 8 plain water only)."
+    },
+    {
+     "name": "Root Complex",
+     "group": "Roots",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "5 ml/L from Clone to Flowering 1, 1-2 times a week for young plants and in case of stress."
+    },
+    {
+     "name": "PowerZyme",
+     "group": "Enzymes",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "2 ml/L throughout the cycle up to Flowering 7, 1-2 times a week with nutrients and boosters. Do not use together with liquid-oxygen-based products."
+    },
+    {
+     "name": "Boost",
+     "group": "Stimulant",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "2 ml/L: one application at the start of flowering (Flowering 1), then 1-2 times a week from Flowering 4 to Flowering 7. Not used in Flowering 2-3 or in the flush."
+    },
+    {
+     "name": "SuperVit",
+     "group": "Vitamins",
+     "application": "Water · drops/L",
+     "doseBasis": "drops_l",
+     "npk": "",
+     "tips": "1 drop per 4.5 L of water at every feeding, from Clone to Flowering 7 (in the grid ≈0.22 drops/L, conversion stated). Stop in the flush."
+    }
+   ],
+   "variants": [
+    {
+     "id": "terra",
+     "name": "Terra",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Hesi 2022 schedule: Clone + 2 weeks of growth + 8 of flowering, the last on plain water only. Stated mapping onto the 4+8 grid: Clone→Vegetative 1, Growth 1→Vegetative 2, Growth 2 repeated in Vegetative 3-4.",
+     "notes": [
+      "Water according to the plant's needs, not according to the calendar (official Hesi guidance).",
+      "Flowering 8: flush with plain water only, with no fertilisers or boosters.",
+      "The Hesi schedules do not report EC values: dose by measure, not by EC (the nitrogen in TNT Complex is largely organic in origin).",
+      "In soil, Hesi advises feeding 1-2 times a week; the other waterings are plain water only."
+     ],
+     "rows": [
+      {
+       "product": "TNT Complex",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        5,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Bloom Complex",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Phosphorus Plus",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Root Complex",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "PowerZyme",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Boost",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "SuperVit",
+       "group": "Vitamins",
+       "application": "Water · drops/L",
+       "doseBasis": "drops_l",
+       "weeks": [
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        "water"
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "cocco",
+     "name": "Cocco",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Hesi 2022 schedule: Clone + 2 weeks of growth + 8 of flowering, the last on plain water only. Stated mapping onto the 4+8 grid: Clone→Vegetative 1, Growth 1→Vegetative 2, Growth 2 repeated in Vegetative 3-4.",
+     "notes": [
+      "Water according to the plant's needs, not according to the calendar (official Hesi guidance).",
+      "Flowering 8: flush with plain water only, with no fertilisers or boosters.",
+      "The Hesi schedules do not report EC values: dose by measure, not by EC (the nitrogen in TNT Complex is largely organic in origin).",
+      "In coco, fertilizer goes in at every watering."
+     ],
+     "rows": [
+      {
+       "product": "TNT Complex",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        5,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Hesi Coco",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "PK 13/14",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.25,
+        0.5,
+        0.75,
+        1.5,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Root Complex",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "PowerZyme",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Boost",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "SuperVit",
+       "group": "Vitamins",
+       "application": "Water · drops/L",
+       "doseBasis": "drops_l",
+       "weeks": [
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        "water"
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "idro",
+     "name": "Idroponica",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Hesi Hydro 2022 schedule: Clone + 2 weeks of growth + 8 of flowering, the last on plain water only. Stated mapping onto the 4+8 grid: Clone→Vegetative 1, Growth 1→Vegetative 2, Growth 2 repeated in Vegetative 3-4. Boosters identical to the other variants.",
+     "notes": [
+      "Water according to the plant's needs, not according to the calendar (official Hesi guidance).",
+      "Flowering 8: flush with plain water only, with no fertilisers or boosters.",
+      "The Hesi schedules do not report EC values: dose by measure, not by EC (the nitrogen in TNT Complex is largely organic in origin).",
+      "In hydroponics, fertilizer goes in at every watering; suitable for rockwool, Mapito and aeroponics."
+     ],
+     "rows": [
+      {
+       "product": "Hydro Growth",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        5,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Hydro Bloom",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "PK 13/14",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.25,
+        0.5,
+        0.75,
+        1.5,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Root Complex",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "PowerZyme",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "Boost",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        "water"
+       ],
+       "end": null
+      },
+      {
+       "product": "SuperVit",
+       "group": "Vitamins",
+       "application": "Water · drops/L",
+       "doseBasis": "drops_l",
+       "weeks": [
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        0.22,
+        "water"
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "How to use the Hesi line",
+     "text": "Prepare the water first, add the base for the week (TNT Complex in growth; Bloom Complex, Hesi Coco or Hydro Bloom in flowering) and mix; then the PK booster if scheduled, then the other additives one at a time, mixing each time. Adjust the pH last. In soil, feed 1-2 times a week; in coco and hydro, at every watering. Flowering week 8 is always plain water only."
+    },
+    {
+     "title": "Hesi EC and doses",
+     "text": "The official Hesi schedules do not give EC values and recommend dosing by measure: the nitrogen in TNT Complex is largely organic in origin and is not suited to being adjusted by EC in growth. With Hesi Coco in flowering, the EC meter can be used normally again."
+    }
+   ],
+   "sourceNote": "Official Hesi Terra, Coco and Hydro schedules (Hesi Plantenvoeding BV, 2022) — English translation, doses unchanged. Values rechecked on 16/12/2026 against the official PDFs."
+  },
+  {
+   "id": "mills",
+   "name": "Mills",
+   "method": "minerale",
+   "intro": "Dutch mineral line with five products: two-part base Basis A/B, Start-R for roots and start-up, Vitalize (silicon), C4 and Ultimate PK for flowering. A single schedule for soil, coco and hydro, with UK Standard and Advanced editions.",
+   "products": [
+    {
+     "name": "Basis A",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Part A of the two-part base: same dose as Basis B at every watering. Global edition: Tap from 1 ml/L in Vegetative 1 to 2 ml/L in Flowering 9 (Flowering 9 fed); Osmosis with increased Basis to compensate for the starting EC of 0.0, without CalMag. UK edition: Flowering 9 on plain water only. Official mixing order: Vitalize, then Basis A, then Basis B, then the stimulant, mixing at each step; pH last."
+    },
+    {
+     "name": "Basis B",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Part B of the two-part base: same dose as Basis A at every watering."
+    },
+    {
+     "name": "Start-R",
+     "group": "Roots",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Root and start-up stimulant. Global Tap: 1 ml/L in Vegetative 1, 2 in Vegetative 2, 1 in Flowering 1-2. Global Osmosis: 1 / 2 / 1.5 / 1.5. UK: 1 ml/L from Vegetative 1 to Flowering 2."
+    },
+    {
+     "name": "Vitalize",
+     "group": "Silicon",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Stabilised silicon. Global: 0.2 ml/L from Vegetative 1 to Flowering 4, 0.1 ml/L in Flowering 5-6, then stop. UK: 0.2 ml/L up to Flowering 4, 0.1 ml/L up to Flowering 8. Add it first. As a foliar spray: 0.1 ml/L, one pass of fine mist."
+    },
+    {
+     "name": "C4",
+     "group": "Stimulant",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Flowering stimulant. Global Tap: 0.5 ml/L in Flowering 2, 1 in Flowering 3, 1.5 in Flowering 4-6. Global Osmosis: 1 in Flowering 2, 2 in Flowering 3-6. UK Standard: 0.5 in Flowering 3, 1 in Flowering 4, 1.5 in Flowering 5, 1 in Flowering 6. UK Advanced: from Flowering 2 to Flowering 8."
+    },
+    {
+     "name": "Ultimate PK",
+     "group": "PK booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Late-flowering PK booster. Global Tap: 2 ml/L in Flowering 5-6, 2.5 in Flowering 7-8, 2 in Flowering 9. Global Osmosis: 2 in Flowering 5-6, 3.5 in Flowering 7-8, 2 in Flowering 9. UK Standard: 2 in Flowering 5-6, 2.5 in Flowering 7-8. UK Advanced: 1 in Flowering 4, then 2 and 2.5."
+    },
+    {
+     "name": "CalMag",
+     "group": "Calcium/Magnesium",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Only where applicable. UK edition: official stepped table to bring the starting EC of the water to 0.7: EC 0→0.77; 0.1→0.66; 0.2→0.55; 0.3→0.44; 0.4→0.33; 0.5→0.22; 0.6→0.11; from 0.7 upward→0 ml/L. Global Tap edition: no official table, approximate guidance of about 1 ml/L and prevention at 1 ml/L once a week. Global Osmosis edition: no CalMag, compensation is done with increased Basis (never double compensation). In the grid it has no weekly dose because it depends on the water, not on the week."
+    }
+   ],
+   "variants": [
+    {
+     "id": "globale-rubinetto",
+     "name": "Rubinetto (globale IT)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Mills schedule, Italian global edition, Tap variant (starting EC 0.7): Vegetative 1-2 and Flowering 1-9. Flowering 9 is fed (Basis 2 + Ultimate PK 2 ml/L) and is shown in the End of cycle column. Vegetative 3-4 are not part of the official schedule.",
+     "notes": [
+      "Mixing order: Vitalize, Basis A, Basis B, stimulant, mixing at each step; adjust the pH last.",
+      "Mills provides 2 weeks of vegetative growth: Vegetative 3-4 are not part of the official schedule and stay empty in the grid (repeating Vegetative 2 is not official).",
+      "EC: peak 2.6-2.8; in Flowering 9, EC 1.8-2.0. Stated pH 5.5-6.5.",
+      "CalMag in this edition: no official stepped table; approximate guidance of about 1 ml/L, prevention 1 ml/L once a week. The UK stepped table is not applied to the global edition.",
+      "A distinct edition from the UK one (Standard/Advanced, Flowering 9 on plain water only): do not mix the two editions."
+     ],
+     "rows": [
+      {
+       "product": "Basis A",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        2,
+        2.5,
+        3.5,
+        4,
+        3.5,
+        3.5,
+        3,
+        3
+       ],
+       "end": 2
+      },
+      {
+       "product": "Basis B",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        2,
+        2.5,
+        3.5,
+        4,
+        3.5,
+        3.5,
+        3,
+        3
+       ],
+       "end": 2
+      },
+      {
+       "product": "Start-R",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        null,
+        null,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Vitalize",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "C4",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        1,
+        1.5,
+        1.5,
+        1.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Ultimate PK",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        2.5,
+        2.5
+       ],
+       "end": 2
+      },
+      {
+       "product": "CalMag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "globale-osmosi",
+     "name": "Osmosi (globale IT)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Mills schedule, Italian global edition, Osmosis variant (starting EC 0.0): EC compensation is done with increased Basis, with no CalMag row. Flowering 9 fed (Basis 3.5 + Ultimate PK 2 ml/L) in the End of cycle column. Vegetative 3-4 are not part of the official schedule.",
+     "notes": [
+      "Mixing order: Vitalize, Basis A, Basis B, stimulant, mixing at each step; adjust the pH last.",
+      "Mills provides 2 weeks of vegetative growth: Vegetative 3-4 are not part of the official schedule and stay empty in the grid (repeating Vegetative 2 is not official).",
+      "No CalMag in this variant: also applying the UK stepped table would be double compensation.",
+      "Stated limitation: the Basis Osmosis sequence transcribed in the specification contains 12 values for the 11 Vegetative 1-Flowering 9 columns. Encoded here are Flowering 3-6 at 5 ml/L, Flowering 7-8 at 4.5 and Flowering 9 at 3.5 (last transcribed value): the count of weeks at 5 ml/L needs to be rechecked against the official page.",
+      "Vitalize is not listed separately for Osmosis in the specification: the dose of the Tap variant is shown (0.2 ml/L up to Flowering 4, 0.1 in Flowering 5-6), to be rechecked against the official page.",
+      "A distinct edition from the UK one (Standard/Advanced, Flowering 9 on plain water only): do not mix the two editions."
+     ],
+     "rows": [
+      {
+       "product": "Basis A",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        2.5,
+        null,
+        null,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4.5,
+        4.5
+       ],
+       "end": 3.5
+      },
+      {
+       "product": "Basis B",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        2.5,
+        null,
+        null,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4.5,
+        4.5
+       ],
+       "end": 3.5
+      },
+      {
+       "product": "Start-R",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        null,
+        null,
+        1.5,
+        1.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Vitalize",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "C4",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        2,
+        2,
+        2,
+        2,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Ultimate PK",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        3.5,
+        3.5
+       ],
+       "end": 2
+      }
+     ]
+    },
+    {
+     "id": "standard-uk",
+     "name": "Standard (UK)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Mills schedule, UK edition (official UK distributor), tap water with starting EC 0.7: a distinct edition from the Italian global edition. Flowering 9 = flush on plain water only, stated in the End of cycle column. Vegetative 3-4 are not part of the official schedule.",
+     "notes": [
+      "Mixing order: Vitalize, Basis A, Basis B, stimulant, mixing at each step; adjust the pH last.",
+      "Mills provides 2 weeks of vegetative growth: Vegetative 3-4 are not part of the official schedule and stay empty in the grid (repeating Vegetative 2 is not official).",
+      "Stated pH: 5.8-6.2 in hydro and coco, 6.4-6.5 in soil.",
+      "The EC values in the table assume a starting EC of 0.7 and are indicative. UK Standard EC: from 1.4-1.6 in Vegetative 1 to 2.3-2.5 in Flowering 5.",
+      "UK edition CalMag: official stepped table to bring the starting EC to 0.7 (see product tips); valid only for this edition.",
+      "A distinct edition from the Italian global edition (Tap/Osmosis, Flowering 9 fed): do not mix the two editions."
+     ],
+     "rows": [
+      {
+       "product": "Basis A",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        null,
+        null,
+        2.5,
+        3,
+        3,
+        3,
+        3.5,
+        3.5,
+        3,
+        3
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Basis B",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        null,
+        null,
+        2.5,
+        3,
+        3,
+        3,
+        3.5,
+        3.5,
+        3,
+        3
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Start-R",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Vitalize",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+       ],
+       "end": null
+      },
+      {
+       "product": "C4",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        1,
+        1.5,
+        1,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Ultimate PK",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        2.5,
+        2.5
+       ],
+       "end": null
+      },
+      {
+       "product": "CalMag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "advanced-uk",
+     "name": "Advanced (UK)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Mills schedule, UK edition (official UK distributor), tap water with starting EC 0.7: a distinct edition from the Italian global edition. Flowering 9 = flush on plain water only, stated in the End of cycle column. Vegetative 3-4 are not part of the official schedule.",
+     "notes": [
+      "Mixing order: Vitalize, Basis A, Basis B, stimulant, mixing at each step; adjust the pH last.",
+      "Mills provides 2 weeks of vegetative growth: Vegetative 3-4 are not part of the official schedule and stay empty in the grid (repeating Vegetative 2 is not official).",
+      "Stated pH: 5.8-6.2 in hydro and coco, 6.4-6.5 in soil.",
+      "The EC values in the table assume a starting EC of 0.7 and are indicative. Higher UK Advanced EC: up to 2.5-2.7 in Flowering 5. Variant recommended by the manufacturer for experienced growers.",
+      "UK edition CalMag: official stepped table to bring the starting EC to 0.7 (see product tips); valid only for this edition.",
+      "A distinct edition from the Italian global edition (Tap/Osmosis, Flowering 9 fed): do not mix the two editions."
+     ],
+     "rows": [
+      {
+       "product": "Basis A",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        null,
+        null,
+        2.5,
+        3,
+        3,
+        3,
+        3.5,
+        3.5,
+        3,
+        3
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Basis B",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        2,
+        null,
+        null,
+        2.5,
+        3,
+        3,
+        3,
+        3.5,
+        3.5,
+        3,
+        3
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Start-R",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        null,
+        null,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Vitalize",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+       ],
+       "end": null
+      },
+      {
+       "product": "C4",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        1,
+        1,
+        1.5,
+        1,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "Ultimate PK",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        2,
+        2,
+        2.5,
+        2.5
+       ],
+       "end": null
+      },
+      {
+       "product": "CalMag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Standard or Advanced?",
+     "text": "Standard is the reference schedule: C4 from Flowering 3 and Ultimate PK from Flowering 5. Advanced brings C4 and Ultimate PK forward and extends them, with higher EC values, and is intended for experienced growers. Basis, Start-R and Vitalize stay the same in both variants."
+    },
+    {
+     "title": "CalMag and starting EC",
+     "text": "The EC values in the UK table assume water with an EC of 0.7. With softer water, the official CalMag table gives the dose to bring the starting EC to 0.7 (from 0.77 ml/L at EC 0 down to 0 from EC 0.7 upward). Do not apply this table to the Osmosis variant of the global edition, which already compensates with increased Basis."
+    }
+   ],
+   "sourceNote": "Official Mills schedules: Italian global edition (Tap and Osmosis) as the main edition; UK Standard and Advanced edition stated as a distinct edition (official UK distributor) — English translation. Stated limitations: two Italian reduced-dose tables with illegible headings are not encoded; the transcribed Basis Osmosis sequence contains one value too many for the V1-F9 columns (see the note for the Osmosis variant)."
+  },
+  {
+   "id": "dutchpro",
+   "name": "DutchPro",
+   "method": "minerale",
+   "intro": "Dutch mineral line with separate two-part bases for soil and for hydro/coco, in versions for hard water and RO/soft water. The bases are dosed as a range up to the target EC; the shared additives (Silica, Take Root, Explode, Multi Total) complete the V25.1 schedule.",
+   "products": [
+    {
+     "name": "Original Grow A&B (Terra)",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "3-2-5 (totale A+B)",
+     "tips": "Two-part growth base for soil: A and B in equal parts, dose for each part. V25.1: RO/soft water 2.0-5.0 ml/L; hard water 2.0-3.5 ml/L. Add up to the target EC."
+    },
+    {
+     "name": "Original Bloom A&B (Terra)",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "4-1-6 (totale A+B)",
+     "tips": "Two-part flowering base for soil: A and B in equal parts. V25.1: RO 2.0-5.0 ml/L; hard 2.0-3.5 ml/L."
+    },
+    {
+     "name": "Original Grow A&B (Idro/Cocco)",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "1-2-5 (totale A+B)",
+     "tips": "Growth base for hydro and coco: A and B in equal parts. V25.1: RO 2.0-5.0 ml/L; hard 2.0-4.0 ml/L."
+    },
+    {
+     "name": "Original Bloom A&B (Idro/Cocco)",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "4-1-5 (totale A+B)",
+     "tips": "Flowering base for hydro and coco: A and B in equal parts. V25.1: RO 2.0-5.0 ml/L; hard 2.0-4.0 ml/L."
+    },
+    {
+     "name": "Silica - Von Liebig Special",
+     "group": "Silicon",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Silicon: 0.4 ml/L from Vegetative 1 to Flowering 8 in all V25.1 variants."
+    },
+    {
+     "name": "Multi Total",
+     "group": "Additive",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Humic/fulvic acids and microorganisms: 2 ml/L at the first watering of Vegetative 1, then 1 ml/L in Flowering 1, 3, 5 and 7."
+    },
+    {
+     "name": "Take Root",
+     "group": "Roots",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Root stimulant: 1 ml/L from Vegetative 1 to Flowering 2."
+    },
+    {
+     "name": "Explode",
+     "group": "Booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Flowering booster: 0.5 ml/L in Flowering 3-4, 1 in Flowering 5-6, 1.5 in Flowering 7-8."
+    },
+    {
+     "name": "Calmag",
+     "group": "Calcium/Magnesium",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Optional: 0.1-1 ml/L from Vegetative 1 to Flowering 8. The V25.1 schedule does not state an EC threshold: with hard water and healthy plants it is generally not needed."
+    },
+    {
+     "name": "Amino Strength",
+     "group": "Additive",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Optional: 0.4 ml/L once a week from Vegetative 1 to Flowering 8."
+    },
+    {
+     "name": "Keep It Clean",
+     "group": "Cleaning",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "0.1 ml/L from Vegetative 1 to Flowering 8 and the only product in the Flush week (End of cycle column). Useful with drippers and misters."
+    },
+    {
+     "name": "Leaf Green",
+     "group": "Foliar",
+     "application": "Foliar spray",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Optional foliar spray once a week from Vegetative 1 to Flowering 2: spray it on the leaves, it does not go in the solution. The schedule does not state a dose in ml/L, so in the grid it has no numerical value."
+    }
+   ],
+   "variants": [
+    {
+     "id": "terra-ro",
+     "name": "Terra · Acqua RO/dolce",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official DutchPro V25.1 schedule without additional CO2. The schedule provides 2 vegetative weeks: stated mapping onto the 4+8 grid with Vegetative 2 repeated in Vegetative 3-4 for the bases (continuous additives stay unchanged). Flush week in the End of cycle column: Keep It Clean 0.1 ml/L only.",
+     "notes": [
+      "Base A and B in equal parts: the range in the grid is the dose of each part, to be added up to the target EC. Target EC: vegetative growth 1.8-2.0; flowering 1.8-2.4. pH 5.8-6.5.",
+      "Multi Total in Vegetative 1 must be given at the first watering (2 ml/L).",
+      "Leaf Green is a weekly foliar spray from Vegetative 1 to Flowering 2 with no ml/L dose in the schedule: in the grid it has no numerical value."
+     ],
+     "rows": [
+      {
+       "product": "Original Grow A&B (Terra)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Original Bloom A&B (Terra)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Silica - Von Liebig Special",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4
+       ],
+       "end": null
+      },
+      {
+       "product": "Multi Total",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        null,
+        null,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Take Root",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Explode",
+       "group": "Booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        1,
+        1,
+        1.5,
+        1.5
+       ],
+       "end": null
+      },
+      {
+       "product": "Calmag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Amino Strength",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Keep It Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+       ],
+       "end": 0.1
+      },
+      {
+       "product": "Leaf Green",
+       "group": "Foliar",
+       "application": "Foliar spray",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "terra-dura",
+     "name": "Terra · Acqua dura",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official DutchPro V25.1 schedule without additional CO2. The schedule provides 2 vegetative weeks: stated mapping onto the 4+8 grid with Vegetative 2 repeated in Vegetative 3-4 for the bases (continuous additives stay unchanged). Flush week in the End of cycle column: Keep It Clean 0.1 ml/L only.",
+     "notes": [
+      "Base A and B in equal parts: the range in the grid is the dose of each part, to be added up to the target EC. Target EC: vegetative growth 1.8-2.0; flowering 1.8-2.3. pH 5.8-6.5.",
+      "Multi Total in Vegetative 1 must be given at the first watering (2 ml/L).",
+      "Leaf Green is a weekly foliar spray from Vegetative 1 to Flowering 2 with no ml/L dose in the schedule: in the grid it has no numerical value."
+     ],
+     "rows": [
+      {
+       "product": "Original Grow A&B (Terra)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Original Bloom A&B (Terra)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ],
+        [
+         2,
+         3.5
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Silica - Von Liebig Special",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4
+       ],
+       "end": null
+      },
+      {
+       "product": "Multi Total",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        null,
+        null,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Take Root",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Explode",
+       "group": "Booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        1,
+        1,
+        1.5,
+        1.5
+       ],
+       "end": null
+      },
+      {
+       "product": "Calmag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Amino Strength",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Keep It Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+       ],
+       "end": 0.1
+      },
+      {
+       "product": "Leaf Green",
+       "group": "Foliar",
+       "application": "Foliar spray",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "idro-cocco-ro",
+     "name": "Idro/Cocco · Acqua RO/dolce",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official DutchPro V25.1 schedule without additional CO2. The schedule provides 2 vegetative weeks: stated mapping onto the 4+8 grid with Vegetative 2 repeated in Vegetative 3-4 for the bases (continuous additives stay unchanged). Flush week in the End of cycle column: Keep It Clean 0.1 ml/L only.",
+     "notes": [
+      "Base A and B in equal parts: the range in the grid is the dose of each part, to be added up to the target EC. Target EC: vegetative growth 1.8-2.0; flowering 1.8-2.4. pH 5.8-6.2.",
+      "Multi Total in Vegetative 1 must be given at the first watering (2 ml/L).",
+      "Leaf Green is a weekly foliar spray from Vegetative 1 to Flowering 2 with no ml/L dose in the schedule: in the grid it has no numerical value."
+     ],
+     "rows": [
+      {
+       "product": "Original Grow A&B (Idro/Cocco)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Original Bloom A&B (Idro/Cocco)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         5
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Silica - Von Liebig Special",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4
+       ],
+       "end": null
+      },
+      {
+       "product": "Multi Total",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        null,
+        null,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Take Root",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Explode",
+       "group": "Booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        1,
+        1,
+        1.5,
+        1.5
+       ],
+       "end": null
+      },
+      {
+       "product": "Calmag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Amino Strength",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Keep It Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+       ],
+       "end": 0.1
+      },
+      {
+       "product": "Leaf Green",
+       "group": "Foliar",
+       "application": "Foliar spray",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "idro-cocco-dura",
+     "name": "Idro/Cocco · Acqua dura",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official DutchPro V25.1 schedule without additional CO2. The schedule provides 2 vegetative weeks: stated mapping onto the 4+8 grid with Vegetative 2 repeated in Vegetative 3-4 for the bases (continuous additives stay unchanged). Flush week in the End of cycle column: Keep It Clean 0.1 ml/L only.",
+     "notes": [
+      "Base A and B in equal parts: the range in the grid is the dose of each part, to be added up to the target EC. Target EC: vegetative growth 1.8-2.0; flowering 1.8-2.4. pH 5.8-6.2.",
+      "Multi Total in Vegetative 1 must be given at the first watering (2 ml/L).",
+      "Leaf Green is a weekly foliar spray from Vegetative 1 to Flowering 2 with no ml/L dose in the schedule: in the grid it has no numerical value."
+     ],
+     "rows": [
+      {
+       "product": "Original Grow A&B (Idro/Cocco)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Original Bloom A&B (Idro/Cocco)",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Silica - Von Liebig Special",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4
+       ],
+       "end": null
+      },
+      {
+       "product": "Multi Total",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        null,
+        null,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Take Root",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Explode",
+       "group": "Booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        1,
+        1,
+        1.5,
+        1.5
+       ],
+       "end": null
+      },
+      {
+       "product": "Calmag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        },
+        {
+         "v": [
+          0.1,
+          1
+         ],
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Amino Strength",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        },
+        {
+         "v": 0.4,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Keep It Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+       ],
+       "end": 0.1
+      },
+      {
+       "product": "Leaf Green",
+       "group": "Foliar",
+       "application": "Foliar spray",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Dosing the bases by EC",
+     "text": "The DutchPro V25.1 bases are ranges: add A and B in equal parts until you reach the target EC for the phase (vegetative growth 1.8-2.0; flowering 1.8-2.4, or 1.8-2.3 in Terra with hard water). Choose the variant according to substrate and water hardness: RO/soft and hard have different ranges."
+    },
+    {
+     "title": "Flush and Keep It Clean",
+     "text": "After Flowering 8, the V25.1 schedule provides a Flush week in which the only product is Keep It Clean at 0.1 ml/L: in the grid it is shown in the End of cycle column."
+    }
+   ],
+   "sourceNote": "Official DutchPro V25.1 schedule (soil and hydro/coco, hard water and RO) — English translation. Data from transcriptions rechecked on 16/12/2026 against the official V25.1 charts with cross-checking, because the manufacturer's domain cannot be read via text fetch and the V25.1 PDF has no extractable text."
+  },
+  {
+   "id": "shogun",
+   "name": "Shogun",
+   "method": "minerale",
+   "intro": "British mineral line with dedicated Samurai bases for coco, soil and hydroponics and targeted additives: Katana Roots for the roots, Sumo Active Boost and PK Warrior 9/18 in flowering, Dragon Force as the finisher in Flowering 8 without a base.",
+   "products": [
+    {
+     "name": "Samurai Coco A&B",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Two-part base for coco: A and B in equal parts (dose in the grid for each part). LED chart: Vegetative 2.5→3; Flowering 3.5→2; Flowering 8 without a base."
+    },
+    {
+     "name": "Samurai Terra Grow",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Soil base in vegetative growth: 2 ml/L in Vegetative 1-2, 2.5 in Vegetative 3-4 (LED chart, water EC about 0.4)."
+    },
+    {
+     "name": "Samurai Terra Bloom",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "5-2-6",
+     "tips": "Soil base in flowering: 3.5 ml/L in Flowering 1-3, 2.5 in Flowering 4, 2 in Flowering 5-7. Flowering 8 without a base."
+    },
+    {
+     "name": "Samurai Hydro Grow A&B",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Hydroponic growth base: the product page states 2-3 ml/L for each part. There is no printed Hydro chart: the official schedule is the Shogun calculator, so no weekly dose is shown in the grid."
+    },
+    {
+     "name": "Samurai Hydro Bloom A&B",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Hydroponic flowering base (hard- and soft-water versions): 2-3 ml/L for each part from the product page; weekly doses only from the official calculator."
+    },
+    {
+     "name": "Start",
+     "group": "Roots",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "4 ml/L in the 2 weeks of cuttings and seedlings, before Vegetative 1: outside the 4+8 grid, so in the grid it has no numerical value."
+    },
+    {
+     "name": "Katana Roots",
+     "group": "Roots",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "5 ml/L in the cuttings/seedlings weeks, then 0.2 ml/L from Vegetative 1 to Flowering 3. Reduce or stop once the roots are well developed."
+    },
+    {
+     "name": "Silicon",
+     "group": "Silicon",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "1 ml/L from Vegetative 1 to Flowering 7. Premix in about 5 L of water and bring it to about pH 6.5 before adding it, because on its own it raises the pH."
+    },
+    {
+     "name": "ZenZym",
+     "group": "Enzymes",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "2.5 ml/L from Vegetative 1 to Flowering 7, to keep the root zone clean."
+    },
+    {
+     "name": "Sumo Active Boost",
+     "group": "Stimulant",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "2 ml/L from Flowering 1 to Flowering 8 (chart version, stable in the tank for up to 14 days)."
+    },
+    {
+     "name": "Sumo Boost",
+     "group": "Stimulant",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Original version for hand watering: not suitable for active hydro systems, to be used within 24 hours of mixing. The chart shows the Active version, so Sumo Boost does not have a separate numerical row."
+    },
+    {
+     "name": "PK Warrior 9/18",
+     "group": "PK booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "0-9-18",
+     "tips": "1 ml/L in Flowering 4, 0.5 ml/L in Flowering 5-7."
+    },
+    {
+     "name": "Dragon Force",
+     "group": "Ripening",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "4 ml/L in Flowering 8, on its own with Sumo Active Boost: in Flowering 8 the base is suspended. After Flowering 8, a final week on plain water only."
+    },
+    {
+     "name": "CalMag",
+     "group": "Calcium/Magnesium",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Dependent on the water EC: EC 0-0.2 → 0.5-1 ml/L; with Light Mix soil always 0.5-1 ml/L. Official calculator by EC: 0→1; 0.2→1; 0.4→0.5; 0.6→0 ml/L. At an EC of about 0.4 the printed chart states no CalMag, while the official calculator states 0.5 ml/L: a stated official divergence, not merged. In the grid it has no weekly dose because it depends on the water."
+    },
+    {
+     "name": "Geisha Foliar",
+     "group": "Foliar",
+     "application": "Foliar spray",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Ready-to-use spray, 300-375 ml/m², in the weeks Vegetative 2, Vegetative 4, Flowering 2 and Flowering 4 (official rhythm every 2 weeks). The dose is per surface area (ml/m²) and not in ml/L: in the grid it is shown as 300-375 with foliar spray application."
+    }
+   ],
+   "variants": [
+    {
+     "id": "coco",
+     "name": "Coco",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Shogun LED Coco and Soil chart (water EC about 0.4): 2 weeks of cuttings/seedlings outside the grid, Vegetative 1-4, Flowering 1-8, then a final week on plain water only. In Flowering 8: Dragon Force + Sumo Active Boost without a base.",
+     "notes": [
+      "pH: chart 5.5-6.5; official calculator 5.5-6.0 (both stated).",
+      "LED chart: with HPS lamps, reduce the target EC by 15-20%.",
+      "CalMag dependent on the water EC (see product tips): at an EC of about 0.4 the official chart and calculator diverge.",
+      "Geisha Foliar: ready-to-use spray 300-375 ml/m² in Vegetative 2, Vegetative 4, Flowering 2, Flowering 4.",
+      "The official Shogun calculator gives lower bases than the printed chart for coco (by 0.75-1.15 ml/L) and almost matching ones for soil: chart and calculator are both official and must not be averaged.",
+      "Geisha Foliar in the grid: 300-375 ml/m² in Vegetative 2, Vegetative 4, Flowering 2 and Flowering 4 (rhythm every 2 weeks). After Flowering 8: final week on plain water only (End of cycle column)."
+     ],
+     "rows": [
+      {
+       "product": "Samurai Coco A&B",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        2.5,
+        3,
+        3,
+        3.5,
+        3.5,
+        3.5,
+        3,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Katana Roots",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Silicon",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "ZenZym",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sumo Active Boost",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "end": null
+      },
+      {
+       "product": "PK Warrior 9/18",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Dragon Force",
+       "group": "Ripening",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+       ],
+       "end": null
+      },
+      {
+       "product": "Start",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "CalMag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Geisha Foliar",
+       "group": "Foliar",
+       "application": "Foliar spray · ml/m²",
+       "doseBasis": "foliar_ml_m2",
+       "weeks": [
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "terra",
+     "name": "Terra",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Shogun LED Coco and Soil chart (water EC about 0.4): 2 weeks of cuttings/seedlings outside the grid, Vegetative 1-4, Flowering 1-8, then a final week on plain water only. In Flowering 8: Dragon Force + Sumo Active Boost without a base.",
+     "notes": [
+      "pH: chart 5.5-6.5; official calculator 5.5-6.0 (both stated).",
+      "LED chart: with HPS lamps, reduce the target EC by 15-20%.",
+      "CalMag dependent on the water EC (see product tips): at an EC of about 0.4 the official chart and calculator diverge.",
+      "Geisha Foliar: ready-to-use spray 300-375 ml/m² in Vegetative 2, Vegetative 4, Flowering 2, Flowering 4.",
+      "The official Shogun calculator gives lower bases than the printed chart for coco (by 0.75-1.15 ml/L) and almost matching ones for soil: chart and calculator are both official and must not be averaged.",
+      "Geisha Foliar in the grid: 300-375 ml/m² in Vegetative 2, Vegetative 4, Flowering 2 and Flowering 4 (rhythm every 2 weeks). After Flowering 8: final week on plain water only (End of cycle column)."
+     ],
+     "rows": [
+      {
+       "product": "Samurai Terra Grow",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2.5,
+        2.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Samurai Terra Bloom",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        3.5,
+        3.5,
+        3.5,
+        2.5,
+        2,
+        2,
+        2,
+        null
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Katana Roots",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Silicon",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "ZenZym",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Sumo Active Boost",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "end": null
+      },
+      {
+       "product": "PK Warrior 9/18",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Dragon Force",
+       "group": "Ripening",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4
+       ],
+       "end": null
+      },
+      {
+       "product": "Start",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "CalMag",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Geisha Foliar",
+       "group": "Foliar",
+       "application": "Foliar spray · ml/m²",
+       "doseBasis": "foliar_ml_m2",
+       "weeks": [
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        [
+         300,
+         375
+        ],
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Flowering 8 without a base",
+     "text": "In Flowering 8 the Samurai base is suspended: Dragon Force 4 ml/L and Sumo Active Boost 2 ml/L remain. After Flowering 8 the chart provides a final week on plain water only. In soil, feed at every watering or every 2-3 waterings depending on how much the substrate is already fertilised."
+    },
+    {
+     "title": "CalMag according to the water",
+     "text": "Shogun CalMag does not have a fixed dose: with water EC 0-0.2 the chart states 0.5-1 ml/L; with Light Mix soil always 0.5-1 ml/L. At an EC of about 0.4 the printed chart states no CalMag while the official calculator states 0.5 ml/L: this is a divergence between two official sources, stated and not merged into a single value."
+    }
+   ],
+   "sourceNote": "Official Shogun LED Coco and Soil chart and official Shogun calculator — English translation. Printed doses from a transcription rechecked on 16/12/2026 against the official PDF (doses in graphics, not extractable as text); notes, CalMag and pH/EC read on the official PDF."
+  },
+  {
+   "id": "green-house-feeding",
+   "name": "Green House Feeding",
+   "method": "minerale",
+   "intro": "Dutch powders in two lines: Bio (organic, to be mixed into the substrate with an 8-week release) and Mineral (single-component soluble powders by flowering duration: Short Flowering, Hybrids, Long Flowering, plus Booster PK+ and Calcium).",
+   "products": [
+    {
+     "name": "BioGrow",
+     "group": "Organic base",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "7-2-4",
+     "tips": "Mix into the substrate (soil, coco or similar) at transplanting or as a top-dress worked into the top layer: 3-5 g/L of substrate in vegetative growth, steady release for 8 weeks. Half dose for 2-3-week-old seedlings; reduce with pre-fertilised substrates or vegetative growth under 8 weeks; second application if vegetative growth exceeds 8 weeks. Mother plants: 3-5 g/L every two months as a top-dress."
+    },
+    {
+     "name": "BioBloom",
+     "group": "Organic base",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "4-9-9",
+     "tips": "Mix into the substrate or apply as a top-dress: release for 8 weeks. 8-week flowering: single dose 3-5 g/L in Flowering 1. 10-week flowering: 2-3 g/L in Flowering 1 and 1 g/L in Flowering 3. 12-week flowering: 3 g/L in Flowering 1 and a second dose in Flowering 5 (2 g/L on the official \"How to use it\" page; 1 g/L on another official page and in the catalogue: stated divergence). Reduce for undemanding plants and pre-fertilised substrates."
+    },
+    {
+     "name": "BioEnhancer",
+     "group": "Activator",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "1-0-8",
+     "tips": "In watering 0.5-1 g/L every two weeks throughout the cycle, after transplanting for the roots; foliar 3-5 g/10 L; seed treatment 0.5-1 g/L. Use within 24 hours of mixing. In coco, first bring the water pH to 5.0."
+    },
+    {
+     "name": "Grow",
+     "group": "Mineral base",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "",
+     "tips": "Mineral powder base for growth, mother plants, seedlings and rooted cuttings: seedlings/cuttings 2.5-5 g/10 L (0.25-0.5 g/L), mother plants 10 g/10 L (1 g/L). In the professional tables it is the base for the growth phases (\"Grow / Short Flower\" row, etc.). Recommended pH 5.5-6.0."
+    },
+    {
+     "name": "Short Flowering",
+     "group": "Mineral base",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "16-6-26",
+     "tips": "Single-component mineral powder for short-flowering varieties (up to 8 weeks), from the start to the end of the cycle. Official simple schedule: young plants 2.5-5 g/10 L, growth/flowering 10 g/10 L (1 g/L); professional tables by substrate in the grid. Stop feeding 10 days before harvest."
+    },
+    {
+     "name": "Hybrids",
+     "group": "Mineral base",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "15-7-22",
+     "tips": "For medium-flowering hybrid varieties (9 weeks in the professional tables). Same simple schedule: young plants 2.5-5 g/10 L, growth/flowering 10 g/10 L."
+    },
+    {
+     "name": "Long Flowering",
+     "group": "Mineral base",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "18-12-18",
+     "tips": "For long-flowering varieties (12 weeks in the professional tables). Same simple schedule: young plants 2.5-5 g/10 L, growth/flowering 10 g/10 L. Simple-schedule pH: growth 5.5-5.8, flowering 5.8-6.8."
+    },
+    {
+     "name": "Booster PK+",
+     "group": "PK booster",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "0-30-27",
+     "tips": "Mineral PK booster to be used together with the base. Official simple schedule: Flowering 3-4: 2-3 g/10 L; Flowering 5-6: 3-4 g/10 L; Flowering 7-8: 4-5 g/10 L. In the professional tables the weekly steps are in the grid. Recommended pH 5.8-6.5."
+    },
+    {
+     "name": "Calcium",
+     "group": "Calcium",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "",
+     "tips": "Calcium to add with RO, rain or very soft water: first bring the water EC to 0.3-0.4. The professional tables are calculated with water EC 0.0 and include the Calcium row. Do not use CalMag with the mineral line (official instruction: calcium nitrate incompatibility)."
+    },
+    {
+     "name": "CalMag",
+     "group": "Calcium/Magnesium",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "",
+     "tips": "Calcium/Magnesium product of the line: the official instructions for the mineral line say not to use CalMag together with the mineral powders and to use Calcium instead. It therefore has no row in the mineral variants; dose from the product label."
+    }
+   ],
+   "variants": [
+    {
+     "id": "bio-8",
+     "name": "Bio · Fioritura 8 settimane",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Bio line: BioGrow mixed into the substrate at the start of vegetative growth (8-week release), BioBloom as a single dose at the start of flowering according to the cycle length, BioEnhancer in the watering every two weeks.",
+     "notes": [
+      "Unit: grams per litre of SUBSTRATE (not of water) for BioGrow and BioBloom.",
+      "Beneficial white mycelium may appear on the substrate: it must not be removed, it disappears after a few days (official notice).",
+      "With pre-fertilised substrates, reduce the doses; 2-3-week-old seedlings at half dose.",
+      "Stated official divergence: the official \"How to use Bio Feeding\" and FAQ pages state BioGrow 3-5 g/L and mother plants 3-5 g/L every two months (values in the grid); the official \"How to use it\" page states 3 g/L and mother plants 2-3 g/L."
+     ],
+     "rows": [
+      {
+       "product": "BioGrow",
+       "group": "Organic base",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        [
+         3,
+         5
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "BioBloom",
+       "group": "Organic base",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        [
+         3,
+         5
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "BioEnhancer",
+       "group": "Activator",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "bio-10",
+     "name": "Bio · Fioritura 10 settimane",
+     "vegWeeks": 4,
+     "flowerWeeks": 10,
+     "configSummary": "Official Bio line: BioGrow mixed into the substrate at the start of vegetative growth (8-week release), BioBloom as a single dose at the start of flowering according to the cycle length, BioEnhancer in the watering every two weeks.",
+     "notes": [
+      "Unit: grams per litre of SUBSTRATE (not of water) for BioGrow and BioBloom.",
+      "Beneficial white mycelium may appear on the substrate: it must not be removed, it disappears after a few days (official notice).",
+      "With pre-fertilised substrates, reduce the doses; 2-3-week-old seedlings at half dose.",
+      "Stated official divergence: the official \"How to use Bio Feeding\" and FAQ pages state BioGrow 3-5 g/L and mother plants 3-5 g/L every two months (values in the grid); the official \"How to use it\" page states 3 g/L and mother plants 2-3 g/L."
+     ],
+     "rows": [
+      {
+       "product": "BioGrow",
+       "group": "Organic base",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        [
+         3,
+         5
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "BioBloom",
+       "group": "Organic base",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        [
+         2,
+         3
+        ],
+        null,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "BioEnhancer",
+       "group": "Activator",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "bio-12",
+     "name": "Bio · Fioritura 12 settimane",
+     "vegWeeks": 4,
+     "flowerWeeks": 12,
+     "configSummary": "Official Bio line: BioGrow mixed into the substrate at the start of vegetative growth (8-week release), BioBloom as a single dose at the start of flowering according to the cycle length, BioEnhancer in the watering every two weeks.",
+     "notes": [
+      "Unit: grams per litre of SUBSTRATE (not of water) for BioGrow and BioBloom.",
+      "Beneficial white mycelium may appear on the substrate: it must not be removed, it disappears after a few days (official notice).",
+      "With pre-fertilised substrates, reduce the doses; 2-3-week-old seedlings at half dose.",
+      "Stated official divergence: the official \"How to use Bio Feeding\" and FAQ pages state BioGrow 3-5 g/L and mother plants 3-5 g/L every two months (values in the grid); the official \"How to use it\" page states 3 g/L and mother plants 2-3 g/L."
+     ],
+     "rows": [
+      {
+       "product": "BioGrow",
+       "group": "Organic base",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        [
+         3,
+         5
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "BioBloom",
+       "group": "Organic base",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        3,
+        null,
+        null,
+        null,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "BioEnhancer",
+       "group": "Activator",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null,
+        [
+         0.5,
+         1
+        ],
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "minerale-short",
+     "name": "Minerale Short Flowering · Terra",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Green House Feeding professional table for soil substrates (water EC 0.0), with a Calcium row. Stated conversions: original values in g/gal converted to g/L by dividing by 3.785 and rounded to 2 decimal places. Stated mapping of the growth phases onto the 4 vegetative weeks: Seedlings→V1, Young plants/cuttings→V2, Maturing plants→V3, Mature plants→V4. Last flowering week of the table = FLUSH, in the End of cycle column.",
+     "notes": [
+      "Official preparation: water 18-22 °C; with EC 0.0 add Calcium up to EC 0.3-0.4; add the powder, mix for 2-3 minutes, wait 15-30 minutes, then adjust the pH and wait again.",
+      "Professional pH: soil 6.0-6.5; hydro/coco 5.8-6.2; rockwool 5.5-6.0. Separate professional tables exist for coco and rockwool.",
+      "In soil, feed on alternate waterings; in hydro and coco, at every watering (official simple schedule).",
+      "Check the EC of the runoff and flush if it exceeds 2.5.",
+      "Official alternative simple schedule (without tables): young plants 0.25-0.5 g/L, growth/flowering 1 g/L, stop feeding 10 days before harvest; Booster PK+ 0.2-0.3 g/L in Flowering 3-4, 0.3-0.4 in Flowering 5-6, 0.4-0.5 in Flowering 7-8."
+     ],
+     "rows": [
+      {
+       "product": "Short Flowering",
+       "group": "Mineral base",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.55,
+        0.61,
+        0.66,
+        0.69,
+        0.79,
+        0.79,
+        0.69,
+        0.61,
+        0.61,
+        0.5,
+        0.5,
+        0.4
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Booster PK+",
+       "group": "PK booster",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.21,
+        0.34,
+        0.4,
+        0.5,
+        0.61,
+        0.5
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Calcium",
+       "group": "Calcium",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.5,
+        0.79,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1.29,
+        1.29,
+        0.79
+       ],
+       "end": "water"
+      }
+     ]
+    },
+    {
+     "id": "minerale-hybrids",
+     "name": "Minerale Hybrids · Terra",
+     "vegWeeks": 4,
+     "flowerWeeks": 9,
+     "configSummary": "Official Green House Feeding professional table for soil substrates (water EC 0.0), with a Calcium row. Stated conversions: original values in g/gal converted to g/L by dividing by 3.785 and rounded to 2 decimal places. Stated mapping of the growth phases onto the 4 vegetative weeks: Seedlings→V1, Young plants/cuttings→V2, Maturing plants→V3, Mature plants→V4. Last flowering week of the table = FLUSH, in the End of cycle column.",
+     "notes": [
+      "Official preparation: water 18-22 °C; with EC 0.0 add Calcium up to EC 0.3-0.4; add the powder, mix for 2-3 minutes, wait 15-30 minutes, then adjust the pH and wait again.",
+      "Professional pH: soil 6.0-6.5; hydro/coco 5.8-6.2; rockwool 5.5-6.0. Separate professional tables exist for coco and rockwool.",
+      "In soil, feed on alternate waterings; in hydro and coco, at every watering (official simple schedule).",
+      "Check the EC of the runoff and flush if it exceeds 2.5.",
+      "Official alternative simple schedule (without tables): young plants 0.25-0.5 g/L, growth/flowering 1 g/L, stop feeding 10 days before harvest; Booster PK+ 0.2-0.3 g/L in Flowering 3-4, 0.3-0.4 in Flowering 5-6, 0.4-0.5 in Flowering 7-8."
+     ],
+     "rows": [
+      {
+       "product": "Hybrids",
+       "group": "Mineral base",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.55,
+        0.61,
+        0.66,
+        0.69,
+        0.79,
+        0.79,
+        0.61,
+        0.61,
+        0.61,
+        0.5,
+        0.5,
+        0.5,
+        0.4
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Booster PK+",
+       "group": "PK booster",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.34,
+        0.34,
+        0.4,
+        0.5,
+        0.5,
+        0.61,
+        0.5
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Calcium",
+       "group": "Calcium",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.5,
+        0.79,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1.29,
+        1.29,
+        1.29,
+        0.79
+       ],
+       "end": "water"
+      }
+     ]
+    },
+    {
+     "id": "minerale-long",
+     "name": "Minerale Long Flowering · Terra",
+     "vegWeeks": 4,
+     "flowerWeeks": 12,
+     "configSummary": "Official Green House Feeding professional table for soil substrates (water EC 0.0), with a Calcium row. Stated conversions: original values in g/gal converted to g/L by dividing by 3.785 and rounded to 2 decimal places. Stated mapping of the growth phases onto the 4 vegetative weeks: Seedlings→V1, Young plants/cuttings→V2, Maturing plants→V3, Mature plants→V4. Last flowering week of the table = FLUSH, in the End of cycle column.",
+     "notes": [
+      "Official preparation: water 18-22 °C; with EC 0.0 add Calcium up to EC 0.3-0.4; add the powder, mix for 2-3 minutes, wait 15-30 minutes, then adjust the pH and wait again.",
+      "Professional pH: soil 6.0-6.5; hydro/coco 5.8-6.2; rockwool 5.5-6.0. Separate professional tables exist for coco and rockwool.",
+      "In soil, feed on alternate waterings; in hydro and coco, at every watering (official simple schedule).",
+      "Check the EC of the runoff and flush if it exceeds 2.5.",
+      "Official alternative simple schedule (without tables): young plants 0.25-0.5 g/L, growth/flowering 1 g/L, stop feeding 10 days before harvest; Booster PK+ 0.2-0.3 g/L in Flowering 3-4, 0.3-0.4 in Flowering 5-6, 0.4-0.5 in Flowering 7-8."
+     ],
+     "rows": [
+      {
+       "product": "Long Flowering",
+       "group": "Mineral base",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.55,
+        0.61,
+        0.66,
+        0.69,
+        0.79,
+        0.79,
+        0.69,
+        0.66,
+        0.61,
+        0.61,
+        0.5,
+        0.5,
+        0.4,
+        0.4,
+        0.4,
+        0.4
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Booster PK+",
+       "group": "PK booster",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.21,
+        0.29,
+        0.34,
+        0.45,
+        0.5,
+        0.61,
+        0.69,
+        0.69,
+        0.61,
+        0.5
+       ],
+       "end": "water"
+      },
+      {
+       "product": "Calcium",
+       "group": "Calcium",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        0.5,
+        0.79,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1.29,
+        1.29,
+        1.29,
+        1,
+        1,
+        0.79
+       ],
+       "end": "water"
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Bio: one dose, eight weeks",
+     "text": "BioGrow and BioBloom are mixed into the substrate and release nutrients for about 8 weeks: BioGrow at the start of vegetative growth, BioBloom at the start of flowering. For 10- or 12-week flowering, a second top-dress dose is needed (Flowering 3 or Flowering 5). BioEnhancer goes in the watering every two weeks throughout the cycle and must be used within 24 hours of mixing."
+    },
+    {
+     "title": "Mineral: simple or professional",
+     "text": "The official simple schedule uses a single powder for the whole cycle (1 g/L in growth/flowering) with a stop 10 days before harvest. The professional tables dose by EC with water EC 0.0 and include Calcium: in the grid the soil tables are shown, with g/gal→g/L conversions stated. Do not use CalMag with the mineral line."
+    }
+   ],
+   "sourceNote": "Official Green House Feeding pages \"How to use Bio Feeding\", FAQ and \"How to use it\" for the Bio line; official Powder Feeding professional tables for the mineral line — English translation, conversions stated in the note."
+  },
+  {
+   "id": "guano-kalong",
+   "name": "Guano Kalong",
+   "method": "organico",
+   "intro": "Dutch organic line based on bat guano and plant molasses: powders to mix into the substrate (Powder, Lava Worm, Veg Pearls, Palm Tree Ash) and Kalong Grow/Bloom liquids with BatBoost. The Advanced 2019 schedule is legacy; the current official schedules are Full Range Liquid and Solid.",
+   "products": [
+    {
+     "name": "Kalong Grow",
+     "group": "Liquid base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Plant-molasses-based growth liquid: shake well and use the solution immediately (do not store it: it can ferment). In the Advanced 2019 schedule: 0.5-2 ml/L in vegetative growth and early flowering. In the current Full Range Liquid schedule: 0.5 ml/L constant in vegetative growth, 2 in Flowering 1, 1 in Flowering 2, 0.5 in Flowering 3. General label: 1-2 ml/L at every watering or 3-4 ml/L once a week (alternatives, do not add them together)."
+    },
+    {
+     "name": "Kalong Bloom",
+     "group": "Liquid base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "2,5-0-6",
+     "tips": "Molasses-based flowering liquid: shake well and use immediately. Advanced 2019: from Flowering 3 to Flowering 9 (0.5→2→0.5 ml/L). Full Range Liquid: from Flowering 3 (0.5) to Flowering 9 (0.5). It contains no guano or declared phosphorus: the phosphorus comes from the Guanokalong Powder in the substrate."
+    },
+    {
+     "name": "BatBoost",
+     "group": "Booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "0-0-2",
+     "tips": "Potassium booster with guano extract, palm ash and liquid humic acids. Advanced 2019: 1 ml/L in vegetative growth, up to 4 in flowering. Full Range Liquid: stop after Flowering 8 (2 ml/L)."
+    },
+    {
+     "name": "Florizon",
+     "group": "Liquid base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Guano-free NPK base of the current Full Range Liquid schedule: 0.5 ml/L in vegetative growth, 1 ml/L from Flowering 1 to Flowering 7. General label: growth 0.5-1 ml/L at every watering or 2-3 weekly; flowering 1 ml/L at every watering or 4 weekly; foliar 2-3 ml/L."
+    },
+    {
+     "name": "Seaweed Liquid",
+     "group": "Additive",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Liquid seaweed extract: Full Range Liquid 2 ml/L up to Flowering 3, 3 in Flowering 4, 4 in Flowering 5-7, 3 in Flowering 8, 2 in Flowering 9."
+    },
+    {
+     "name": "Guanokalong Powder",
+     "group": "Amendment",
+     "application": "Substrate · g/pot",
+     "doseBasis": "pot_g",
+     "npk": "1-10-1",
+     "tips": "Powdered bat guano to mix into the substrate: label 100 g per 15 L of substrate before planting. The Advanced schedule must always be accompanied by the recommended Powder dose. In the current Full Range Solid schedule: 8 g/L mixed in Vegetative 1 and 8 g/L as a top-dress in Flowering 1.",
+     "basisLiters": 15
+    },
+    {
+     "name": "Lava Worm",
+     "group": "Amendment",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "",
+     "tips": "Worm castings with lava: Full Range Solid 75 g/L mixed at the start of the cycle."
+    },
+    {
+     "name": "Veg Pearls",
+     "group": "Amendment",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "",
+     "tips": "Full Range Solid: 3 g/L mixed at the start of the cycle and 3 g/L as a top-dress in Flowering 1."
+    },
+    {
+     "name": "Palm Tree Ash",
+     "group": "Amendment",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "",
+     "tips": "Palm ash (concentrated and alkaline): Full Range Solid 5 g/L mixed and 5 g/L as a top-dress in Flowering 1."
+    },
+    {
+     "name": "Seaweed Powder",
+     "group": "Amendment",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "",
+     "tips": "Seaweed powder: Full Range Solid as a top-dress 3 g/L in Flowering 2, 3 in Flowering 4, 2 in Flowering 5."
+    },
+    {
+     "name": "Black Pellets",
+     "group": "Amendment",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "",
+     "tips": "Full Range Solid: 8 g/L mixed at the start of the cycle."
+    },
+    {
+     "name": "Guanokalong Extract",
+     "group": "Additive",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Taste-enhancing guano extract: used on its own at least 10 ml/L about once a week. In the Full Range tables the BatBoost/Extract column shows the BatBoost doses; the Extract follows its own label."
+    },
+    {
+     "name": "Complete Mix",
+     "group": "Substrate",
+     "application": "Ready-to-use substrate",
+     "doseBasis": "mix_in",
+     "npk": "",
+     "tips": "Ready-to-use potting soil with peat, 15% perlite, 10% worm castings and Guanokalong Powder. With Complete Mix, reduce the growth dose by slightly less than half (official guidance in the current schedules)."
+    }
+   ],
+   "variants": [
+    {
+     "id": "full-range-liquid",
+     "name": "Full Range Liquid (corrente)",
+     "vegWeeks": 4,
+     "flowerWeeks": 9,
+     "configSummary": "Current official Full Range Liquid schedule for light soil and coco (ml/L of water): Vegetative 1-4 and Flowering 1-9; the official Flowering 10 row has no doses and is not a declared flush.",
+     "notes": [
+      "1 watering in 3 with pure water; with automatic watering, reduce the dose by 30%.",
+      "When combining with Full Range Solid, halve the doses; with Complete Mix, reduce the growth dose by slightly less than half.",
+      "Shake Kalong Grow and Bloom well and use the solution immediately.",
+      "BatBoost stops after Flowering 8; Bloom and Seaweed Liquid go up to Flowering 9.",
+      "Flowering 10: official row with no doses; it is not labelled as a flush and is not encoded in the grid."
+     ],
+     "rows": [
+      {
+       "product": "Florizon",
+       "group": "Liquid base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Kalong Grow",
+       "group": "Liquid base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        2,
+        1,
+        0.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Kalong Bloom",
+       "group": "Liquid base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        1,
+        1.5,
+        2,
+        2,
+        1,
+        0.5
+       ],
+       "end": null
+      },
+      {
+       "product": "Seaweed Liquid",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        3,
+        2
+       ],
+       "end": null
+      },
+      {
+       "product": "BatBoost",
+       "group": "Booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        3,
+        2,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "full-range-solid",
+     "name": "Full Range Solid (corrente)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Current official Full Range Solid schedule (g/L of substrate): mix at the start of the cycle and top-dress worked in during the stated weeks. No application in Vegetative 2-4, Flowering 3 and Flowering 6-8.",
+     "notes": [
+      "When repotting, count only the litres added.",
+      "When combining with Full Range Liquid, halve the doses; with Complete Mix, reduce the growth dose by slightly less than half.",
+      "Equivalents for a 56 L pot (stated arithmetic): Powder 448 g; Lava Worm 4,200 g; Veg Pearls 168 g; Palm Tree Ash 280 g; Seaweed Powder 168/168/112 g; Black Pellets 448 g."
+     ],
+     "rows": [
+      {
+       "product": "Guanokalong Powder",
+       "group": "Amendment",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        8,
+        null,
+        null,
+        null,
+        8,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Lava Worm",
+       "group": "Amendment",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        75,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Veg Pearls",
+       "group": "Amendment",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        3,
+        null,
+        null,
+        null,
+        3,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Palm Tree Ash",
+       "group": "Amendment",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        5,
+        null,
+        null,
+        null,
+        5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Seaweed Powder",
+       "group": "Amendment",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        3,
+        null,
+        3,
+        2,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Black Pellets",
+       "group": "Amendment",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        8,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "advanced-2019",
+     "name": "Advanced 2019 (legacy)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Advanced 2019 schedule (LEGACY, outside the current offering but still published on the official domain): Kalong Grow/Bloom and BatBoost liquids in ml/L, always together with the recommended Guanokalong Powder dose. Original grid Vegetative 1-4 and Flowering 1-10 with an optional final flush: Flowering 9 and flush stated outside the grid (Flowering 9 doses in the End of cycle column).",
+     "notes": [
+      "LEGACY 2019: the current official schedules are Full Range Liquid and Full Range Solid (separate variants).",
+      "Water at least 3 times a week (2019 schedule guidance); double dose for more intensive growing according to the schedule.",
+      "Advanced must always be accompanied by the recommended Guanokalong Powder dose in the substrate.",
+      "Flowering 9 (outside the 4+8 grid): Kalong Bloom 0.5 ml/L and BatBoost 1 ml/L, shown in the End of cycle column; Flowering 10: optional flush.",
+      "Alignment of the Bloom and BatBoost rows reconstructed from the text extraction of the official 2019 table and from a matching transcription of the same schedule: a visual check against the PDF is recommended before relying on the individual steps."
+     ],
+     "rows": [
+      {
+       "product": "Guanokalong Powder",
+       "group": "Amendment",
+       "application": "Substrate · g/pot",
+       "doseBasis": "pot_g",
+       "weeks": [
+        100,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "basisLiters": 15
+      },
+      {
+       "product": "Kalong Grow",
+       "group": "Liquid base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        1,
+        2,
+        2,
+        1,
+        0.5,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Kalong Bloom",
+       "group": "Liquid base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        1,
+        1.5,
+        2,
+        2,
+        1
+       ],
+       "end": 0.5
+      },
+      {
+       "product": "BatBoost",
+       "group": "Booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        3,
+        2
+       ],
+       "end": 1
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "Advanced 2019 or Full Range?",
+     "text": "The Advanced 2019 schedule is legacy: the manufacturer now presents five current schedules (Easy, Plant-based Solid/Liquid, Full Range Solid, Full Range Liquid). Advanced can still be used with Grow, Bloom, BatBoost and Powder, but the current rules change: Full Range Liquid provides 1 watering in 3 with plain water only and adds Florizon and Seaweed Liquid."
+    },
+    {
+     "title": "Liquids: two alternative rhythms",
+     "text": "For Kalong Grow and Bloom the label offers two alternative rhythms: 1-2 ml/L at every watering or 3-4 ml/L once a week. They must be chosen as alternatives, never added together. The solution must be used immediately after mixing."
+    }
+   ],
+   "sourceNote": "Current official Guano Kalong Full Range Liquid and Solid schedules (official schedules page) as the main ones; Advanced 2019 legacy (PDF still on the official domain, outside the current offering) — English translation. Stated limitation: the product headings on the official page are graphical and the attribution of the columns is reconstructed from the order of the official PDF, from the parallel Plant-based schedules and from a matching retailer transcription; for Seaweed Powder and Black Pellets in the Solid, a visual check against the PDF is recommended."
+  },
+  {
+   "id": "aptus",
+   "name": "Aptus",
+   "method": "organo-minerale",
+   "intro": "Highly concentrated Dutch line (doses in fractions of ml/L): All-in-One base, silicon Regulator and phase-targeted boosters. The AH20 2020 schedules (Basic, Pro, Extreme) are legacy by phase; the current 2025 programs are weekly: PREMIUM Organo-Mineral, CLEAN Mineral and SUPER SOIL Organic.",
+   "products": [
+    {
+     "name": "All-in-One Liquid",
+     "group": "Base",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Complete mineral NPK base (AH20: 1.0 ml/L in growth, 1.25 in flowering; 2025 programs with weekly steps). Aptus recommends an EC 20-30% lower than usual because the base contains no chlorides or ballast salts."
+    },
+    {
+     "name": "Regulator",
+     "group": "Silicon",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Silicic acid: 0.15 ml/L in all schedules. Add it first, in clean water. With excessive stretching at the start of flowering: 0.15-0.3 ml/L (2025 programs) or a double/triple dose according to the official FAQ."
+    },
+    {
+     "name": "Startbooster",
+     "group": "Roots",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Beneficial spore bacteria: AH20 0.25 ml/L at every watering in growth plus a single watering at the start of early flowering (in the grid only Flowering 1). PREMIUM 2025 program: 0.25 in vegetative growth, 0.5 in Flowering 1."
+    },
+    {
+     "name": "Topbooster",
+     "group": "Stimulant",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "Biostimulant for the plant and microorganisms (not a PK): AH20 Basic/Pro 0.2 ml/L from early flowering to ripening; Extreme 0.25/0.3/0.4 by phase. PREMIUM 2025: 0.2 in Flowering 2 up to 0.5 in Flowering 7."
+    },
+    {
+     "name": "Super-PK",
+     "group": "PK booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20 Basic: 0.25 ml/L in early flowering, 0.5 in late flowering, none in ripening. It is not in the 2025 schedules."
+    },
+    {
+     "name": "P-Boost",
+     "group": "P booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20 Pro: 0.5 ml/L early and late; Extreme: 0.6/0.8. PREMIUM 2025: 0.1 in Flowering 1, 0.2 in Flowering 2-3, 0.1 in Flowering 4."
+    },
+    {
+     "name": "K-Boost",
+     "group": "K booster",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20 Basic/Pro: 0.5 ml/L late and ripening; Extreme: 0.5 late, 1.0 ripening. PREMIUM 2025: 0.2 in Flowering 3 up to 0.7 in Flowering 8. CLEAN 2025: 0.5 in Flowering 6-8."
+    },
+    {
+     "name": "CaMg-Boost",
+     "group": "Calcium/Magnesium",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20 Pro 0.25 ml/L, Extreme 0.5: once a week in soil, at every watering in hydro/coco. PREMIUM 2025: 0.25 in vegetative growth, 0.5 in Flowering 1-7, 0.25 in Flowering 8."
+    },
+    {
+     "name": "System-Clean",
+     "group": "Cleaning",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20: 0.25 ml/L in early flowering, late flowering and ripening (growth empty). CLEAN 2025: optional 0.25."
+    },
+    {
+     "name": "Humic-Blast",
+     "group": "Additive",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20: 0.3 ml/L in ripening; 0.6 in Flush only in the last two waterings if the substrate is reused (in the grid, End of cycle column). No dose in growth. It is not in the 2025 schedules."
+    },
+    {
+     "name": "Enzym+",
+     "group": "Enzymes",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20: 0.5 ml/L in all phases; 1.0 in Flush only when reusing the substrate. PREMIUM 2025 (optional): 0.25, with 0.5 in the last week."
+    },
+    {
+     "name": "N-Boost",
+     "group": "Additive",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20 \"If Necessary\" table (optional): 0.5 ml/L in growth and early flowering. It is not in the 2025 schedules."
+    },
+    {
+     "name": "NutriSpray",
+     "group": "Foliar",
+     "application": "Foliar spray · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20 \"If Necessary\" table: foliar 2 ml/L in all phases except Flush. It is not in the 2025 schedules."
+    },
+    {
+     "name": "Fulvic-Blast",
+     "group": "Additive",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "AH20 line product mentioned in the official FAQ; no weekly dose in the encoded schedules: it has no numerical value in the grid."
+    },
+    {
+     "name": "RO Water Conditioner",
+     "group": "RO water",
+     "application": "Water · ml/L",
+     "doseBasis": "water_ml_l",
+     "npk": "",
+     "tips": "For osmotic and soft water: CLEAN 2025 0.8 ml/L always; PREMIUM 2025 optional 0.25."
+    },
+    {
+     "name": "Breakout Powder",
+     "group": "Booster",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "",
+     "tips": "CLEAN 2025: 0.5 g/L in Flowering 3, 1 in Flowering 5, 1.5 in Flowering 7."
+    },
+    {
+     "name": "All-in-One Pellet",
+     "group": "Solid base",
+     "application": "Substrate · g/pot",
+     "doseBasis": "pot_g",
+     "npk": "",
+     "tips": "SUPER SOIL 2025, dose per pot according to the size band: 5-10 L → 25-75 g; 10-25 L → 50-100 g; 25-50 L → 100-150 g. In the grid the 10-25 L band is shown with a stated 25 L base.",
+     "basisLiters": 25
+    },
+    {
+     "name": "Substrate Buffer",
+     "group": "Amendment",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "",
+     "tips": "SUPER SOIL 2025: 1 g/L of soil."
+    },
+    {
+     "name": "Micromix Soil",
+     "group": "Microbes",
+     "application": "Substrate · g/L",
+     "doseBasis": "substrate_g_l",
+     "npk": "",
+     "tips": "SUPER SOIL 2025: 0.5-1 g/L of substrate."
+    },
+    {
+     "name": "Mycor Mix",
+     "group": "Microbes",
+     "application": "Substrate · g/plant",
+     "doseBasis": "pot_g",
+     "npk": "",
+     "tips": "SUPER SOIL 2025: 1 g per plant at transplanting.",
+     "basisLiters": 1
+    },
+    {
+     "name": "Micromix Drip",
+     "group": "Microbes",
+     "application": "Water · g/L",
+     "doseBasis": "water_g_l",
+     "npk": "",
+     "tips": "SUPER SOIL 2025: 1 g/L every 21 days (in the grid a rhythm of about 3 weeks, stated mapping)."
+    }
+   ],
+   "variants": [
+    {
+     "id": "premium-2025",
+     "name": "PREMIUM Organo-Mineral 2025",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Aptus 2025 PREMIUM Organo-Mineral program (weekly): Vegetative week 1 and weeks 2-4, Flowering 1-8, Flush in the final flowering week (End of cycle column). Stated mapping: Vegetative week 1→V1, weeks 2-4→V2-V4.",
+     "notes": [
+      "Regulator 0.15-0.3 ml/L in Flowering 1-3 to limit stretching.",
+      "2025 optionals: Enzym+ 0.25 ml/L (0.5 in the last week) and RO Water Conditioner 0.25 ml/L.",
+      "Program pH from 5.8 to 6.2 depending on the week.",
+      "Renew the tank water every week (program guidance).",
+      "Stated 2025 weekly steps: All-in-One 0.8-1 ml/L in Vegetative 1, 1.5-1.8 in Flowering 4-6, 0.8-1 in Flowering 8; K-Boost from 0.2 in Flowering 3 to 0.7 in Flowering 8; Topbooster from 0.2 in Flowering 2 to 0.5 in Flowering 7, with the intermediate steps of the 2025 weekly schedule."
+     ],
+     "rows": [
+      {
+       "product": "Regulator",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        [
+         0.15,
+         0.3
+        ],
+        [
+         0.15,
+         0.3
+        ],
+        [
+         0.15,
+         0.3
+        ],
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15
+       ],
+       "end": null
+      },
+      {
+       "product": "CaMg-Boost",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.25
+       ],
+       "end": null
+      },
+      {
+       "product": "P-Boost",
+       "group": "P booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.1,
+        0.2,
+        0.2,
+        0.1,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "K-Boost",
+       "group": "K booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.2,
+        0.3,
+        0.3,
+        0.4,
+        0.5,
+        0.7
+       ],
+       "end": null
+      },
+      {
+       "product": "All-in-One Liquid",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        [
+         0.8,
+         1
+        ],
+        [
+         1,
+         1.2
+        ],
+        [
+         1,
+         1.2
+        ],
+        [
+         1,
+         1.2
+        ],
+        [
+         1.2,
+         1.5
+        ],
+        [
+         1.2,
+         1.5
+        ],
+        [
+         1.2,
+         1.5
+        ],
+        [
+         1.5,
+         1.8
+        ],
+        [
+         1.5,
+         1.8
+        ],
+        [
+         1.5,
+         1.8
+        ],
+        [
+         1.2,
+         1.5
+        ],
+        [
+         0.8,
+         1
+        ]
+       ],
+       "end": null
+      },
+      {
+       "product": "Startbooster",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.5,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Topbooster",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.2,
+        0.3,
+        0.3,
+        0.3,
+        0.4,
+        0.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Enzym+",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "RO Water Conditioner",
+       "group": "RO water",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        }
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "clean-2025",
+     "name": "CLEAN Mineral 2025",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Aptus 2025 CLEAN Mineral program (weekly): Vegetative week 1 and weeks 2-4, Flowering 1-8, Flush in the final week (Regulator also in Flush, End of cycle column). Stated mapping as in PREMIUM.",
+     "notes": [
+      "RO Water Conditioner 0.8 ml/L in all weeks.",
+      "Optional System-Clean 0.25 ml/L.",
+      "Renew the tank water every week (program guidance)."
+     ],
+     "rows": [
+      {
+       "product": "RO Water Conditioner",
+       "group": "RO water",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8
+       ],
+       "end": null
+      },
+      {
+       "product": "Regulator",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15
+       ],
+       "end": 0.15
+      },
+      {
+       "product": "All-in-One Liquid",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1.2,
+        1.5,
+        1.5,
+        1.5,
+        1.5,
+        1.8,
+        2,
+        2,
+        2,
+        2,
+        1.8,
+        1.5
+       ],
+       "end": null
+      },
+      {
+       "product": "Breakout Powder",
+       "group": "Booster",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        1,
+        null,
+        1.5,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "K-Boost",
+       "group": "K booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "end": null
+      },
+      {
+       "product": "System-Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        }
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "super-soil-2025",
+     "name": "SUPER SOIL Organic 2025",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Official Aptus 2025 SUPER SOIL Organic program: granular base per pot (All-in-One Pellet) with amendments and microorganisms. Doses per pot and per litre of substrate, not weekly in water.",
+     "notes": [
+      "All-in-One Pellet by pot size band: 5-10 L → 25-75 g; 10-25 L → 50-100 g (band in the grid, 25 L base); 25-50 L → 100-150 g.",
+      "Micromix Drip 1 g/L every 21 days: in the grid it is mapped about every 3 weeks (Vegetative 1, Vegetative 4, Flowering 3, Flowering 6), stated mapping.",
+      "There are optional tank and foliar additions in the SUPER SOIL program that are not encoded in the grid."
+     ],
+     "rows": [
+      {
+       "product": "All-in-One Pellet",
+       "group": "Solid base",
+       "application": "Substrate · g/pot",
+       "doseBasis": "pot_g",
+       "weeks": [
+        [
+         50,
+         100
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "basisLiters": 25
+      },
+      {
+       "product": "Substrate Buffer",
+       "group": "Amendment",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Micromix Soil",
+       "group": "Microbes",
+       "application": "Substrate · g/L",
+       "doseBasis": "substrate_g_l",
+       "weeks": [
+        [
+         0.5,
+         1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "Mycor Mix",
+       "group": "Microbes",
+       "application": "Substrate · g/plant",
+       "doseBasis": "pot_g",
+       "weeks": [
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null,
+       "basisLiters": 1
+      },
+      {
+       "product": "Micromix Drip",
+       "group": "Microbes",
+       "application": "Water · g/L",
+       "doseBasis": "water_g_l",
+       "weeks": [
+        1,
+        null,
+        null,
+        1,
+        null,
+        null,
+        1,
+        null,
+        null,
+        1,
+        null,
+        null
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "ah20-basic",
+     "name": "AH20 Basic (2020)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Aptus AH20 schedule (2020, LEGACY by phase) — AH20 Basic (2020). Stated mapping of the AH20 phases (2020, without weeks) onto the 4+8 grid: Growth→Vegetative 1-4; Early flowering→Flowering 1-3; Late flowering→Flowering 4-6; Ripening→Flowering 7-8; Flush→End of cycle column. Original AH20 doses in ml/10 L converted to ml/L (division by 10, stated). AH20 pH: 5.8-6.2.",
+     "notes": [
+      "LEGACY 2020: the current Aptus programs are the weekly 2025 ones (PREMIUM, CLEAN, SUPER SOIL, separate variants).",
+      "Startbooster in flowering: a single watering at the start of early flowering, not a continuous dose.",
+      "Humic-Blast and Enzym+ in Flush (End of cycle) only if the substrate is reused, in the last two waterings.",
+      "N-Boost and NutriSpray belong to the optional AH20 \"If Necessary\" table."
+     ],
+     "rows": [
+      {
+       "product": "All-in-One Liquid",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25
+       ],
+       "end": null
+      },
+      {
+       "product": "Regulator",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15
+       ],
+       "end": null
+      },
+      {
+       "product": "Startbooster",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "System-Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+       ],
+       "end": null
+      },
+      {
+       "product": "Humic-Blast",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.3,
+        0.3
+       ],
+       "end": 0.6
+      },
+      {
+       "product": "Enzym+",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "end": 1
+      },
+      {
+       "product": "N-Boost",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "NutriSpray",
+       "group": "Foliar",
+       "application": "Foliar spray · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Topbooster",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+       ],
+       "end": null
+      },
+      {
+       "product": "Super-PK",
+       "group": "PK booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.25,
+        0.25,
+        0.25,
+        0.5,
+        0.5,
+        0.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "K-Boost",
+       "group": "K booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "ah20-pro",
+     "name": "AH20 Pro (2020)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Aptus AH20 schedule (2020, LEGACY by phase) — AH20 Pro (2020). Stated mapping of the AH20 phases (2020, without weeks) onto the 4+8 grid: Growth→Vegetative 1-4; Early flowering→Flowering 1-3; Late flowering→Flowering 4-6; Ripening→Flowering 7-8; Flush→End of cycle column. Original AH20 doses in ml/10 L converted to ml/L (division by 10, stated). AH20 pH: 5.8-6.2.",
+     "notes": [
+      "LEGACY 2020: the current Aptus programs are the weekly 2025 ones (PREMIUM, CLEAN, SUPER SOIL, separate variants).",
+      "Startbooster in flowering: a single watering at the start of early flowering, not a continuous dose.",
+      "Humic-Blast and Enzym+ in Flush (End of cycle) only if the substrate is reused, in the last two waterings.",
+      "N-Boost and NutriSpray belong to the optional AH20 \"If Necessary\" table."
+     ],
+     "rows": [
+      {
+       "product": "All-in-One Liquid",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25
+       ],
+       "end": null
+      },
+      {
+       "product": "Regulator",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15
+       ],
+       "end": null
+      },
+      {
+       "product": "Startbooster",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "System-Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+       ],
+       "end": null
+      },
+      {
+       "product": "Humic-Blast",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.3,
+        0.3
+       ],
+       "end": 0.6
+      },
+      {
+       "product": "Enzym+",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "end": 1
+      },
+      {
+       "product": "N-Boost",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "NutriSpray",
+       "group": "Foliar",
+       "application": "Foliar spray · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Topbooster",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+       ],
+       "end": null
+      },
+      {
+       "product": "P-Boost",
+       "group": "P booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "K-Boost",
+       "group": "K booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "end": null
+      },
+      {
+       "product": "CaMg-Boost",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        },
+        {
+         "v": 0.25,
+         "opt": true
+        }
+       ],
+       "end": null
+      }
+     ]
+    },
+    {
+     "id": "ah20-extreme",
+     "name": "AH20 Extreme (2020)",
+     "vegWeeks": 4,
+     "flowerWeeks": 8,
+     "configSummary": "Aptus AH20 schedule (2020, LEGACY by phase) — AH20 Extreme (2020). Stated mapping of the AH20 phases (2020, without weeks) onto the 4+8 grid: Growth→Vegetative 1-4; Early flowering→Flowering 1-3; Late flowering→Flowering 4-6; Ripening→Flowering 7-8; Flush→End of cycle column. Original AH20 doses in ml/10 L converted to ml/L (division by 10, stated). AH20 pH: 5.8-6.2.",
+     "notes": [
+      "LEGACY 2020: the current Aptus programs are the weekly 2025 ones (PREMIUM, CLEAN, SUPER SOIL, separate variants).",
+      "Startbooster in flowering: a single watering at the start of early flowering, not a continuous dose.",
+      "Humic-Blast and Enzym+ in Flush (End of cycle) only if the substrate is reused, in the last two waterings.",
+      "N-Boost and NutriSpray belong to the optional AH20 \"If Necessary\" table."
+     ],
+     "rows": [
+      {
+       "product": "All-in-One Liquid",
+       "group": "Base",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        1,
+        1,
+        1,
+        1,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25,
+        1.25
+       ],
+       "end": null
+      },
+      {
+       "product": "Regulator",
+       "group": "Silicon",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15
+       ],
+       "end": null
+      },
+      {
+       "product": "Startbooster",
+       "group": "Roots",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "System-Clean",
+       "group": "Cleaning",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+       ],
+       "end": null
+      },
+      {
+       "product": "Humic-Blast",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.3,
+        0.3
+       ],
+       "end": 0.6
+      },
+      {
+       "product": "Enzym+",
+       "group": "Enzymes",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "end": 1
+      },
+      {
+       "product": "N-Boost",
+       "group": "Additive",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "NutriSpray",
+       "group": "Foliar",
+       "application": "Foliar spray · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        },
+        {
+         "v": 2,
+         "opt": true
+        }
+       ],
+       "end": null
+      },
+      {
+       "product": "Topbooster",
+       "group": "Stimulant",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.25,
+        0.25,
+        0.25,
+        0.3,
+        0.3,
+        0.3,
+        0.4,
+        0.4
+       ],
+       "end": null
+      },
+      {
+       "product": "P-Boost",
+       "group": "P booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        0.6,
+        0.6,
+        0.6,
+        0.8,
+        0.8,
+        0.8,
+        null,
+        null
+       ],
+       "end": null
+      },
+      {
+       "product": "K-Boost",
+       "group": "K booster",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1
+       ],
+       "end": null
+      },
+      {
+       "product": "CaMg-Boost",
+       "group": "Calcium/Magnesium",
+       "application": "Water · ml/L",
+       "doseBasis": "water_ml_l",
+       "weeks": [
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        },
+        {
+         "v": 0.5,
+         "opt": true
+        }
+       ],
+       "end": null
+      }
+     ]
+    }
+   ],
+   "guide": [
+    {
+     "title": "AH20 2020 or 2025 programs?",
+     "text": "The AH20 Basic, Pro and Extreme schedules are from 2020 and organised by phase (growth, early/late flowering, ripening, flush): their conversion into weeks is a stated mapping. The current Aptus programs are the weekly 2025 ones: PREMIUM Organo-Mineral, CLEAN Mineral and SUPER SOIL Organic. Super-PK, N-Boost, Humic-Blast and NutriSpray remain only in AH20."
+    },
+    {
+     "title": "Small doses, lower EC",
+     "text": "Aptus is highly concentrated: Regulator is dosed at 0.15 ml/L and must be added first, in clean water. With All-in-One Liquid the manufacturer recommends an EC 20-30% lower than usual. Topbooster is a biostimulant, not a PK: for phosphorus and potassium, P-Boost and K-Boost are used."
+    }
+   ],
+   "sourceNote": "Official Aptus schedules: AH20 2020 PDF read visually (Basic, Pro, Extreme and the If Necessary table) and official 2025 PREMIUM, CLEAN and SUPER SOIL programs — English translation, conversions and mappings stated in the note. Stated limitation: the Premium Commercial Program 2025 exists but is not extracted."
+  }
+ ]
+}

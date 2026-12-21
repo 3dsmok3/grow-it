@@ -1,0 +1,3060 @@
+{
+ "methods": [
+  {
+   "id": "living-soil",
+   "name": "Living Soil",
+   "color": "#65a30d",
+   "short": "Suelo vivo construido una vez y reutilizado: alimentas la red del suelo con enmiendas y top-dressings, y riegas solo con agua.",
+   "summary": "Sustrato vivo construido una vez y reutilizado: una base en tercios iguales (turba o coco, aireación, compost y humus) con enmiendas minerales y orgánicas que alimentan la red trófica del suelo. La planta se alimenta de la vida del suelo, no de una solución medida en cada riego: se riega solo con agua y se integra con top-dress periódicos.",
+   "keyPoints": [
+    "Solo agua en cada riego",
+    "Sustrato reutilizable ciclo tras ciclo",
+    "Macetas grandes: mínimo unos 20 L, mejor 45–60 L"
+   ],
+   "ratings": {
+    "difficulty": 2,
+    "control": 1,
+    "cost": 2
+   },
+   "compare": {
+    "nutrition": "Red alimentaria del suelo: enmiendas y top-dressings puestos a disposición por los microorganismos",
+    "phec": "pH amortiguado por el suelo; la EC no se usa como referencia (solo agua)",
+    "control": "Bajo: humedad y top-dressings periódicos, sin mediciones en cada riego",
+    "cost": "Medio: macetas grandes y enmiendas al principio, sustrato reutilizado",
+    "watering": "Solo agua, 5–10 % del volumen de la maceta (referencia Ecothrive)",
+    "difficulty": "Media: instalación y maduración iniciales, después gestión sencilla",
+    "suited": "Quien quiere reutilizar entre ciclos con pocas mediciones, con espacio para macetas grandes"
+   },
+   "howItWorks": "En el living soil no alimentas la planta directamente: alimentas el suelo, y la red de organismos del suelo (bacterias, hongos, protozoos, nematodos, lombrices) pone los nutrientes a disposición de las raíces. El sustrato se construye una vez con una base en tercios iguales y enmiendas, se deja madurar y se reutiliza ciclo tras ciclo: en cada riego das solo agua y complementas con top-dressings periódicos.",
+   "pros": [
+    "Sin dosificación en cada riego: se riega con solo agua",
+    "Sustrato reutilizable ciclo tras ciclo con top-dress y Re-Gen",
+    "Amortiguador natural de pH y nutrientes, menor riesgo de quemaduras",
+    "Sabores y terpenos a menudo considerados más complejos"
+   ],
+   "cons": [
+    "Requiere macetas grandes (mínimo unos 20 L, mejor 40-60 L) y espacio",
+    "Preparación larga: maduración de 2-4 semanas antes de plantar",
+    "Correcciones lentas: una carencia no se resuelve en un día",
+    "Peso y volumen elevados, desaconsejado para quien se traslada a menudo"
+   ],
+   "setup": [
+    {
+     "label": "Sustrato",
+     "text": "Base en tercios iguales en volumen: turba de esfagno o coco lavado y tamponado, aireación (pómez, perlita, cascarilla de arroz o lapilli), compost y humus de lombriz (humus 10–20 % del total), con las enmiendas de la receta Coots de abajo. Tras la mezcla, mantén el sustrato húmedo 2–4 semanas (maduración) antes de plantar."
+    },
+    {
+     "label": "Macetas",
+     "text": "Mínimo unos 20 L por planta, ideal 45–60 L (Ecothrive): los volúmenes grandes amortiguan humedad, temperatura y nutrientes; por debajo de 20 L es más honesto hablar de cultivo orgánico en tierra."
+    },
+    {
+     "label": "Riego",
+     "text": "Solo agua, con la referencia Ecothrive del 5–10 % del volumen de la maceta. El suelo debe mantenerse húmedo en profundidad y no secarse nunca del todo; superficie protegida con acolchado o cobertura vegetal."
+    },
+    {
+     "label": "pH y EC",
+     "text": "Sin gestión de EC: el suelo amortigua pH y nutrientes. Se complementa con top-dressings cada 4–6 semanas, con parada 4–5 semanas antes de la cosecha."
+    }
+   ],
+   "errors": [
+    "Plantar antes de la maduración de 2–4 semanas de la mezcla",
+    "Dejar que la maceta se seque del todo, también entre ciclos: la red del suelo se detiene",
+    "Top-dressing demasiado tarde: ninguna aplicación en las últimas 4–5 semanas antes de la cosecha",
+    "Sumar programas a base de frass (por ejemplo Charge más Soil Food) duplicando el mismo aporte",
+    "Macetas pequeñas con expectativas de cama no-till: el volumen es estabilidad",
+    "Remover el suelo en cada ciclo, destruyendo las redes fúngicas"
+   ],
+   "brands": [
+    "Ecothrive",
+    "BioTabs",
+    "Biobizz",
+    "Dogma Organics",
+    "Lurpe",
+    "Mycoterra"
+   ],
+   "guideIds": [
+    "ls-basi",
+    "ls-costruire-mix",
+    "ls-soil-food-web",
+    "ls-ammendanti-topdress",
+    "ls-cover-pacciamatura",
+    "ls-umidita-rigenerazione",
+    "ls-compost-te"
+   ],
+   "calcPreset": "coots",
+   "sections": [
+    {
+     "title": "La receta Coots",
+     "text": "La receta de referencia de Clackamas Coots usa tercios iguales en volumen: 1/3 turba de esfagno (o coco lavado y tamponado), 1/3 aireación (piedra pómez, perlita, cáscara de arroz o lapilli), 1/3 compost y humus de lombriz (humus 10-20% del total). Enmiendas por pie cúbico (28,32 L) de base: harina de kelp ½ taza, harina de neem o karanja ½ taza, harina de cangrejo/crustáceos ½ taza, polvo de roca basáltica 2-4 tazas, yeso 1 taza, harina de conchas de ostra 1 taza. Opcionales: harina de huesos de pescado ½ taza, cebada malteada ½ taza, biochar precargado 2 tazas."
+    },
+    {
+     "title": "Conversiones por litro (declaradas)",
+     "text": "½ taza = 118 ml, por lo que cada harina de ½ taza por pie cúbico equivale a unos 4,2 ml/L de mezcla; basalto 17-33 ml/L; yeso unos 8,3 ml/L; ostra unos 8,3 ml/L. Los gramos son aproximados porque dependen de la densidad: harinas unos 0,6 g/ml (unos 2,5 g/L cada una), polvo de roca unos 1,2 g/ml (20-40 g/L), yeso unos 0,9 g/ml (unos 7,5 g/L), ostra unos 1,0 g/ml (unos 8 g/L). Son conversiones aritméticas declaradas, no dosis de un fabricante."
+    },
+    {
+     "title": "Maduración, macetas y top-dress",
+     "text": "Tras la mezcla, el sustrato debe mantenerse húmedo 2-4 semanas (\"cook\") antes de plantar, para dejar que la vida microbiana se estabilice. Se necesitan macetas grandes: mínimo unos 20 L, mejor 40-60 L o bancales elevados. Los top-dress se repiten cada 4-6 semanas. La variante KIS Organics usa 50% turba, 33% aireación, 17% compost/humus. Los sistemas comerciales (Ecothrive Living Soil, BioTabs) aplican los mismos principios con productos listos: Ecothrive indica mínimo 20 L por planta, ideal 45-60 L, riego equivalente al 5-10% del volumen de la maceta."
+    }
+   ]
+  },
+  {
+   "id": "organico",
+   "name": "Orgánico",
+   "color": "#059669",
+   "short": "Nutrientes de materias orgánicas puestos a disposición por los microorganismos: líquidos medidos o polvos en el sustrato, con dosis tolerantes y tiempos lentos.",
+   "summary": "Nutrición a partir de materias orgánicas y minerales naturales, en líquidos para diluir (Biobizz, Guano Kalong) o polvos para mezclar en el sustrato (Green House Feeding Bio). Los nutrientes son puestos a disposición por los microorganismos del suelo: tiempos más lentos y dosis más tolerantes que en el mineral.",
+   "keyPoints": [
+    "Nutrientes liberados por los microorganismos del suelo",
+    "Dosis tolerantes, poco riesgo de acumulación salina",
+    "Correcciones lentas: se programa con antelación"
+   ],
+   "ratings": {
+    "difficulty": 1,
+    "control": 1,
+    "cost": 2
+   },
+   "compare": {
+    "nutrition": "Materias orgánicas y minerales naturales: líquidos medidos o polvos en el sustrato, liberados por los microorganismos",
+    "phec": "pH de referencia 6,2–6,5 (Biobizz); la EC solo como señal, no como objetivo",
+    "control": "Bajo: dosis medidas según la tabla, tiempos a programar con antelación",
+    "cost": "Medio: líquidos o polvos que hay que recomprar en cada ciclo",
+    "watering": "Agua con líquidos dosificados, o solo agua con polvos en el sustrato",
+    "difficulty": "Baja: dosis tolerantes y ninguna gestión estricta de EC en tierra",
+    "suited": "Quien cultiva en tierra o coco y acepta correcciones lentas"
+   },
+   "howItWorks": "En los fertilizantes orgánicos la mayor parte del nitrógeno está en forma orgánica, que las raíces no absorben directamente: los microorganismos lo transforman en formas disponibles (mineralización). Este paso requiere tiempo, humedad y temperatura adecuada: la liberación es lenta y amortiguada, las dosis son más tolerantes y el sustrato mejora con el tiempo, pero las correcciones no son rápidas.",
+   "pros": [
+    "Dosis más tolerantes y menor riesgo de acumulación salina",
+    "Sin gestión rigurosa de EC con los líquidos orgánicos en tierra",
+    "Sustrato más vivo y estructurado con el tiempo",
+    "Apto para tierra y coco"
+   ],
+   "cons": [
+    "Respuesta más lenta a las correcciones",
+    "Los líquidos orgánicos no se prestan a sistemas hidropónicos recirculantes",
+    "Algunos productos deben usarse enseguida tras la mezcla (fermentación)",
+    "El pH de la solución no es la única referencia: cuenta el sustrato"
+   ],
+   "setup": [
+    {
+     "label": "Sustrato",
+     "text": "Tierra o coco. Los polvos para sustrato (Green House Feeding BioGrow y BioBloom) se mezclan una vez y liberan durante unas 8 semanas: la dosis es en gramos por litro de sustrato, no de agua; con sustratos preabonados hay que reducir las dosis, y las plántulas reciben media dosis."
+    },
+    {
+     "label": "Macetas",
+     "text": "Ningún volumen mínimo específico (práctica habitual): cuenta un sustrato vivo, aireado y mantenido húmedo, porque la vida del suelo hace el trabajo."
+    },
+    {
+     "label": "Riego",
+     "text": "Líquidos orgánicos dosificados en cada riego según la tabla del fabricante; con los polvos en el sustrato, solo agua. No dejes que el sustrato se seque por completo: la vida del suelo se detiene y reinicia lenta."
+    },
+    {
+     "label": "pH y EC",
+     "text": "Biobizz indica un pH objetivo de 6,2–6,5 para sus líquidos orgánicos y la semana 9 solo con agua. La EC mide solo la fracción ya mineralizada: dosifica por medida sin perseguir una EC objetivo; la EC del drenaje sigue siendo una señal de acumulación."
+    }
+   ],
+   "errors": [
+    "Esperar una corrección rápida: lo orgánico se programa con antelación, con top-dressings adelantados 1–2 semanas",
+    "Perseguir una EC objetivo como en el mineral: con lo orgánico la EC no refleja todo el nitrógeno",
+    "Dejar que el sustrato se seque del todo entre un riego y otro",
+    "Usar líquidos orgánicos en sistemas hidropónicos recirculantes",
+    "Guardar los líquidos mezclados mucho tiempo: algunos productos deben usarse justo después de mezclarlos"
+   ],
+   "brands": [
+    "Biobizz",
+    "Guano Kalong",
+    "Green House Feeding",
+    "BioTabs",
+    "Ecothrive",
+    "BioMagno",
+    "Top Crop",
+    "B.A.C.",
+    "Mycoterra"
+   ],
+   "guideIds": [
+    "base-organico-suolo",
+    "org-mineralizzazione",
+    "org-ph-ec",
+    "org-metodi-confronto",
+    "org-input",
+    "org-micorrize-ipm"
+   ],
+   "calcPreset": "terra-potenziata",
+   "sections": [
+    {
+     "title": "Líquidos orgánicos en tierra",
+     "text": "Con los líquidos orgánicos (por ejemplo Biobizz) se dosifica a medida según el programa del fabricante: el programa Biobizz 2026 indica pH objetivo 6,2-6,5 y semana 9 con solo agua. Los programas orgánicos no se regulan por EC como los minerales: el nitrógeno orgánico no se lee correctamente en el medidor."
+    },
+    {
+     "title": "Polvos en el sustrato",
+     "text": "Los polvos orgánicos para sustrato (Green House Feeding BioGrow y BioBloom) se mezclan una vez y liberan durante unas 8 semanas: la dosis es en gramos por litro de sustrato, no de agua. Con sustratos preabonados las dosis deben reducirse y las plántulas reciben media dosis."
+    },
+    {
+     "title": "Guano y enmiendas",
+     "text": "El guano de murciélago (Guano Kalong Powder, etiqueta 100 g por 15 L de sustrato) aporta fósforo y vida microbiana al sustrato; los líquidos Kalong Grow y Bloom a base de melaza completan nitrógeno y potasio. Los líquidos deben agitarse y usarse enseguida."
+    }
+   ]
+  },
+  {
+   "id": "minerale",
+   "name": "Mineral",
+   "color": "#2563eb",
+   "short": "Sales minerales inmediatamente disponibles, dosificadas en solución y reguladas con pH y EC: el método más preciso y reactivo, para tierra, coco e hidroponía.",
+   "summary": "Sales minerales inmediatamente disponibles, dosificadas en solución y reguladas con pH y EC. Es el método más preciso y reactivo: cada riego aporta una solución medida, apta para tierra, coco e hidroponía.",
+   "keyPoints": [
+    "Control preciso e inmediato de pH y EC",
+    "Correcciones rápidas: respuesta en pocos días",
+    "Apto para tierra, coco e hidroponía"
+   ],
+   "ratings": {
+    "difficulty": 2,
+    "control": 3,
+    "cost": 2
+   },
+   "compare": {
+    "nutrition": "Sales minerales inmediatamente disponibles, dosificadas en solución en cada riego",
+    "phec": "pH y EC medidos en cada solución: CANNA Terra 5,8–6,2, Coco 5,5–6,2; EC en general 1,2–2,5 según la tabla",
+    "control": "Alto: mediciones de pH/EC en cada solución, drenaje y lavado por gestionar",
+    "cost": "Medio: bases económicas, pero hacen falta medidores de pH y EC",
+    "watering": "Solución medida en cada riego, con drenaje controlado",
+    "difficulty": "Media-alta: preciso, pero con poco margen de error",
+    "suited": "Quien quiere control total y respuestas rápidas, también en hidroponía"
+   },
+   "howItWorks": "Los nutrientes ya están en forma mineral absorbible (sales): la planta los usa enseguida, con dosis precisas corregibles en el día. Cada riego lleva una solución medida, regulada con pH y EC según la tabla del fabricante. A cambio hacen falta disciplina en las mediciones y gestión de la acumulación salina con drenaje y lavado.",
+   "pros": [
+    "Control preciso e inmediato de pH y EC",
+    "Correcciones rápidas: la respuesta se ve en pocos días",
+    "Apto para todos los sustratos, incluida la hidroponía",
+    "Programas semanales detallados de los fabricantes"
+   ],
+   "cons": [
+    "Riesgo de acumulación salina y quemaduras si se exagera",
+    "Requiere medidores de pH y EC y disciplina en las mediciones",
+    "Drenaje y lavado por gestionar con atención",
+    "Menor margen de error para los principiantes"
+   ],
+   "setup": [
+    {
+     "label": "Sustrato",
+     "text": "Tierra, coco o hidroponía. Con agua de ósmosis muchos fabricantes piden llevar primero la EC a 0,3–0,4 con el calcio, y después añadir las bases."
+    },
+    {
+     "label": "Macetas",
+     "text": "Ningún volumen mínimo específico (práctica habitual): cuentan el drenaje libre y el control del drenaje más que el volumen."
+    },
+    {
+     "label": "Riego",
+     "text": "Solución en cada riego. Orden de mezcla común: primero el agua, después el silicio o el calcio si están previstos, luego las bases (A y después B mezclando), después boosters y aditivos uno a uno, pH regulado al final. Controla la EC del drenaje: Green House Feeding indica lavado si supera 2,5."
+    },
+    {
+     "label": "pH y EC",
+     "text": "Intervalos de las tablas oficiales: CANNA Terra 5,8–6,2, Coco 5,5–6,2, Aqua/Hydro 5,2–6,2; Green House Feeding profesional: tierra 6,0–6,5, hidro/coco 5,8–6,2, lana de roca 5,5–6,0. EC de la solución en general entre 1,2 y 2,5 según la fase y la tabla: prevalece siempre la tabla del fabricante en uso."
+    }
+   ],
+   "errors": [
+    "Exagerar con las dosis: acumulación salina y quemaduras",
+    "Regular el pH antes de haber añadido todos los productos: se regula al final",
+    "No respetar el orden de mezcla de las bases A y B",
+    "Ignorar la EC del drenaje hasta que aparecen los síntomas",
+    "Saltarse la semana final solo con agua o el lavado declarado por la tabla"
+   ],
+   "brands": [
+    "CANNA",
+    "Mills",
+    "DutchPro",
+    "Shogun",
+    "Green House Feeding",
+    "Plagron",
+    "Terra Aquatica",
+    "Advanced Nutrients",
+    "Advanced Hydroponics of Holland",
+    "Hy-Pro",
+    "Athena",
+    "B.A.C."
+   ],
+   "guideIds": [
+    "base-irrigazione-phec",
+    "inter-ec-runoff",
+    "nutr-npk-etichette",
+    "inter-fioritura",
+    "av-flush-finitura",
+    "org-metodi-confronto"
+   ],
+   "calcPreset": null,
+   "sections": [
+    {
+     "title": "pH y EC orientativos",
+     "text": "Intervalos orientativos de los programas oficiales de los fabricantes: pH tierra 6,0-6,5; coco e hidro 5,5-6,2 (CANNA indica Terra 5,8-6,2, Coco 5,5-6,2, Aqua/Hydro 5,2-6,2; Green House Feeding profesional: tierra 6,0-6,5, hidro/coco 5,8-6,2, lana de roca 5,5-6,0). EC de la solución en general entre 1,2 y 2,5 según fase y programa. Son intervalos de referencia: siempre prevalece el programa del fabricante en uso."
+    },
+    {
+     "title": "Orden de mezcla",
+     "text": "La regla común de los programas minerales: primero el agua, luego silicio o Calcium si están previstos, después las bases (A y luego B mezclando), luego booster y aditivos uno a uno, pH regulado al final. Con agua osmótica muchos fabricantes piden llevar primero la EC a 0,3-0,4 con el calcio."
+    },
+    {
+     "title": "Drenaje y lavado",
+     "text": "Controlar la EC del drenaje: Green House Feeding indica hacer lavado si supera 2,5. Casi todos los programas minerales cierran con una semana de solo agua o un lavado declarado (por ejemplo Hesi Floración 8, Mills Floración 9)."
+    }
+   ]
+  },
+  {
+   "id": "organo-minerale",
+   "name": "Orgánico-mineral",
+   "color": "#7c3aed",
+   "short": "Bases minerales inmediatas más componentes orgánicos y bioestimulantes: la precisión del mineral con el apoyo a la vida del suelo.",
+   "summary": "Combina bases minerales inmediatamente disponibles con componentes orgánicos y bioestimulantes (ácidos húmicos, enzimas, microorganismos, silicio). Busca la precisión del mineral con el apoyo a la vida del suelo: es la familia de Hesi, Atami B'cuzz y de los programas Aptus PREMIUM.",
+   "keyPoints": [
+    "Nutrición inmediata más apoyo a raíces y microorganismos",
+    "Compromiso entre control y tolerancia",
+    "Boosters específicos por fase"
+   ],
+   "ratings": {
+    "difficulty": 2,
+    "control": 2,
+    "cost": 3
+   },
+   "compare": {
+    "nutrition": "Base mineral inmediata más componentes orgánicos y bioestimulantes (enzimas, silicio, microorganismos)",
+    "phec": "pH por regular; con bases orgánicas la EC no refleja todo el nitrógeno: dosifica por medida (Hesi)",
+    "control": "Medio-alto: tablas con muchos productos y ventanas precisas que respetar",
+    "cost": "Alto: líneas completas con boosters específicos por fase",
+    "watering": "Solución en cada riego siguiendo las ventanas de la tabla",
+    "difficulty": "Media: precisión mineral con más productos que gestionar",
+    "suited": "Quien quiere control y apoyo a la vida del suelo a la vez"
+   },
+   "howItWorks": "Combina las dos lógicas: la base mineral cubre NPK y microelementos en forma inmediata, mientras los componentes orgánicos y los bioestimulantes (ácidos húmicos, enzimas, silicio, microorganismos) apoyan raíces y vida del suelo. Enzimas, estimuladores y boosters PK entran en ventanas precisas de la tabla: es el compromiso más común entre control y tolerancia.",
+   "pros": [
+    "Nutrición inmediata más apoyo a raíces y microorganismos",
+    "Buen compromiso entre control y tolerancia",
+    "Amplia elección de booster específicos por fase"
+   ],
+   "cons": [
+    "Programas con muchos productos y orden de mezcla por respetar",
+    "Algunos componentes orgánicos no se leen bien por EC",
+    "Coste total de la línea más alto"
+   ],
+   "setup": [
+    {
+     "label": "Sustrato",
+     "text": "Tierra o coco según la tabla en uso (Hesi Terra/Coco, Atami Soil/Coco, programas Aptus): sigue la variante declarada por el fabricante."
+    },
+    {
+     "label": "Macetas",
+     "text": "Ningún volumen mínimo específico (práctica habitual): sustrato con drenaje regular y mediciones coherentes con la variante elegida."
+    },
+    {
+     "label": "Riego",
+     "text": "Base en cada riego; enzimas, silicio, estimuladores de raíces y boosters en las ventanas de la tabla. Ejemplo Hesi: PowerZyme durante todo el ciclo, Root Complex hasta Floración 1, PK solo de Floración 4 a 7, Floración 8 solo con agua."
+    },
+    {
+     "label": "pH y EC",
+     "text": "Con bases de componente orgánico (como TNT Complex de Hesi) el medidor de EC no refleja todo el nitrógeno disponible: las tablas Hesi no dan valores de EC y piden dosificar por medida. Con las bases minerales puras de las mismas tablas la EC vuelve a ser una referencia normal."
+    }
+   ],
+   "errors": [
+    "Dar boosters y estimuladores fuera de las ventanas de la tabla",
+    "Leer la EC como en el mineral puro también con bases de componente orgánico",
+    "No respetar el orden de mezcla con muchos productos en solución",
+    "Mezclar lógicas de marcas distintas sin una tabla: sigue la línea elegida"
+   ],
+   "brands": [
+    "Hesi",
+    "Atami",
+    "Aptus",
+    "BioMagno",
+    "Top Crop",
+    "4BUD",
+    "Advanced Hydroponics of Holland"
+   ],
+   "guideIds": [
+    "org-metodi-confronto",
+    "inter-ec-runoff",
+    "nutr-npk-etichette",
+    "inter-fioritura",
+    "org-micorrize-ipm"
+   ],
+   "calcPreset": null,
+   "sections": [
+    {
+     "title": "Cómo se lee un programa orgánico-mineral",
+     "text": "La base mineral cubre NPK y microelementos; enzimas, silicio, estimuladores de raíces y booster PK entran en ventanas precisas. Hesi, por ejemplo, mantiene PowerZyme durante todo el ciclo, Root Complex hasta Floración 1 y el PK solo de Floración 4 a 7, con Floración 8 de solo agua."
+    },
+    {
+     "title": "EC con componentes orgánicas",
+     "text": "Con bases de componente orgánica (como TNT Complex Hesi) el medidor de EC no refleja todo el nitrógeno disponible: los programas Hesi no dan valores de EC y piden dosificar a medida. Con las bases minerales puras de los mismos programas (Hesi Coco en floración) la EC vuelve a ser una referencia normal."
+    }
+   ]
+  }
+ ],
+ "guides": [
+  {
+   "id": "base-germinazione",
+   "title": "Germinación y primeras semanas",
+   "level": "Base",
+   "category": "Basi di coltivazione",
+   "topic": "Avvio delle piante",
+   "text": "La semilla germina con humedad constante, oscuridad y calor moderado (orientativamente 22-26 °C). En cuanto asoma la radícula, va a sustrato ligero y húmedo, nunca empapado, con luz suave y cercana para evitar el estiramiento. En las primeras dos semanas la planta bebe poquísimo: mejor riegos pequeños y dirigidos que grandes volúmenes. Muchos programas oficiales prevén una fase de esquejes/plántulas con dosis reducida o a la mitad (por ejemplo Hesi Clone a 2,5 ml/L frente a 5, Green House Feeding Bio a media dosis hasta 2-3 semanas, Shogun Start 4 ml/L en las 2 semanas de plántulas). Trasplanta cuando las raíces llenan la maceta pequeña, sin desgarrar el cepellón.",
+   "sourceNote": "Indicaciones de fase de los programas oficiales Hesi, Green House Feeding y Shogun; temperaturas orientativas de la práctica viverística común, declaradas como intervalos de referencia."
+  },
+  {
+   "id": "basi-trapianti-cloni",
+   "title": "Trasplantes, esquejes y madres",
+   "level": "Intermedio",
+   "category": "Basi di coltivazione",
+   "topic": "Avvio delle piante",
+   "text": "## Cuándo trasplantar\nEl trasplante se hace cuando las raíces han llenado la maceta pequeña y se ven por los orificios de drenaje, pero antes de que la planta se frene por falta de espacio. Trasplanta con el sustrato ligeramente húmedo: el cepellón se desprende entero y las raíces se rompen menos. En la nueva maceta deja el cuello al mismo nivel que antes y compacta apenas alrededor del cepellón, sin aplastar.\n\n## Después del trasplante\nEn los primeros días la planta puede detenerse: es normal, está explorando el nuevo volumen. Riega alrededor del cepellón, no solo en el centro, para que las raíces encuentren humedad en toda la maceta. Evita entrenamientos pesados y dosis fuertes hasta que el crecimiento se reanude de forma visible.\n\n## Esquejes: qué son y por qué se hacen\nUn esqueje es una estaca enraizada: genéticamente idéntica a la planta madre. Se usa para conservar una genética que ha demostrado ser buena y para tener plantas uniformes. La estaca se toma de ramas sanas en crecimiento vegetativo, se mantiene con humedad alta y luz suave hasta que emite raíces: en la app el registro de esquejes prevé controles de enraizamiento a los 7 y 14 días (modificables), porque los tiempos reales dependen de la genética, la temperatura y el estado de la madre.\n\n## Madres\nUna madre se mantiene en crecimiento vegetativo con luz larga (18 horas o más), podada regularmente para mantenerse compacta y producir ramas para esquejes. Una madre estresada o con carencias produce esquejes débiles: la salud del esqueje empieza en la madre. En orgánico y living soil las madres se alimentan en régimen bajo y continuo (por ejemplo Green House Feeding Bio indica 3–5 g/L de sustrato cada dos meses para las madres).\n\n## Puntos clave\n- Trasplanta con raíces visibles en los orificios, cepellón entero, cuello al mismo nivel.\n- Después del trasplante: agua alrededor del cepellón, ningún estrés adicional hasta que se reanude.\n- Esquejes sanos de madres sanas; controles de enraizamiento a los 7 y 14 días como referencia.\n- Madres en crecimiento vegetativo permanente, podadas y alimentadas en régimen ligero.",
+   "sourceNote": "práctica viverística consolidada; dosis para madres de los programas oficiales Green House Feeding Bio ya en la app. No se indica ninguna dosis de enraizante: los productos específicos siguen su etiqueta."
+  },
+  {
+   "id": "base-irrigazione-phec",
+   "title": "Riego, pH y EC básicos",
+   "level": "Base",
+   "category": "Basi di coltivazione",
+   "topic": "Acqua e irrigazione",
+   "text": "Riega cuando el sustrato se haya aligerado, no por calendario: levanta la maceta o mete un dedo en los primeros centímetros. En tierra se riega hasta un ligero drenaje; en coco hace falta drenaje regular para evitar acumulaciones. Intervalos de pH orientativos de los programas oficiales: tierra 6,0-6,5, coco e hidro 5,5-6,2. La EC mide la fuerza de la solución: los programas minerales la llevan orientativamente de unos 1,2 a 2,5 según la fase. Con abonos orgánicos en tierra se dosifica a medida según el programa, sin perseguir la EC. Mide pH y EC tras mezclar todo y regula el pH al final.",
+   "sourceNote": "Intervalos de pH/EC de los programas oficiales CANNA y Green House Feeding profesional, declarados como intervalos orientativos; prevalece el programa del fabricante en uso."
+  },
+  {
+   "id": "basi-irrigare-bene",
+   "title": "Regar bien: drenaje, peso de la maceta, ritmos",
+   "level": "Intermedio",
+   "category": "Basi di coltivazione",
+   "topic": "Acqua e irrigazione",
+   "text": "## La señal correcta\nLa planta debe regarse cuando el sustrato se ha aligerado, no por calendario. Tres controles sencillos: peso de la maceta al levantarla (el método más fiable, una vez aprendido el peso \"en seco\" y \"en mojado\"), dedo en los primeros 2–3 cm, color y aspecto de la superficie. En living soil el sustrato nunca debe secarse del todo: la vida del suelo se detiene y se reanuda lenta.\n\n## Cuánto dar\nEn tierra se riega hasta un ligero drenaje; en coco el drenaje regular en cada riego previene la acumulación de sales. En el living soil Ecothrive indica como referencia el 5–10% del volumen de la maceta por riego (en una maceta de 56 L, unos 3–6 L), por adaptar a la humedad real: es un intervalo de partida, no una dosis fija.\n\n## Ritmos y errores comunes\nRegar poco y a menudo solo en superficie deja el fondo seco y las raíces arriba. Regar demasiado y demasiado a menudo quita oxígeno a las raíces: los síntomas (hojas caídas, crecimiento detenido) se confunden con la sed. Si la maceta permanece pesada durante días, el problema es casi siempre exceso de agua o drenaje insuficiente, no falta de abono.\n\n## Agua y mediciones\nMide pH y EC tras mezclar todo y regula el pH al final. El agua muy fría o muy caliente estresa las raíces: usa agua a temperatura ambiente. Anota en el diario litros y frecuencia: tras pocas semanas el ritmo correcto para tus plantas se vuelve predecible.\n\n## Puntos clave\n- Peso de la maceta ante todo; calendario nunca.\n- Tierra: ligero drenaje. Coco: drenaje regular. Living soil: nunca seco del todo, referencia 5–10% del volumen.\n- Maceta pesada durante mucho tiempo = demasiada agua o poco drenaje.\n- pH/EC medidos con la mezcla terminada, pH regulado al final.",
+   "sourceNote": "programas oficiales CANNA y Green House Feeding (pH/EC), Ecothrive Living Soil (5–10% volumen de la maceta), ya citados en las guías básicas."
+  },
+  {
+   "id": "base-substrato",
+   "title": "Elegir el sustrato",
+   "level": "Base",
+   "category": "Basi di coltivazione",
+   "topic": "Substrati",
+   "text": "La tierra ligera (light mix) es la opción más tolerante para empezar: retiene agua, amortigua el pH y perdona errores de dosis. El coco es más reactivo y requiere riegos frecuentes, pH 5,5-6,2 y atención al calcio y al magnesio. Los sustratos preabonados (all mix, complete mix) ya nutren las primeras semanas: con ellos muchos programas piden reducir o retrasar las dosis. Para el living soil se necesitan macetas grandes y una base aireada: la receta Coots usa tercios iguales de turba/coco, aireación y compost/humus. En cualquier caso el sustrato debe drenar: perlita o piedra pómez entre el 20% y el 33% del volumen son el intervalo usado en las recetas de referencia.",
+   "sourceNote": "Receta Coots y variante KIS (50% turba, 33% aireación, 17% compost/humus); indicaciones sobre sustratos preabonados de los programas oficiales Biobizz, Guano Kalong y Green House Feeding."
+  },
+  {
+   "id": "basi-substrati-confronto",
+   "title": "Sustratos comparados: tierra, coco, preabonados",
+   "level": "Intermedio",
+   "category": "Basi di coltivazione",
+   "topic": "Substrati",
+   "text": "## Tierra ligera (light mix)\nRetiene agua, amortigua el pH y perdona errores de dosis: es la opción más tolerante para empezar y la base natural para orgánico y living soil. Requiere aireación: perlita o piedra pómez entre el 20% y el 33% del volumen son el intervalo de las recetas de referencia.\n\n## Tierra preabonada (all mix, complete mix)\nYa contiene nutrientes para las primeras semanas: muchos programas oficiales piden reducir o retrasar las dosis iniciales. Es cómoda pero menos controlable: si la planta muestra exceso, no puedes \"quitar\" lo que ya está en el sustrato.\n\n## Coco\nSustrato inerte y reactivo: drena bien, pide riegos frecuentes, pH 5,5–6,2 y atención al calcio y al magnesio, que el coco tiende a retener. Se comporta casi como un sistema hidropónico lento: precisión alta, margen de error bajo. Los programas oficiales dedican al coco variantes propias: usa esas, no las de tierra.\n\n## Cómo elegir\nSi quieres simplicidad y amortiguación: tierra ligera. Si quieres control y reactividad y puedes regar a menudo: coco. Si quieres construir un suelo vivo reutilizable: living soil con macetas grandes (véase la categoría Living Soil). En cualquier caso el sustrato debe drenar: una maceta que permanece empapada es el primer enemigo de las raíces.\n\n## Puntos clave\n- Light mix: tolerante, base para orgánico/living soil.\n- Preabonados: cómodos, dosis iniciales por reducir según el programa.\n- Coco: pH 5,5–6,2, Ca/Mg por cuidar, riegos frecuentes, programas dedicados.\n- Aireación 20–33% del volumen en las recetas de referencia.",
+   "sourceNote": "programas oficiales Biobizz, CANNA, Guano Kalong y Green House Feeding; receta Coots y variante KIS (50% base, 33% aireación, 17% compost/humus)."
+  },
+  {
+   "id": "ls-basi",
+   "title": "Living soil: las bases",
+   "level": "Base",
+   "category": "Living Soil",
+   "topic": "Cos'è e come si costruisce",
+   "text": "## La idea en una frase\nEn el living soil no alimentas directamente a la planta: alimentas el suelo, y la red de organismos del suelo (bacterias, hongos, protozoos, nematodos, gusanos) pone los nutrientes a disposición de las raíces. Es el método que imita lo que sucede en un suelo natural sano.\n\n## Qué se necesita para empezar\nUn sustrato aireado y rico en materia orgánica (la receta de referencia Coots usa tercios iguales de base — turba o coco tamponado — aireación y compost/humus), macetas grandes (mínimo unos 20 L por planta, mejor 45–60 L: los volúmenes pequeños oscilan demasiado en humedad y temperatura) y tiempo: la mezcla debe dejarse madurar húmeda durante 2–4 semanas antes del uso, para que los microorganismos empiecen el trabajo.\n\n## Las tres reglas básicas\n1. El sustrato nunca debe secarse del todo: los microorganismos trabajan en ambiente húmedo.\n2. La superficie debe protegerse (acolchado o cultivo de cobertura): reduce la evaporación y los cambios térmicos.\n3. Se perturba lo menos posible: nada de volteos, las redes fúngicas permanecen intactas.\n\n## Qué esperar\nEl living soil es más lento y amortiguado que el mineral: corregir un error requiere días, no horas, pero el sistema perdona más y se reutiliza ciclo tras ciclo con top-dress y regeneración. La ficha completa del método está en Métodos → Living Soil; las dosis de las enmiendas están en la guía Intermedio.\n\n## Puntos clave\n- Alimenta el suelo, el suelo alimenta a la planta.\n- Mezcla Coots: tercios iguales base/aireación/compost; maduración 2–4 semanas.\n- Macetas de 45–60 L ideales; nunca sustrato completamente seco.\n- Superficie cubierta, perturbación mínima, reutilización entre ciclos.",
+   "sourceNote": "receta Coots y variante KIS; Ecothrive Living Soil (volúmenes de maceta); Colorado State University Extension, The Living Soil."
+  },
+  {
+   "id": "ls-costruire-mix",
+   "title": "Construir la mezcla: receta Coots y variantes",
+   "level": "Intermedio",
+   "category": "Living Soil",
+   "topic": "Cos'è e come si costruisce",
+   "text": "## La receta base (Coots)\nTercios iguales en volumen: un tercio de base (turba de esfagno o coco tamponado), un tercio de aireación (piedra pómez o perlita), un tercio de compost y humus de lombriz (el humus es aproximadamente el 10–20% del total). La variante KIS usa 50% base, 33% aireación, 17% compost/humus. La Calculadora de sustrato de la app hace las cuentas para tus macetas.\n\n## Las enmiendas minerales y orgánicas\nPor pie cúbico de mezcla (28,32 L) la receta Coots añade: kelp meal ½ taza, neem/karanja meal ½ taza, harina de crustáceos (crab meal) ½ taza, polvo de roca basáltica 2–4 tazas, yeso 1 taza, harina de conchas (oyster shell) 1 taza. Las conversiones en ml y gramos aproximados están en la Calculadora de sustrato, declaradas como aproximaciones: los gramos dependen de la densidad real del producto.\n\n## Maduración (\"cooking\")\nMezcla todo, moja hasta humedad uniforme (húmedo, no empapado), cubre y deja madurar 2–4 semanas, mezclando de vez en cuando si se calienta. En esta fase los microorganismos empiezan a mineralizar las enmiendas: usar la mezcla enseguida, sin maduración, expone las raíces jóvenes a picos de actividad y posibles desequilibrios.\n\n## Errores por evitar\nDemasiado compost/humus (más allá de ~30% la mezcla se compacta y falta aire), aireación por debajo del 20%, macetas pequeñas por debajo de 20 L para el living soil verdadero, mezcla dejada secar durante la maduración.\n\n## Puntos clave\n- Coots 33/33/33; KIS 50/33/17. Calculadora en la app para las cantidades.\n- Enmiendas Coots por pie cúbico: kelp, neem/karanja, crustáceos ½ taza cada uno; basalto 2–4 tazas; yeso y conchas 1 taza.\n- Maduración húmeda 2–4 semanas antes del uso.\n- Aireación nunca por debajo del 20%; humus contenido para no compactar.",
+   "sourceNote": "receta Coots (Clackamas Coot) y variante KIS Organics, ya verificadas e insertadas en la Calculadora de sustrato; conversiones declaradas aproximadas."
+  },
+  {
+   "id": "ls-soil-food-web",
+   "title": "Soil food web: la red trófica del suelo",
+   "level": "Avanzato",
+   "category": "Living Soil",
+   "topic": "Cos'è e come si costruisce",
+   "text": "## Quién vive en el suelo\nUn suelo sano alberga una comunidad enorme: Colorado State University Extension cita, para una taza de suelo natural sin perturbar, hasta unos 200 mil millones de bacterias, 20 millones de protozoos, 100.000 metros de hifas fúngicas, 100.000 nematodos y 50.000 artrópodos. Los números varían mucho según el suelo y las condiciones: sirven para entender la escala, no son una medida de tu maceta.\n\n## Cómo gira la red\nLas bacterias y los hongos descomponen la materia orgánica y transforman los nutrientes en formas minerales absorbibles (mineralización). Los protozoos y los nematodos comen bacterias y hongos y liberan nitrógeno en exceso en forma disponible para las plantas: es el \"pastoreo\" microbiano que alimenta a las raíces. Los hongos micorrícicos se conectan a las raíces y extienden la superficie absorbente (las hifas funcionan como prolongación de las raíces), intercambiando agua y nutrientes — sobre todo fósforo — por los azúcares de la planta. Los gusanos y los microartrópodos trituran los residuos y mezclan el suelo.\n\n## Qué hace funcionar la red\nMateria orgánica continua (compost, top-dress, raíces vivas, acolchado), humedad estable, oxígeno (sustrato aireado, no empapado), perturbación mínima. La red se frena con el frío y se detiene casi por completo en el sustrato seco: por eso en el living soil la humedad es una gestión diaria, no un detalle.\n\n## Qué la daña\nSequedad prolongada, encharcamientos sin oxígeno, volteos frecuentes que rompen las redes fúngicas, excesos de sales minerales que desplazan el equilibrio. No hace falta \"esterilizar\" nada: un suelo vivo se guía, no se pone a cero.\n\n## Puntos clave\n- Bacterias y hongos mineralizan; protozoos y nematodos liberan nitrógeno pastoreando; las micorrizas extienden las raíces.\n- La red vive de materia orgánica, humedad estable y oxígeno.\n- Seco y encharcamiento son los dos extremos que la detienen.\n- Perturbación mínima: las redes fúngicas son infraestructura.",
+   "sourceNote": "Colorado State University Extension, The Living Soil (GardenNotes #212); USDA NRCS, Soil Biology Primer; Rutgers Cooperative Extension sobre el soil food web y la mineralización."
+  },
+  {
+   "id": "ls-ammendanti-topdress",
+   "title": "Enmiendas y top-dress: qué, cuánto, cuándo",
+   "level": "Intermedio",
+   "category": "Living Soil",
+   "topic": "Nutrizione del suolo vivo",
+   "text": "## Top-dress: el principio\nEl top-dress es la aplicación de enmiendas en superficie, sin voltear el suelo: los microorganismos y el riego las incorporan gradualmente. En el living soil maduro los top-dress se repiten en general cada 4–6 semanas, adaptándose a las señales de la planta.\n\n## Dosis de referencia (ya verificadas en la app)\n- Ecothrive Soil Food Grow y Bloom: 1–2 g por litro de los primeros 15 cm de sustrato; el generador oficial para macetas de 56 L usa 25 g por maceta (franja oficial 15–30 g). Grow al final del crecimiento vegetativo, Bloom al inicio de la floración; último top-dress 4–5 semanas antes de la cosecha. La app calcula la dosis a partir del diámetro real de tu maceta.\n- Ecothrive Charge (frass de insecto): dosis en g/L de sustrato según el programa (en suelo 1–2 g/L para plántulas, 3–4 g/L para plantas establecidas; top-dress 9–18 g para macetas de 50–60 L); última aplicación 5 semanas antes de la cosecha. Atención: Charge y Soil Food son ambos a base de frass — usarlos juntos duplica el aporte: sigue un solo programa.\n- Regeneración entre ciclos: Ecothrive Re-Gen 2–4 g/L de sustrato.\n- Inóculos líquidos Ecothrive: Biosys 1 g/L al inicio/propagación/trasplante, 0,5 g/L para plantas establecidas cada 1–2 semanas (la app declara los dos ritmos oficiales, generador y ficha de producto).\n\n## Cuándo detenerse\nLa regla que cuenta al final del ciclo: nada de top-dress en las últimas 4–5 semanas antes de la cosecha. El suelo sigue liberando lo que ya tiene; añadir más tarde empuja a la planta a permanecer verde cuando debe terminar.\n\n## Puntos clave\n- Top-dress cada 4–6 semanas, en superficie, sin voltear.\n- Soil Food 1–2 g/L de los primeros 15 cm (25 g/maceta 56 L en el generador oficial); parada 4–5 semanas antes de la cosecha.\n- Charge y Soil Food no se suman: misma base frass.\n- Re-Gen 2–4 g/L entre un ciclo y otro.",
+   "sourceNote": "páginas y programas oficiales Ecothrive Living Soil (Soil Food Grow/Bloom/Re-Gen, Charge, Biosys) y generador oficial 56 L, ya verificados en las tablas Marcas de la app."
+  },
+  {
+   "id": "ls-compost-te",
+   "title": "Compost, té de compost e inóculos: qué dice la investigación",
+   "level": "Avanzato",
+   "category": "Living Soil",
+   "topic": "Nutrizione del suolo vivo",
+   "text": "## El compost viene primero\nEl compost maduro — oscuro, friable, olor a tierra, sin residuos reconocibles — es el insumo biológico más documentado: aporta materia orgánica, nutrientes y microorganismos. En el living soil es la fracción que alimenta la red (tercio de la mezcla Coots). Un compost no maduro o de mala calidad no se vuelve bueno con ningún tratamiento posterior.\n\n## Té de compost: métodos\nEl té de compost es un extracto acuoso de compost maduro. Las extension universitarias describen dos familias: aireado (bomba de aire, 24–48 horas) y no aireado (infusión lenta, 5–8 días). Una proporción de partida citada es aproximadamente 1 parte de compost en 9–10 partes de agua, con uso inmediato al terminar la preparación: el té pierde oxígeno y calidad en pocas horas. El líquido que gotea del fondo de una compostera (lixiviado) no es té de compost y no debe usarse en las plantas: puede contener organismos indeseados.\n\n## Té de compost: qué dice la investigación\nAquí hace falta honestidad: las revisiones de las extension (Washington State University, LSU AgCenter, Vermont) encuentran la evidencia sobre los beneficios del té — en particular la supresión de enfermedades — mixta e inconsistente, con resultados de campo variables y algunos casos peores que el control. El compost aplicado al suelo tiene evidencia mucho más sólida que su extracto. Quien use el té que lo haga como complemento, nunca como sustituto de compost y top-dress, y descarte preparaciones con olor pútrido (signo de anaerobiosis).\n\n## Inóculos comerciales\nBacterias y hongos beneficiosos envasados (micorrizas, Trichoderma, Bacillus) tienen evidencia real pero variable: estudios en cannabis muestran efectos positivos en algunos cultivares y condiciones, ausentes en otros. Sigue las dosis de la etiqueta del producto en uso (en la app: Biosys, Mycotrex/Bactrex BioTabs, con sus dosis oficiales) y valora el efecto en tus plantas, sin esperar milagros de un solo inóculo en un suelo ya vivo.\n\n## Puntos clave\n- Compost maduro: el insumo con más evidencia; todo parte de ahí.\n- Té aireado 24–48 h, no aireado 5–8 días; proporción ~1:9–10; uso inmediato; nunca lixiviado.\n- Evidencia sobre el té: mixta e inconsistente según las extension; complemento, no sustituto.\n- Inóculos: efectos reales pero variables por cultivar y condiciones; dosis según etiqueta.",
+   "sourceNote": "University of Vermont Extension y LSU AgCenter (té de compost); Washington State University Extension, revisión Chalker-Scott; programas oficiales Ecothrive y BioTabs ya en la app."
+  },
+  {
+   "id": "ls-cover-pacciamatura",
+   "title": "Cultivo de cobertura, acolchado y gusanos",
+   "level": "Intermedio",
+   "category": "Living Soil",
+   "topic": "Gestione del sistema",
+   "text": "## Acolchado: proteger la superficie\nUna capa orgánica en superficie (paja, hojas trituradas, cultivo de cobertura cortado) frena la evaporación, modera la temperatura del suelo, reduce las salpicaduras de tierra en las hojas bajas y se convierte en alimento para la red a medida que se descompone. Oklahoma State University Extension indica para el acolchado orgánico un grosor de unos 5–8 cm, mantenido lejos del tallo. En maceta en interior bastan capas más finas y controladas: el objetivo es cubrir el suelo sin crear una zona empapada y sin aire.\n\n## Cultivo de cobertura: raíces vivas\nUna cobertura viva (por ejemplo trébol o mezclas de cobertura) mantiene raíces activas en el suelo incluso entre un ciclo y otro: las raíces liberan azúcares que alimentan a los microorganismos y la parte aérea, cortada y dejada en superficie (cut-and-drop), se convierte en acolchado. Atención a la competencia: en macetas pequeñas (20–30 L) una cobertura vigorosa compite por agua y nutrientes con la planta principal; en macetas grandes (45–60 L) y bancales el sistema es más estable. Gestiona la cobertura cortándola antes de que robe luz al dosel.\n\n## Gusanos\nLas lombrices mezclan el suelo, crean galerías que mejoran el aire y el drenaje y producen humus rico en microorganismos. En un living soil en maceta grande pueden vivir de forma estable si el sustrato permanece húmedo y con materia orgánica disponible; en macetas pequeñas o con sustratos que se secan a menudo no sobreviven. No hace falta añadirlas si el sistema no las puede sostener: primero las condiciones, luego los gusanos.\n\n## Puntos clave\n- Acolchado orgánico ~5–8 cm en campo (referencia extension), más fino y controlado en maceta; nunca contra el tallo.\n- Cultivo de cobertura: raíces vivas que alimentan la red; cut-and-drop como acolchado.\n- En macetas 20–30 L la cobertura compite: córtala y gestiónala; en 45–60 L es más estable.\n- Gusanos solo si la humedad y el alimento los sostienen en el tiempo.",
+   "sourceNote": "Oklahoma State University Extension (acolchado); University of Minnesota Extension (suelo cubierto y perturbación mínima); práctica living soil/no-till declarada como tal donde no existe prueba controlada."
+  },
+  {
+   "id": "ls-umidita-rigenerazione",
+   "title": "Humedad, volúmenes de maceta y regeneración entre ciclos",
+   "level": "Avanzato",
+   "category": "Living Soil",
+   "topic": "Gestione del sistema",
+   "text": "## Humedad: la gestión diaria\nEn el living soil la humedad es el parámetro central: los microorganismos trabajan en ambiente húmedo y la red se detiene en seco. Referencia Ecothrive: riegos del 5–10% del volumen de la maceta (56 L → unos 3–6 L), adaptados a la humedad real medida a mano o con sensor. El suelo debe permanecer húmedo en profundidad, no empapado en superficie: el acolchado y los riegos lentos y distribuidos ayudan en ambas cosas.\n\n## Volúmenes de maceta\nEcothrive indica mínimo unos 20 L por planta en living soil, ideal 45–60 L. El motivo es físico: los volúmenes grandes amortiguan humedad, temperatura y nutrientes; los volúmenes pequeños oscilan y la red no se estabiliza. Por debajo de 20 L es más honesto hablar de orgánico en tierra que de living soil verdadero.\n\n## Regeneración entre ciclos\nAl final del ciclo: corta la planta por la base dejando las raíces en el suelo (se descomponen y dejan canales), recarga con Re-Gen 2–4 g/L o compost/top-dress según el programa, restablece el acolchado o siembra una cobertura, mantén húmedo. El suelo no se tira: se recarga. Si el ciclo anterior tuvo enfermedades radiculares graves o infestaciones en el sustrato, valora la sustitución: la regeneración no es una obligación cuando el suelo está comprometido.\n\n## Errores comunes\nDejar secar la maceta entre ciclos (\"descanso\" en seco = red muerta), top-dress demasiado tarde (últimas 4–5 semanas: parada), sumar programas a base de frass (Charge + Soil Food), macetas pequeñas con expectativas de bancal no-till, voltear el suelo en cada ciclo destruyendo las redes fúngicas.\n\n## Puntos clave\n- Riego de referencia 5–10% del volumen de la maceta; suelo húmedo en profundidad, nunca seco del todo.\n- 20 L mínimo, 45–60 L ideales: el volumen es estabilidad.\n- Fin de ciclo: raíces dejadas, Re-Gen 2–4 g/L, superficie recubierta, humedad mantenida.\n- Parada de top-dress 4–5 semanas antes de la cosecha.",
+   "sourceNote": "Ecothrive Living Soil (volúmenes, riego, Re-Gen, parada de top-dress); receta Coots; University of Minnesota Extension (perturbación mínima)."
+  },
+  {
+   "id": "base-organico-suolo",
+   "title": "Alimentar el suelo, no solo la planta",
+   "level": "Base",
+   "category": "Organico",
+   "topic": "Principi",
+   "text": "En el método orgánico los nutrientes pasan por los microorganismos del suelo: se necesitan humedad estable, materia orgánica y tiempos. Los polvos para sustrato (Green House Feeding Bio) se mezclan una vez y liberan durante unas 8 semanas; los líquidos orgánicos se dosifican a medida según el programa (Biobizz indica pH 6,2-6,5). El micelio blanco que puede aparecer en el sustrato tras los polvos orgánicos es beneficioso y no debe retirarse. Evita que el sustrato se seque por completo: la vida del suelo se detiene y se reanuda lenta.\n\n## En la práctica\nPrograma lo orgánico con antelación: los nutrientes se vuelven disponibles con los tiempos de la mineralización, no enseguida. Para entender los tiempos de liberación lee «Mineralización: tiempos y liberación de nutrientes» (Intermedio, en esta categoría); para elegir los insumos lee «Insumos orgánicos principales y su comportamiento». Las dosis numéricas permanecen en las tablas Marcas y en la ficha Métodos → Orgánico: esta guía explica el principio, los programas dan los números.",
+   "sourceNote": "Programas y avisos oficiales Green House Feeding Bio y Biobizz 2026; referencias internas a las guías Mineralización e Insumos orgánicos."
+  },
+  {
+   "id": "org-mineralizzazione",
+   "title": "Mineralización: tiempos y liberación de nutrientes",
+   "level": "Intermedio",
+   "category": "Organico",
+   "topic": "Principi",
+   "text": "## El paso obligado\nEn los fertilizantes orgánicos la mayor parte del nitrógeno está en forma orgánica, que las raíces no absorben directamente: los microorganismos la transforman en amonio (mineralización) y luego en nitrato (nitrificación). Este paso requiere tiempo, humedad y temperatura adecuada: es el motivo por el que lo orgánico \"arranca lento\" frente a lo mineral.\n\n## Cuánto nitrógeno se libera, y cuándo\nUn estudio de referencia (Lazicki et al. 2020, incubación a 23 °C y 60% de capacidad hídrica) midió la liberación neta de nitrógeno a 84 días por categorías de enmiendas: compost de residuos verdes de inmovilización a ~5% del N aplicado; compost de estiércol avícola 15–30%; fertilizantes orgánicos granulares 35–55%; productos de liberación rápida (harinas de sangre/plumas, guano, líquidos hidrolizados) 60–90%. Son valores de laboratorio en condiciones controladas: en maceta real tiempos y porcentajes cambian con la temperatura, la humedad y el suelo, pero el orden entre categorías es fiable.\n\n## La relación C:N decide la dirección\nLa relación carbono/nitrógeno del material orienta el proceso: por debajo de unos 25:1 tiende a prevalecer la mineralización neta (nitrógeno liberado); por encima de unos 25:1 los microorganismos retienen el nitrógeno para sí (inmovilización temporal). Algunos estudios sitúan el umbral entre 14:1 y 19:1: el umbral exacto varía, la dirección no. Los materiales muy carbonosos (serrín, paja fresca en cantidad) pueden causar carencia temporal de nitrógeno precisamente porque \"alimentan\" a los microorganismos.\n\n## En la práctica\nPrograma lo orgánico con antelación: lo que das hoy estará disponible dentro de días o semanas, no mañana. Para una corrección rápida lo orgánico es la herramienta equivocada; para una alimentación de fondo estable es la correcta. Los polvos para sustrato (por ejemplo Green House Feeding Bio) están diseñados con esta lógica: una aplicación, liberación durante unas 8 semanas.\n\n## Puntos clave\n- El N orgánico solo se vuelve disponible tras la mineralización microbiana: tiempo, humedad, calor.\n- Liberación a 84 días (estudio): compost verdes ~0–5%, estiércoles compostados 15–30%, granulares 35–55%, rápidos 60–90%.\n- C:N por debajo de ~25:1 libera; por encima inmoviliza temporalmente.\n- Lo orgánico se programa con antelación: no es un correctivo rápido.",
+   "sourceNote": "Lazicki et al. 2020, Nitrogen mineralization from organic amendments is variable but predictable; Geisseler et al. 2021; Colorado State University Extension, Organic Materials as Nitrogen Fertilizers (umbral C:N ~20:1)."
+  },
+  {
+   "id": "org-ph-ec",
+   "title": "pH, EC y gestión fina en orgánico",
+   "level": "Avanzato",
+   "category": "Organico",
+   "topic": "Principi",
+   "text": "## pH: amortiguado, no ignorado\nEn tierra orgánica el sustrato amortigua el pH: pequeñas oscilaciones de la solución cuentan menos que en hidroponía. Los programas oficiales dan de todos modos referencias (Biobizz indica pH 6,2–6,5 para sus líquidos orgánicos; en tierra el intervalo de trabajo común es aproximadamente 6,0–6,5). Mide la solución que das: si el agua de partida es muy alcalina, a la larga desplaza también un suelo amortiguado.\n\n## EC: un indicador, no un objetivo\nCon abonos orgánicos la EC de la solución mide solo la fracción ya mineralizada: dosifica a medida según el programa, sin perseguir una EC objetivo como en el mineral. La EC del drenaje sigue siendo útil como señal: si sube mucho con el tiempo, algo se está acumulando (agua dura, dosis excesivas, drenaje insuficiente).\n\n## Gestión fina\nEn orgánico la palanca principal es el tiempo: anticipa los top-dress 1–2 semanas respecto a la necesidad esperada, porque la mineralización requiere días. La segunda palanca es la humedad: un suelo que alterna seco y empapado mineraliza a trompicones. La tercera es la materia orgánica de fondo: compost y humus estabilizan la liberación y reducen los picos.\n\n## Cuando lo orgánico no basta\nSi la planta muestra una carencia aguda en floración avanzada, lo orgánico lento no la corrige a tiempo: es un límite estructural del método, por conocer antes. En orgánico-mineral el componente mineral cubre precisamente esta necesidad de reactividad (véase la guía sobre los métodos comparados).\n\n## Puntos clave\n- pH en tierra orgánica: referencia ~6,0–6,5 (Biobizz 6,2–6,5); amortiguado pero por medir.\n- EC: señal de acumulación, no objetivo por perseguir.\n- Anticipa los top-dress 1–2 semanas; humedad estable = liberación estable.\n- Carencias agudas en floración tardía: límite estructural de lo orgánico lento.",
+   "sourceNote": "programas oficiales Biobizz 2026 y Green House Feeding Bio ya en la app; principios de mineralización de Lazicki et al. 2020."
+  },
+  {
+   "id": "org-metodi-confronto",
+   "title": "Orgánico, mineral, orgánico-mineral: las diferencias",
+   "level": "Base",
+   "category": "Organico",
+   "topic": "Metodi a confronto",
+   "text": "## Mineral\nLos nutrientes ya están en forma mineral absorbible (sales): la planta los usa enseguida, dosis precisas y corregibles en el día. En contra: margen de error bajo, acumulación salina por gestionar con drenaje y EC, ninguna construcción del suelo.\n\n## Orgánico\nLos nutrientes están en forma orgánica y pasan por los microorganismos (mineralización): liberación lenta y amortiguada, suelo que mejora con el tiempo, errores más perdonados. En contra: reactividad baja, correcciones lentas, dosis menos precisas porque dependen de la temperatura, la humedad y la vida del suelo.\n\n## Orgánico-mineral\nCombina las dos lógicas: una base orgánica que alimenta suelo y planta con el tiempo, más un componente mineral para precisión y correcciones rápidas. Es el compromiso más común en las líneas comerciales \"bio-minerales\": el componente mineral debe gestionarse de todos modos con atención a EC y acumulación.\n\n## Cómo elegir\nQuieres control total y respuestas rápidas, y puedes medir a menudo: mineral. Quieres un suelo que trabaje por ti y reutilización entre ciclos: orgánico/living soil. Quieres ambas cosas: orgánico-mineral. Las fichas completas de los cuatro métodos están en Métodos; las tablas de dosificación de cada marca están en Marcas: sigue el programa del método que has elegido, sin mezclar lógicas.\n\n## Puntos clave\n- Mineral: inmediato y preciso, por gestionar con EC/drenaje.\n- Orgánico: lento y amortiguado, construye el suelo, corrige lentamente.\n- Orgánico-mineral: fondo orgánico + precisión mineral.\n- La elección es de gestión antes que de \"calidad\": tiempo, mediciones, reactividad.",
+   "sourceNote": "fichas Métodos de la app; principios de mineralización (Lazicki et al. 2020); programas oficiales de las marcas en la app."
+  },
+  {
+   "id": "org-input",
+   "title": "Insumos orgánicos principales y su comportamiento",
+   "level": "Intermedio",
+   "category": "Organico",
+   "topic": "Metodi a confronto",
+   "text": "## Familias de insumos\n- **Compost y humus de lombriz**: liberación lenta y baja en nitrógeno disponible (compost de residuos verdes: de inmovilización a ~5% del N a 84 días en estudio), pero son la base biológica: materia orgánica, microorganismos, estructura. Se usan para construir el suelo, no para corregir una carencia.\n- **Estiércoles compostados y guano**: liberación intermedia-rápida (estiércol avícola compostado 15–30% a 84 días; guano entre los rápidos, 60–90%). Potentes: dosis según etiqueta, nunca \"a ojo\" en maceta pequeña.\n- **Harinas proteicas (sangre, plumas, pescado) y granulares orgánicos**: liberación media-rápida (granulares 35–55% a 84 días; harinas entre los rápidos). Son los \"motores\" nitrogenados de lo orgánico en maceta.\n- **Polvos para sustrato de liberación programada**: mezclados una vez, liberan durante unas 8 semanas (Green House Feeding Bio): la lógica es anticipar todo el ciclo.\n- **Líquidos orgánicos e hidrolizados**: entre los más rápidos (50–100% del N en días-semanas en estudio): son la parte más reactiva de lo orgánico, por dosificar a medida según el programa.\n- **Frass de insecto**: base de Soil Food y Charge Ecothrive; aporte nutritivo más estimulación biológica, con parada 4–5 semanas antes de la cosecha.\n\n## El principio guía\nCada insumo tiene una velocidad: construir el programa significa combinar un fondo lento (compost/humus), un motor medio (granulares/harinas/polvos) y, si hace falta, un correctivo rápido (líquidos). Las dosis numéricas son las de los programas oficiales en Marcas: esta guía explica el comportamiento, las tablas dan los números.\n\n## Puntos clave\n- Compost/humus: base biológica lenta, no correctivo.\n- Granulares y harinas: motor medio-rápido; líquidos: los más reactivos.\n- Polvos para sustrato: una aplicación, ~8 semanas de liberación.\n- Velocidades distintas = papeles distintos en el programa.",
+   "sourceNote": "Lazicki et al. 2020 (categorías de liberación a 84 días); programas oficiales Green House Feeding Bio, Ecothrive, Biobizz ya en la app."
+  },
+  {
+   "id": "org-micorrize-ipm",
+   "title": "Micorrizas, bacterias beneficiosas e IPM biológica",
+   "level": "Avanzato",
+   "category": "Organico",
+   "topic": "Metodi a confronto",
+   "text": "## Micorrizas: la extensión de las raíces\nLos hongos micorrícicos arbusculares colonizan las raíces y las extienden con las hifas, aumentando la superficie absorbente y el acceso a nutrientes poco móviles como el fósforo, a cambio de azúcares de la planta. Colorado State University Extension describe una extensión de la superficie absorbente de 100–1.000 veces: es una estimación de literatura general, útil para entender el mecanismo. En cannabis, un estudio en plántulas con Rhizophagus irregularis midió, a la dosis más alta probada (120 esporas/L), longitud radicular +34% y fósforo foliar +24% respecto al control: es un resultado de ese estudio y de esas condiciones, no una dosis recomendada para tu maceta.\n\n## Bacterias beneficiosas y consorcios\nLas bacterias promotoras del crecimiento y hongos como Trichoderma pueden mejorar la absorción y la tolerancia a los estrés. Un estudio en cinco cultivares de cannabis medicinal con inóculos (micorrizas + suspensiones microbianas) encontró biomasa mayor en tres cultivares de cinco y respuestas distintas entre cultivares: el efecto depende de la genética, el sustrato y las condiciones. En un suelo ya vivo y maduro, un inóculo añade poco; en sustratos nuevos o casi inertes puede marcar la diferencia al inicio.\n\n## IPM biológica: los principios\nLa defensa integrada (IPM) no pretende eliminar cada insecto, sino mantener las poblaciones por debajo del umbral de daño. Los pasos, según Clemson y NC State Extension: 1) monitoriza e identifica correctamente la plaga; 2) establece un umbral de intervención; 3) combina métodos: culturales (higiene, plantas sanas, ambiente controlado), mecánicos (trampas, retirada manual, barreras), biológicos (depredadores y parasitoides naturales, nematodos beneficiosos, Bacillus thuringiensis para las orugas); 4) los productos químicos son el último recurso, siguiendo la etiqueta. En interior la prevención es la parte más eficaz: cuarentena para las plantas nuevas, inspección regular del envés de las hojas, nada de material vegetal en descomposición en el armario.\n\n## Puntos clave\n- Micorrizas: extienden las raíces, ayudan sobre todo al fósforo; evidencia en cannabis real pero variable.\n- Inóculos: útiles al inicio y en sustratos pobres en vida; poco por añadir a un suelo ya maduro.\n- IPM: monitoriza, identifica, umbral, métodos combinados; química en último lugar.\n- Interior: cuarentena e inspección regular vencen a cualquier tratamiento tardío.",
+   "sourceNote": "Colorado State University Extension, The Living Soil; estudio Rhizophagus irregularis en plántulas de cannabis (Plants/MDPI); Frontiers in Plant Science 2023 (consorcios microbianos en cannabis medicinal); Clemson Cooperative Extension LGP 1051 y NC State Extension (IPM)."
+  },
+  {
+   "id": "ambiente-basi-clima",
+   "title": "Temperatura, humedad y luz: las bases",
+   "level": "Base",
+   "category": "Ambiente e luce",
+   "topic": "Clima",
+   "text": "## Temperatura\nEl cannabis crece bien en un intervalo térmico moderado: en la práctica indoor se trabaja de forma orientativa entre 20 y 28 °C de día, con la noche unos grados más fresca. Por debajo de ~18 °C el crecimiento se ralentiza; por encima de ~30 °C a la planta le cuesta transpirar y las flores pierden calidad. Son intervalos de referencia de la práctica de cultivo: la variedad y la fase desplazan el óptimo.\n\n## Humedad relativa\nLa humedad se gestiona por fase: alta para esquejes y plántulas (que aún no tienen raíces eficientes), media en crecimiento vegetativo, más baja en floración avanzada para reducir el riesgo de mohos en las flores densas. Temperatura y humedad se leen juntas: es el VPD (guía Intermedio) el que dice cuánto «tira» el aire de las hojas.\n\n## Luz\nLa luz es energía: cuenta tanto la intensidad instantánea (PPFD) como la dosis diaria (DLI). Fotoperiodo: 18 horas de luz en crecimiento vegetativo, 12/12 para inducir la floración en las fotoperiódicas. Lámparas demasiado lejos = plantas espigadas; demasiado cerca o intensas = blanqueos y hojas rizadas. Acerca o aleja a pequeños pasos y observa la respuesta en 2–3 días.\n\n## Medir\nTermohigrómetro a la altura del dosel, no cerca de paredes ni extractores. Anota valores y cambios en el diario: el ambiente se optimiza con ensayos medidos, no por sensaciones. El kit de sensores y la ficha VPD/DLI en Panorama hacen los cálculos: esta guía explica lo que estás midiendo.\n\n## Puntos clave\n- Día orientativamente 20–28 °C; noche más fresca; por encima de ~30 °C la planta sufre.\n- Humedad: alta para esquejes/plántulas, media en crecimiento vegetativo, más baja en floración avanzada.\n- 18 h crecimiento vegetativo, 12/12 floración (fotoperiódicas); intensidad y dosis diaria cuentan juntas.\n- Mide a la altura del dosel y anota: sin números se va por sensaciones.",
+   "sourceNote": "rangos VPD/DLI ya en la app (FAO-56; Utah State University/Bugbee; Wageningen); intervalos térmicos declarados como referencias de la práctica de cultivo."
+  },
+  {
+   "id": "ambiente-vpd",
+   "title": "VPD: cuánto «tira» el aire de las hojas",
+   "level": "Intermedio",
+   "category": "Ambiente e luce",
+   "topic": "Clima",
+   "text": "El VPD (déficit de presión de vapor, en kPa) mide la diferencia entre la humedad presente en el aire y la máxima posible a esa temperatura. Es el impulso que hace salir agua de las hojas: si es demasiado bajo la planta transpira poco y la humedad se estanca; si es demasiado alto pierde agua demasiado rápido y cierra los estomas para defenderse. La app calcula el VPD de hoja con la fórmula de Tetens (FAO-56): SVP(T)=0,61078·e^(17,27·T/(T+237,3)) kPa; VPD hoja=SVP(Thoja)−SVP(Taire)·HR%. Ejemplo verificado: aire 25°C, HR 60%, hoja 23°C → VPD hoja 0,91 kPa (el VPD aire, que asume hoja y aire a la misma temperatura, es 1,27 kPa). Para usarlo bien mide temperatura y humedad a la altura del dosel, no cerca de paredes ni extractores. La hoja suele estar 1–3°C más fresca que el aire porque se enfría transpirando: el offset −2°C es solo un punto de partida. Mídelo con un termómetro infrarrojo en varias hojas iluminadas e introduce tu valor. Usa los rangos por fase como referencias, no como leyes: 0,4–0,8 kPa para esquejes y plántulas, 0,8–1,2 en crecimiento vegetativo, 1,0–1,3 en floración temprana, 1,2–1,6 en floración tardía. Cambia los setpoints gradualmente y observa la planta: genética, raíces, riego y luz desplazan la respuesta. Para subir el VPD aumenta la temperatura o reduce la humedad; para bajarlo haz lo contrario. La calculadora está en Panorama (Ambiente: VPD y DLI) y puedes guardar la medición en el diario de la planta.",
+   "sourceNote": "FAO Irrigation and Drainage Paper 56 (Eq. 11); guías técnicas VPD para cannabis. Rangos: referencias de la práctica de cultivo, a adaptar a la variedad y las condiciones."
+  },
+  {
+   "id": "ambiente-dli",
+   "title": "DLI: la dosis de luz de todo el día",
+   "level": "Intermedio",
+   "category": "Ambiente e luce",
+   "topic": "Clima",
+   "text": "El PPFD dice cuánta luz útil llega al dosel en este momento (µmol/m²/s). El DLI dice cuánta llega en todo el día (mol/m²/día). Para el crecimiento cuenta la dosis total: intensidad y horas de luz se leen juntas. La app usa la fórmula DLI = PPFD × horas de luz × 0,0036. Ejemplo: 600 µmol/m²/s durante 18 horas dan 38,88 mol/m²/día; las mismas lámparas a 12 horas dan solo 25,92. Por eso, al pasar a floración 12/12, mantener la dosis requiere más intensidad (aprox. +50% de PPFD). Mide el PPFD a la altura del dosel, en varios puntos, y usa la media: un solo valor en el centro suele sobreestimar los bordes. Como referencias de partida: esquejes y plántulas 6–20, crecimiento vegetativo 20–40, floración 30–50 mol/m²/día. Con CO2 enriquecido y clima controlado algunos sistemas trabajan más alto, pero sin CO2 y sin raíces, agua y temperatura adecuadas, forzar la luz produce estrés: blanqueos, hojas rizadas y crecimiento raquítico. La fotosíntesis sube con el PPFD pero con rendimientos decrecientes: más allá de la zona útil para tus condiciones, más luz no se convierte automáticamente en más crecimiento, puede convertirse en calor y estrés. Aumenta la luz a pequeños pasos, deja que las plantas se aclimaten y juzga por la respuesta, no solo por el número. La calculadora está en Panorama (Ambiente: VPD y DLI).",
+   "sourceNote": "Utah State University Crop Physiology Lab (Bugbee); Thrive Agritech; Wageningen University & Research. Valores de planificación: la respuesta depende de la variedad, el CO2, la temperatura, el agua y la salud radicular."
+  },
+  {
+   "id": "ambiente-ottimizzare",
+   "title": "Medir y optimizar: PPFD uniforme, VPD de hoja real",
+   "level": "Avanzato",
+   "category": "Ambiente e luce",
+   "topic": "Clima",
+   "text": "## Uniformidad de la luz\nUn solo valor de PPFD en el centro sobreestima los bordes: mide en varios puntos a la altura del dosel (centro, bordes, esquinas) y usa la media para el DLI, mirando también el punto más débil. Si los bordes reciben mucho menos que el centro, las plantas de los bordes crecerán distintas: gira las macetas o redistribuye las plantas antes de aumentar la potencia.\n\n## VPD de hoja real\nEl VPD calculado con offset −2 °C es una estimación: la hoja real puede estar 1–3 °C más fresca que el aire porque se enfría transpirando, y el valor cambia con la luz, la humedad y la salud radicular. Mide la temperatura foliar con un termómetro infrarrojo en varias hojas iluminadas e introduce tu offset en la ficha Ambiente: el VPD de hoja pasa de estimación a medición. Ejemplo verificado en la app: aire 25 °C, HR 60%, hoja 23 °C → VPD hoja 0,91 kPa (VPD aire 1,27 kPa).\n\n## Optimizar sin perseguir los números\nLos rangos por fase (0,4–0,8 kPa esquejes/plántulas; 0,8–1,2 crecimiento vegetativo; 1,0–1,3 floración temprana; 1,2–1,6 floración tardía) y los DLI de referencia (6–20 esquejes/plántulas; 20–40 crecimiento vegetativo; 30–50 floración) son puntos de partida de la práctica de cultivo. Cambia un parámetro cada vez, a pequeños pasos, y juzga por el crecimiento nuevo en 3–5 días: forzar la luz más allá de la zona útil para tus condiciones produce calor y estrés, no más crecimiento. Con CO2 enriquecido los sistemas profesionales trabajan más alto, pero sin CO2, raíces y clima adecuados ese margen no existe.\n\n## Puntos clave\n- PPFD medido en varios puntos: media para el DLI, ojo al punto más débil.\n- Temperatura foliar medida por infrarrojos: offset real, no estimado.\n- Un parámetro cada vez, pequeños pasos, juicio sobre el crecimiento nuevo.\n- Rangos VPD/DLI: referencias declaradas, no leyes.",
+   "sourceNote": "FAO Irrigation and Drainage Paper 56 (Eq. 11, Tetens); Utah State University Crop Physiology Lab (Bugbee); Wageningen University & Research; ejemplo numérico verificado en la app."
+  },
+  {
+   "id": "nutr-npk-etichette",
+   "title": "NPK, fases y lectura de las etiquetas",
+   "level": "Base",
+   "category": "Nutrizione e diagnosi",
+   "topic": "Alimentazione",
+   "text": "## Los tres números\nEn las etiquetas N-P-K indica nitrógeno, fósforo y potasio (como P2O5 y K2O). El nitrógeno impulsa el crecimiento verde; el fósforo sirve para raíces y floración; el potasio para flores, resistencia y transporte. En crecimiento vegetativo domina el nitrógeno; en floración la relación se desplaza hacia fósforo y potasio. Las tablas Marcas de la app traducen este principio a los números de cada esquema.\n\n## Las fases en breve\nPlántulas y esquejes: dosis reducidas (muchos esquemas reducen a la mitad o usan productos de propagación). Crecimiento vegetativo: base nitrogenada, construcción de la estructura. Floración: switch 12/12, stretch de aprox. 2–3 semanas, luego engorde de las flores con booster PK en ventanas precisas. Acabado: casi todos los esquemas cierran solo con agua o con su acabado específico (guía Avanzado «Flush y acabado»).\n\n## Leer una etiqueta\nComprueba: para qué sustrato es el esquema (tierra, coco, hidro: no son intercambiables), la unidad de dosis (ml/L de agua, g/L de sustrato, comprimidos por maceta: confundirlas es el error más grave), el rango de pH indicado, las advertencias (por ejemplo «no usar en sustrato preabonado a dosis plena»). Si el esquema da un intervalo, empieza por abajo: solo se sube si la planta lo pide.\n\n## Puntos clave\n- N crecimiento verde, P raíces/floración, K flores y resistencia; la relación cambia por fase.\n- Plántulas a dosis reducida; floración con ventanas PK precisas; acabado según esquema.\n- Unidades de dosis: ml/L, g/L sustrato y comprimidos/maceta no son lo mismo.\n- Intervalos: se empieza por abajo.",
+   "sourceNote": "esquemas oficiales de las 15 marcas ya verificados en la app (Hesi, CANNA V25.01, Biobizz 2026, Green House Feeding, Shogun)."
+  },
+  {
+   "id": "inter-fioritura",
+   "title": "Gestionar la floración y los booster PK",
+   "level": "Intermedio",
+   "category": "Nutrizione e diagnosi",
+   "topic": "Alimentazione",
+   "text": "En el switch 12/12 la planta se estira (stretch) durante aprox. 2-3 semanas: es la fase en la que muchos esquemas mantienen o suben ligeramente la base e introducen silicio y estimuladores. Los booster PK entran en ventanas precisas y deben respetarse: Hesi PK 13/14 sube escalonado de Floración 4 a 7; CANNA PK 13/14 va aprox. 3 semanas antes de la cosecha durante aprox. una semana; Shogun PK Warrior 9/18 está en Floración 4-7 y Floración 8 es Dragon Force sin base. Sumar varios PK de marcas distintas o prolongarlos más allá del esquema aumenta el riesgo de acumulación salina. Casi todos los esquemas cierran solo con agua: respeta esa semana.",
+   "sourceNote": "Ventanas PK de los esquemas oficiales Hesi, CANNA V25.01 y Shogun LED."
+  },
+  {
+   "id": "av-flush-finitura",
+   "title": "Flush y acabado: qué dicen los esquemas",
+   "level": "Avanzato",
+   "category": "Nutrizione e diagnosi",
+   "topic": "Alimentazione",
+   "text": "El flush final no es una regla única: depende del esquema. Hesi cierra con Floración 8 solo con agua en todas las variantes; Mills UK prevé Floración 9 de flush mientras la edición global abona también la Floración 9; Shogun suspende la base en Floración 8 (Dragon Force) y luego da una última semana solo con agua; DutchPro V25.1 dedica la semana de Flush solo al Keep It Clean 0,1 ml/L; Aptus AH20 usa Humic-Blast y Enzym+ en flush solo si se reutiliza el sustrato. En Living Soil y en el orgánico de liberación lenta el concepto de flush cambia: cuenta la parada de los top-dress 4-5 semanas antes de la cosecha. Sigue el acabado del esquema que estás usando, sin importar otro.",
+   "sourceNote": "Esquemas oficiales Hesi, Mills UK y global, Shogun, DutchPro V25.1, Aptus AH20 y Ecothrive."
+  },
+  {
+   "id": "inter-ec-runoff",
+   "title": "EC, drenaje y acumulación salina",
+   "level": "Intermedio",
+   "category": "Nutrizione e diagnosi",
+   "topic": "Controllo soluzione",
+   "text": "En el mineral el drenaje cuenta lo que sucede en la maceta: si la EC de salida sube mucho por encima de la de entrada, las sales se están acumulando. Green House Feeding indica hacer flush si la EC del drenaje supera 2,5. En coco un drenaje regular en cada riego previene la acumulación; en tierra, riegos alternos abonados y solo con agua están previstos en varios esquemas (Hesi en tierra: abono 1-2 veces por semana). Las bases con intervalo (DutchPro, CANNA) se dosifican hasta la EC objetivo: empieza por abajo del intervalo y sube solo si la planta lo pide.",
+   "sourceNote": "Esquemas oficiales Green House Feeding, Hesi y DutchPro V25.1."
+  },
+  {
+   "id": "diagnosi-segnali-base",
+   "title": "Leer la planta: las señales básicas",
+   "level": "Base",
+   "category": "Nutrizione e diagnosi",
+   "topic": "Diagnosi",
+   "text": "## Primera regla: mira, luego mide, luego actúa\nLa mayoría de los problemas se lee en tres pasos: dónde empezó el síntoma, qué dibujo tiene, y qué dicen el pH y la EC de entrada y drenaje. Añadir abono sin estos tres pasos es la forma más rápida de empeorar una carencia que en realidad es un bloqueo de absorción.\n\n## Dónde: hojas viejas o jóvenes\nLos elementos móviles (N, P, K, Mg) se desplazan de las hojas viejas a las nuevas: los síntomas empiezan abajo. Los elementos inmóviles o poco móviles (Ca, Fe, Mn, Zn, B) muestran los síntomas primero en las hojas jóvenes y en los ápices. Solo esta distinción reduce las hipótesis a la mitad.\n\n## Qué dibujo\nAmarilleamiento uniforme desde abajo: sospecha nitrógeno. Amarillo entre las nervaduras con nervaduras verdes: sospecha magnesio (abajo) o hierro (arriba). Márgenes quemados: potasio o exceso de sales. Manchas y deformaciones en los ápices: calcio o pH fuera de rango. La tabla completa está en la guía Intermedio «Carencias y excesos».\n\n## Los controles antes de corregir\nMide pH y EC en entrada y en el drenaje; controla humedad y temperatura del sustrato; repasa lo que has dado en las últimas dos semanas. Corrige primero la causa probable (pH, sales, agua, raíces), luego valora una aportación dirigida y gradual. Juzga el resultado por el crecimiento nuevo: las hojas ya necróticas no vuelven a verde.\n\n## Puntos clave\n- Síntomas abajo = elementos móviles (N, P, K, Mg); arriba = inmóviles (Ca, Fe, Mn, Zn, B).\n- Dibujo + posición estrechan el diagnóstico antes de cualquier dosis.\n- pH/EC entrada y drenaje antes de corregir.\n- El resultado se juzga por el crecimiento nuevo.",
+   "sourceNote": "Cockson et al. 2019 y Saloner & Bernstein (estudios de deprivación en cannabis); Michigan State University Extension; Oklahoma State University Extension HLA-6722; Cornell Cooperative Extension."
+  },
+  {
+   "id": "diagnosi-carenze",
+   "title": "Carencias y excesos: leer los síntomas",
+   "level": "Intermedio",
+   "category": "Nutrizione e diagnosi",
+   "topic": "Diagnosi",
+   "text": "Antes de añadir fertilizante, lee la planta y mide. La posición de los síntomas orienta el diagnóstico: los elementos móviles (N, P, K, Mg) se desplazan de las hojas viejas a las nuevas, así que los síntomas empiezan abajo; los elementos inmóviles o poco móviles (Ca, Fe, Mn, Zn, B y, en la práctica, S) muestran los síntomas primero en las hojas jóvenes y en los ápices. Luego observa el dibujo: amarilleamiento uniforme, amarillo entre las nervaduras, márgenes quemados, manchas, deformaciones. Por último confirma con pH y EC de la solución de entrada y del drenaje (runoff), temperatura radicular, riego e historial de abonados. Muchos cuadros «de carencia» son en realidad bloqueo de absorción por pH fuera de rango, exceso de sales, raíces frías o dañadas: añadir más fertilizante en ese caso empeora el problema. Checklist: 1) ¿Dónde empezó, hojas viejas abajo o jóvenes arriba? 2) ¿Qué dibujo tiene? 3) Mide pH y EC en entrada y en el runoff. 4) Corrige primero la causa probable (pH, EC, agua, raíces), solo después valora una aportación dirigida y gradual. 5) Juzga el resultado por el crecimiento nuevo: las hojas ya necróticas no vuelven a verde. Referencias de pH en la zona radicular: suelo/Living Soil 6,0–7,0 (zona cómoda 6,2–6,8); hidroponía 5,5–6,5 (zona cómoda 5,8–6,2); coco aprox. 5,8–6,3 en entrada, controlando el runoff. Con pH alto caen sobre todo Fe, Mn, Zn, B y P; con pH bajo caen Ca y Mg y Fe/Mn pueden volverse excesivos.",
+   "table": {
+    "head": [
+     "Elemento / problema",
+     "Movilidad — dónde se ve primero",
+     "Síntomas típicos",
+     "Causas frecuentes",
+     "Primera verificación y corrección general"
+    ],
+    "rows": [
+     [
+      "Nitrógeno (N) — carencia",
+      "Móvil — hojas viejas abajo, luego sube",
+      "Amarilleamiento uniforme verde pálido → amarillo limón; hojas bajas que caen; crecimiento lento. El amarilleamiento gradual en las últimas ~2 semanas de floración puede ser senescencia normal.",
+      "Abonado insuficiente en crecimiento vegetativo/inicio de floración; maceta agotada; lavado.",
+      "Controlar pH/EC y fase: al final de la floración no perseguir el verde. En caso contrario restablecer gradualmente el aporte de N del programa en uso."
+     ],
+     [
+      "Fósforo (P) — carencia",
+      "Móvil — hojas bajas/medias y tallos",
+      "Verde oscuro apagado o azul-verde; manchas bronce/violeta oscuro, márgenes secos vueltos hacia abajo; pecíolos rojo-violeta; desarrollo lento.",
+      "Zona radicular fría (por debajo de aprox. 15°C la absorción cae); pH fuera de rango; P bajo en floración.",
+      "Medir temperatura radicular y pH antes de añadir P. Corregir frío/pH; luego aportar P gradualmente. El exceso de P puede obstaculizar Zn y Fe."
+     ],
+     [
+      "Potasio (K) — carencia",
+      "Móvil — hojas viejas/medias, márgenes",
+      "Amarilleamiento y luego quemadura marrón-óxido en márgenes y puntas, interior más verde; bordes secos/crujientes; tallos débiles.",
+      "Demanda alta en floración media; antagonismo por exceso de Ca/NH4 o desequilibrio catiónico; pH/EC fuera de rango.",
+      "Verificar EC del runoff y relaciones Ca/K/Mg. Corregir pH/EC; aportar K gradualmente. No confundir con quemadura por sales."
+     ],
+     [
+      "Calcio (Ca) — carencia",
+      "Inmóvil — hojas jóvenes y ápices",
+      "Pequeñas manchas óxido con borde oscuro en las hojas nuevas; ápices deformados/enganchados; tallos frágiles; puntas radiculares raquíticas.",
+      "Agua muy blanda/osmosis sin aportación; coco sin tamponar; pH radicular bajo; exceso de K; transpiración débil o irregular.",
+      "Controlar agua de partida, pH y transpiración: el Ca viaja con el agua. Corregir pH y regularidad hídrica; aportar Ca (a menudo con Mg) según programa. El daño presente no se repara: valorar las hojas nuevas."
+     ],
+     [
+      "Magnesio (Mg) — carencia",
+      "Móvil — hojas bajas/medias",
+      "Clorosis internerval clásica: tejido entre las nervaduras amarillo, nervaduras claramente verdes; márgenes a veces rizados hacia arriba.",
+      "Agua blanda/osmosis; coco que retiene Mg; pH bajo; exceso de K o Ca que compite.",
+      "Verificar pH, EC y agua. Corregir el pH; aportar Mg gradualmente. Distinguir del K: en el Mg el amarillo está entre las nervaduras, en el K domina el margen quemado."
+     ],
+     [
+      "Azufre (S) — carencia",
+      "Poco móvil en la práctica — hojas jóvenes",
+      "Amarilleamiento uniforme de las hojas jóvenes, nervaduras incluidas (se parece a carencia de N pero arriba); crecimiento lento.",
+      "Sustrato lavado; agua de osmosis y programa sin sulfatos; pH fuera de rango.",
+      "Confirmar posición (arriba) y pH/EC. Restablecer un programa completo con sulfatos; no añadir N al azar si el síntoma está en las hojas jóvenes."
+     ],
+     [
+      "Hierro (Fe) — carencia",
+      "Inmóvil — hojas más jóvenes",
+      "Crecimiento nuevo amarillo limón brillante desde la base de los foliolos hacia fuera, nervaduras finas inicialmente verdes; en casos graves hojas casi blancas.",
+      "Casi siempre pH radicular alto (en suelo por encima de ~7) o raíces frías/asfixiadas, más que falta de Fe en el abono.",
+      "No añadir Fe a ciegas: medir y corregir el pH; controlar drenaje y temperatura radicular. Solo con el pH en su sitio valorar Fe quelado según programa."
+     ],
+     [
+      "Manganeso (Mn) — carencia",
+      "Inmóvil — hojas jóvenes",
+      "Clorosis internerval más fina/manchada que la del Fe, con pequeñas puntuaciones necróticas marrones entre las nervaduras.",
+      "pH alto; exceso de Fe que compite; sustrato calcáreo/sobreencalado.",
+      "Corregir el pH; verificar que no se dosifica Fe en exceso. Aportar Mn solo con el pH en su sitio y de forma gradual."
+     ],
+     [
+      "Zinc (Zn) — carencia",
+      "Poco móvil — hojas jóvenes",
+      "Foliolos nuevos pequeños, estrechos o deformados; entrenudos acortados; palidez internerval. Rara con programas equilibrados.",
+      "pH alto; exceso de P que reduce su absorción; sustrato lavado.",
+      "Corregir pH y reducir posibles excesos de P. Valorar aportación micro solo si el cuadro persiste con pH/EC correctos."
+     ],
+     [
+      "Boro (B) — carencia",
+      "Inmóvil — meristemos y ápices",
+      "Ápices raquíticos o necróticos; crecimiento nuevo deformado/engrosado; tallos huecos o frágiles; floración perturbada. Margen entre carencia y exceso muy estrecho.",
+      "Sustrato muy seco (el B se mueve con el agua); agua de osmosis; pH alto; lavado.",
+      "Restablecer riego regular y pH. Aportar B solo con extrema cautela y a las dosis mínimas del programa: el exceso de B es tóxico."
+     ],
+     [
+      "Nitrógeno — exceso",
+      "Planta entera",
+      "Verde muy oscuro y brillante; puntas foliares enganchadas hacia abajo («garra»); hojas tiernas, crecimiento vegetativo excesivo, floración retrasada o alargada.",
+      "Programa demasiado rico en N para la fase; liberación lenta más aportaciones; EC alta.",
+      "Suspender/reducir el N, verificar EC del runoff. No «compensar» añadiendo otros elementos. Observar el crecimiento nuevo."
+     ],
+     [
+      "Exceso de sales / EC alta",
+      "Puntas y márgenes en toda la planta",
+      "Puntas quemadas amarillo-marrones difusas; márgenes crujientes; crecimiento ralentizado; posible marchitamiento pese al sustrato húmedo (estrés osmótico).",
+      "Sobreabonado; runoff insuficiente; agua de partida salina; evaporación con acumulación en la maceta.",
+      "Medir EC en entrada y runoff con instrumento calibrado. Si el runoff es claramente más alto: reducir el abonado y regar con runoff moderado; flush solo si la acumulación está confirmada, con cautela y nunca como rutina en suelo vivo. Luego retomar a EC más baja."
+     ],
+     [
+      "Bloqueo por pH (lockout)",
+      "Depende del elemento bloqueado",
+      "Síntomas mixtos o «de carencia» pese a un abonado adecuado; a menudo Fe/Mn/Zn arriba con pH alto, o Ca/Mg/P con pH bajo.",
+      "pH radicular fuera de rango; deriva por agua alcalina; sustrato sin tamponar; correcciones de pH excesivas.",
+      "Medir pH en entrada y runoff (o slurry en el suelo). Devolver gradualmente el pH al rango del sistema (suelo 6,0–7,0; hidro/coco aprox. 5,5–6,5). Añadir elementos solo después: primero se desbloquea, luego se nutre."
+     ]
+    ]
+   },
+   "extra": "Confusiones frecuentes: Mg vs K (Mg = amarillo entre las nervaduras; K = margen quemado; el exceso de K puede inducir carencia de Mg). Fe vs Mn vs S arriba (Fe = amarillo internerval neto; Mn = con puntuaciones necróticas; S = amarillo uniforme incluidas las nervaduras; todos remiten primero al pH). K vs quemadura por sales (EC alta = puntas difusas y runoff alto; K = márgenes de las hojas más viejas). N vs final de floración (el amarilleamiento bajo gradual al final de la floración suele ser senescencia fisiológica). P vs frío/genética (tonos violeta también por temperaturas bajas o genética). No todo es nutrición: luz excesiva, calor, agua, plagas y enfermedades imitan las carencias. El diagnóstico visual es una hipótesis, no una certeza: confírmalo siempre con pH y EC (entrada y runoff), agua de partida, temperatura radicular, riego e historial de abonados. Corrige una variable cada vez, de forma gradual, y valora el resultado por el crecimiento nuevo.",
+   "sourceNote": "Estudios de deprivación controlada en Cannabis sativa (Cockson et al. 2019; Saloner & Bernstein 2020/2021); Michigan State University Extension; Oklahoma State University Extension HLA-6722; Cornell Cooperative Extension. Guía visual orientativa: confirmar siempre con pH y EC de entrada y runoff."
+  },
+  {
+   "id": "diagnosi-avanzata",
+   "title": "Diagnóstico avanzado: interacciones, bloqueo de absorción, análisis foliar",
+   "level": "Avanzato",
+   "category": "Nutrizione e diagnosi",
+   "topic": "Diagnosi",
+   "text": "## Cuando el síntoma miente\nMuchos cuadros «de carencia» son bloqueos de absorción: pH fuera de rango, exceso de sales (EC alta), raíces frías, dañadas o sin oxígeno. En estos casos el elemento está presente pero la planta no lo toma: añadir más fertilizante aumenta las sales y empeora el bloqueo. El diagnóstico avanzado empieza excluyendo las causas de bloqueo: pH y EC de entrada y drenaje, temperatura y humedad del sustrato, historial de abonados.\n\n## Interacciones entre elementos\nLos elementos se influyen: los excesos de potasio pueden obstaculizar calcio y magnesio; los excesos de fósforo pueden interferir con hierro y zinc; un pH alto hace que hierro y manganeso estén poco disponibles aunque estén presentes. Por eso las correcciones se hacen de una en una y graduales: corregir tres cosas a la vez hace imposible entender qué funcionó.\n\n## Análisis foliar: qué puede y no puede decir\nEl análisis de tejidos mide lo que la planta ha absorbido realmente, algo que un test del sustrato no dice. El muestreo correcto usa la hoja más reciente completamente madura, en número suficiente, comparando plantas sintomáticas y sanas de la misma edad y cultivar (protocolo Wisconsin Extension). Para el cáñamo, Alabama Cooperative Extension advierte que los valores de suficiencia solo están ampliamente definidos y aún por afinar: un informe debe interpretarse con cautela, junto a síntomas e historial de cultivo, nunca como veredicto automático. En maceta doméstica el análisis foliar rara vez es necesario: pH/EC, diario y observación resuelven casi todo; se vuelve sensato con problemas recurrentes inexplicados o madres de valor.\n\n## Método de trabajo\n1) Fotografía la planta entera y la hoja sintomática (diario fotográfico en la app). 2) Registra pH/EC de entrada y drenaje, litros, dosis recientes. 3) Excluye los bloqueos (pH, sales, raíces, agua). 4) Formula una sola hipótesis y corrígela de forma gradual. 5) Juzga por el crecimiento nuevo tras unos días; si no cambia, cambia de hipótesis, no aumentes la dosis.\n\n## Puntos clave\n- Primero excluye el bloqueo de absorción: pH, sales, raíces, oxígeno.\n- Las interacciones (K–Ca/Mg, P–Fe/Zn, pH–Fe/Mn) hacen los síntomas ambiguos: una corrección cada vez.\n- Análisis foliar: hoja madura reciente, comparación sano/sintomático; para el cáñamo valores de suficiencia aún amplios.\n- Diario fotográfico + mediciones = diagnóstico reproducible.",
+   "sourceNote": "Alabama Cooperative Extension, Leaf Tissue Testing for Hemp; Wisconsin Extension (diagnóstico de carencias, comparación sintomático/sano); Cockson et al. 2019; Saloner & Bernstein."
+  },
+  {
+   "id": "training-lst",
+   "title": "LST: doblar sin cortar",
+   "level": "Base",
+   "category": "Training e chioma",
+   "topic": "Formare la pianta",
+   "text": "## El principio\nEl LST (low-stress training) dobla y ata las ramas sin cortar nada: la planta, en lugar de empujar todo hacia la punta principal, distribuye energía y luz entre varias ramas que suben a la misma altura. El resultado es un dosel más plano y ancho, con más puntas expuestas a la luz.\n\n## Cómo se hace\nSe empieza en crecimiento vegetativo cuando el tallo aún es flexible (orientativamente a 3–5 nudos), doblando el tallo principal de lado y fijándolo con ataduras suaves que no corten la corteza cuando la rama engorde. Las ramas laterales se guían hacia fuera a medida que crecen, manteniendo las puntas a la misma altura. Se puede continuar en las primeras semanas de floración; en floración avanzada se deja de forzar.\n\n## Por qué es la técnica de partida\nSin herida, recuperación casi inmediata, apta también para autoflorecientes (que no tienen tiempo de recuperarse de los cortes). Es la técnica que aprender antes de topping y SCROG. Honestidad sobre la evidencia: para el LST no existen pruebas controladas publicadas frente a plantas sin entrenar; el beneficio es coherente con la fisiología de la luz (dosel uniforme = luz uniforme) y con la práctica consolidada, pero los porcentajes de rendimiento que circulan online no están verificados.\n\n## Puntos clave\n- Dobla y ata, no corta: dosel plano, puntas a la misma altura.\n- Empieza a 3–5 nudos con ataduras suaves; continúa en crecimiento vegetativo e inicio de floración.\n- Apta para autoflorecientes; es la primera técnica que aprender.\n- Evidencia: práctica consolidada y lógica de la luz, ninguna prueba controlada: desconfía de los porcentajes prometidos.",
+   "sourceNote": "práctica de cultivo consolidada; revisión de las pruebas disponibles sobre training (topping con prueba controlada, LST/SCROG sin pruebas controladas)."
+  },
+  {
+   "id": "training-topping-fim",
+   "title": "Topping y FIM",
+   "level": "Intermedio",
+   "category": "Training e chioma",
+   "topic": "Formare la pianta",
+   "text": "El topping (corte del ápice) se hace en crecimiento vegetativo, cuando la planta tiene al menos 4-5 nudos verdaderos y está creciendo vigorosa: se corta por encima del nudo elegido y la planta divide la energía en dos ramas principales. Tras el corte hacen falta unos días de recuperación antes de otras intervenciones.\n\n## El FIM\nEl FIM es una variante del topping: en lugar de cortar limpio por encima de un nudo, se pellizca el ápice dejando una parte, con el objetivo de obtener más de dos ramas principales. El resultado es menos predecible que el topping clásico y para el FIM no existen pruebas controladas publicadas en comparación: quien lo usa lo hace por práctica, no por evidencia medida. Para doblar sin cortar véase la guía Base «LST: doblar sin cortar».\n\n## Reglas comunes\nEvita intervenciones pesadas en floración avanzada y no entrenes plantas estresadas, en carencia o recién trasplantadas.",
+   "sourceNote": "Práctica de cultivo consolidada; ventanas de fase coherentes con los esquemas oficiales de los fabricantes (intervenciones en crecimiento vegetativo, parada en floración avanzada). Para el topping existe una prueba controlada (Crispim Massuela et al. 2022, aprox. +13% de flores secas en esa prueba; efecto dependiente de la densidad según Danziger & Bernstein 2022); para el FIM ninguna prueba controlada. Ninguna dosis implicada."
+  },
+  {
+   "id": "training-avanzato",
+   "title": "SCROG, mainlining y defoliación: qué está probado y qué no",
+   "level": "Avanzato",
+   "category": "Training e chioma",
+   "topic": "Formare la pianta",
+   "text": "## SCROG\nUna red horizontal sobre las plantas: las ramas se guían bajo la red y se distribuyen hasta llenarla, luego se pasa a floración y las puntas suben uniformes a través de las mallas. Maximiza el uso de la superficie con pocas plantas, pero requiere trabajo diario durante el llenado y plantas fotoperiódicas con crecimiento vegetativo largo. No existen pruebas controladas publicadas de SCROG frente a plantas sin entrenar: la ventaja es geométrica (dosel uniforme bajo la luz) y debe declararse como tal.\n\n## Mainlining\nTopping repetido y simétrico (en el 3.º nudo, luego en las ramas resultantes) para obtener 8 o 16 puntas iguales desde un único punto. Requiere semanas extra de crecimiento vegetativo y mucha precisión; no es apto para autoflorecientes. También aquí: ninguna prueba controlada; es una técnica de uniformidad, no una garantía de rendimiento.\n\n## Defoliación y retirada de ramas bajas\nQuitar hojas que sombrean y ramas bajas débiles mejora el aire y la luz en el dosel. Pero la evidencia es sobria: en una prueba controlada (Crispim Massuela et al. 2022) el topping dio aprox. +13% de flores secas (18,5 g frente a 16,3 g), mientras que la retirada de las ramas más bajas no añadió peso (15,7 g). Danziger & Bernstein (2022) muestran que el efecto del topping depende de la densidad: positivo a 1 planta/m², negativo a 2 plantas/m². Moraleja: el training compensa cuando hay espacio y luz que redistribuir; en un dosel ya denso puede quitar más de lo que da.\n\n## Reglas prácticas\nEntrenar solo plantas sanas y vigorosas, en crecimiento vegetativo; tras cada corte, días de recuperación antes del siguiente; nunca intervenciones pesadas en floración avanzada; la luz sigue siendo el factor dominante: ninguna técnica compensa una lámpara insuficiente o lejana.\n\n## Puntos clave\n- SCROG y mainlining: técnicas de uniformidad sin pruebas controladas; requieren crecimiento vegetativo largo.\n- Topping: +13% aprox. en una prueba; el efecto depende de la densidad (1 vs 2 plantas/m²).\n- Retirada de ramas bajas: ninguna ganancia medida en prueba; útil para aire y gestión, no para rendimiento prometido.\n- La luz manda: el training redistribuye, no crea energía.",
+   "sourceNote": "Crispim Massuela et al. 2022; Danziger & Bernstein 2022; revisión de las pruebas sobre training (ninguna prueba controlada para LST, FIM, supercropping, SCROG)."
+  },
+  {
+   "id": "raccolta-quando",
+   "title": "Cuándo cosechar: leer los tricomas",
+   "level": "Base",
+   "category": "Raccolta e concia",
+   "topic": "Post-raccolta",
+   "text": "La ventana de cosecha se lee en los tricomas más que en el calendario. Las cabezas de los tricomas glandulares cambian de aspecto con la maduración: transparentes cuando la resina aún está en formación, lechosas (blanco opaco) en maduración avanzada, ámbar cuando la resina envejece y se oxida. Para observarlas hace falta aumento (lupa o microscopio USB) y luz neutra. La ventana más común es cuando la mayoría de las cabezas en las flores es lechosa y aparecen las primeras ámbar; una estimación citada para el cáñamo de CBD indica el 20-30% de cabezas ámbar, pero es una estimación de partida, no una regla válida para cada genética. Controla los cálices de las flores, no las pequeñas hojas azucaradas, que maduran antes y pueden engañar; muestrea varios puntos de la planta (punta, parte media, parte baja), porque la maduración no es uniforme y los tricomas se forman de forma asíncrona. Los pistilos que se oscurecen y se rizan son un indicador secundario útil, pero solos no bastan. Atención: el estrés por calor o sequía puede oscurecer los tricomas precozmente; si ves ámbar mientras las flores aún están engordando y los pistilos son casi todos blancos, sospecha estrés, no madurez. En los últimos días controla cada 2-3 días: la ventana es breve y cambia rápido.",
+   "sourceNote": "Secuencia de colores y estimación 20-30% ámbar: NC State Extension (Hemp Harvest Timing and Drying) y UVM Extension; asincronía de los tricomas y efecto del estrés: Punja et al. 2023. Intervalos declarados como referencias, no reglas universales."
+  },
+  {
+   "id": "raccolta-essiccazione",
+   "title": "Secado lento y controlado",
+   "level": "Base",
+   "category": "Raccolta e concia",
+   "topic": "Post-raccolta",
+   "text": "El secado retira lentamente el agua de las flores frescas (que contienen aprox. el 70-80%) protegiendo aromas y calidad. La referencia más citada para el secado lento es un ambiente oscuro, ventilado, a 18-21 °C con humedad relativa del 50-55%; en la práctica común también se usan combinaciones cercanas, orientativamente 15-21 °C y 55-62% de humedad, siempre que la caída de humedad sea gradual. El aire debe moverse en la habitación sin chorro directo sobre las flores: el viento directo seca por fuera y deja húmedo por dentro. Deja espacio entre ramas o flores, controla cada día y mantén un higrómetro a la altura de las flores. La duración típica es de 7-14 días, pero decide la planta, no el calendario: el secado ha terminado cuando las ramitas pequeñas se parten con un crack neto en lugar de doblarse y el exterior de la flor está seco al tacto con un corazón aún ligeramente elástico. Un secado demasiado rápido bloquea la clorofila y aplana los aromas; demasiado lento o con humedad alta expone a los mohos. Signos de moho: manchas blancas o grises de aspecto lanoso, olor a moho o amoníaco; el material enmohecido debe aislarse y desecharse, no mezclarse con el resto. Evita hornos, microondas, deshidratadores alimentarios y fuentes de calor directo.",
+   "sourceNote": "Intervalos 18-21 °C y 50-55% HR, oscuridad y ventilación: Oregon State University Extension, Post-harvest processing of hemp flowers (2022); duración 7-14 días y prueba de la ramita de la práctica poscosecha consolidada; valores declarados como intervalos de referencia."
+  },
+  {
+   "id": "raccolta-concia",
+   "title": "Curado y conservación",
+   "level": "Intermedio",
+   "category": "Raccolta e concia",
+   "topic": "Post-raccolta",
+   "text": "El curado es la maduración lenta de las flores secadas en recipientes cerrados: la humedad residual se redistribuye desde el corazón hacia fuera y los aromas se estabilizan. Usa frascos herméticos limpios (el vidrio es la elección más común), llenados aprox. hasta tres cuartos sin comprimir las flores, con un pequeño higrómetro dentro al menos en un frasco. El intervalo de referencia en el recipiente es 58-62% de humedad relativa; un estudio citado por Oregon State University Extension curó a 18 °C y 60% de humedad durante 14 días. En las primeras semanas abre los recipientes para intercambiar el aire (burping): cada día la primera semana, luego cada pocos días y por último semanalmente, espaciando cuando la humedad se mantiene estable. Si el higrómetro marca por encima del 65%, las flores aún están demasiado húmedas: déjalas airear fuera del frasco y vuelve a controlar; por debajo del 55% el curado se ralentiza y las flores se secan demasiado. El curado dura al menos 2 semanas; 4-8 semanas dan la maduración más completa. Olores a moho o amoníaco, condensación o manchas lanosas indican humedad excesiva o moho: aísla y desecha el material afectado. Para la conservación larga: recipientes herméticos en oscuridad, fresco y temperatura estable (referencia OSU aprox. 18 °C), lejos de luz, calor y cambios bruscos; la actividad del agua por debajo de 0,65 limita el crecimiento de los mohos. Controla los recipientes cada pocas semanas y mantén todo fuera del alcance de menores y animales.",
+   "sourceNote": "Curado 18 °C/60% HR durante 14 días y conservación aprox. 18 °C: Oregon State University Extension (2022); intervalo 58-62% HR, burping y duración 2-8 semanas de la práctica poscosecha consolidada; umbral de actividad del agua 0,65 del estándar ASTM D8197 y Punja et al. 2023."
+  },
+  {
+   "id": "raccolta-conservazione-avanzata",
+   "title": "Conservación larga, actividad del agua y problemas poscosecha",
+   "level": "Avanzato",
+   "category": "Raccolta e concia",
+   "topic": "Post-raccolta",
+   "text": "## Actividad del agua: el número que cuenta\nAdemás de la humedad relativa en el frasco, el parámetro que gobierna mohos y estabilidad es la actividad del agua (aw): el estándar ASTM D8197 indica 0,65 como umbral de referencia para el cannabis secado. En la práctica doméstica se trabaja con el higrómetro en el frasco: 58–62% de humedad relativa es el intervalo de referencia del curado; por encima del 65% las flores están demasiado húmedas y deben airearse fuera del recipiente.\n\n## Conservación larga\nRecipientes herméticos limpios (vidrio), oscuridad, temperatura fresca y estable (la referencia Oregon State es aprox. 18 °C), apertura mínima una vez que la humedad es estable. Luz, calor y oxígeno degradan aromas y cannabinoides con el tiempo: la conservación larga es sobre todo protección frente a estos tres factores. El curado dura al menos 2 semanas; 4–8 semanas dan la maduración más completa.\n\n## Problemas poscosecha\nOlor a amoníaco o moho, condensación en el frasco, manchas blancas o grises lanosas: humedad excesiva o moho en curso. El material enmohecido se aísla y se desecha, no se mezcla con el resto y no se «salva» secándolo de nuevo. Flores demasiado secas (por debajo de ~55% en el frasco) pierden aromas y el curado se detiene: la prevención es secar lentamente (18–21 °C, 50–55% HR, 7–14 días) y controlar cada día.\n\n## Conexión con la app\nEl registro de secado/curado en la app (lotes, lecturas T/HR, burping) aplica estas referencias: burping diario la primera semana, en días alternos hasta el día 21, luego semanal, espaciando cuando la humedad se mantiene estable (plan modificable, declarado como práctica).\n\n## Puntos clave\n- aw 0,65 umbral de referencia (ASTM D8197); en frasco 58–62% HR, por encima del 65% airear.\n- Conservación: hermético, oscuridad, ~18 °C, aperturas mínimas con humedad estable.\n- Moho: aislar y desechar, nunca mezclar ni «recuperar».\n- Curado 2 semanas mínimo, 4–8 para la maduración completa.",
+   "sourceNote": "Oregon State University Extension 2022; ASTM D8197; Punja et al. 2023; práctica poscosecha consolidada para burping y duraciones."
+  },
+  {
+   "id": "estr-panoramica",
+   "title": "Los métodos de extracción en panorama general",
+   "level": "Base",
+   "category": "Estrazioni (panoramica)",
+   "topic": "Panoramica",
+   "text": "La extracción es, en principio, una separación: los compuestos de interés (cannabinoides y terpenos) están concentrados en las cabezas de los tricomas glandulares de las flores, y cada método busca separar esa resina del resto de la materia vegetal. Las familias principales son cinco. Mecánicos en seco: la resina se separa físicamente de la planta secada con tamizado y movimiento, sin líquidos. Agua y hielo: el agua fría ayuda a desprender y recoger las cabezas de los tricomas, que luego se separan de la masa vegetal. Calor y presión: el calor y la compresión hacen salir la resina del material vegetal o de la resina ya separada. Con disolventes: un líquido o gas (por ejemplo etanol, hidrocarburos como butano y propano, o CO2 en condiciones controladas) disuelve los compuestos de la resina y luego se retira. La distinción básica es entre métodos sin disolventes, que separan físicamente los tricomas, y métodos con disolventes, que disuelven y luego deben retirar el disolvente: los primeros tienden a recoger las cabezas de los tricomas enteras, los segundos pueden ser más selectivos o más exhaustivos según el disolvente, pero introducen riesgos de residuos y, para los disolventes inflamables, un serio riesgo de incendio y explosión. En términos generales, rendimiento y calidad dependen del material de partida, la selectividad del método y la limpieza del proceso: no existe una familia mejor en absoluto. Advertencias: los gases inflamables son más pesados que el aire, se acumulan abajo sin verse y pueden encenderse con una chispa común (interruptor, electrodoméstico, electricidad estática); las prensas calientes e hidráulicas comportan riesgos de quemaduras y aplastamiento. Nota legal general para Italia, solo informativa y no asesoramiento: el cannabis con THC no es de libre comercio; la tenencia para uso personal es una infracción administrativa (art. 75 DPR 309/1990), mientras que la producción y cesión a terceros son delitos (art. 73); la jurisprudencia admite solo cultivos mínimos para uso personal exclusivo, valorados caso por caso. Las normas cambian: verifica siempre las fuentes oficiales.",
+   "sourceNote": "Principios generales de Endotext (How Cannabis Concentrates Are Made), Root Sciences (Cannabis Extraction Methods) y review en Journal of Cannabis Research; riesgos de disolventes de DabGuide y CannIntel; marco legal Italia: DPR 309/1990 y Sezioni Unite Cassazione 2019, síntesis informativa. Ningún procedimiento operativo."
+  },
+  {
+   "id": "estr-sicurezza",
+   "title": "Seguridad y buenas prácticas",
+   "level": "Base",
+   "category": "Estrazioni (panoramica)",
+   "topic": "Panoramica",
+   "text": "Cualquier elaboración poscosecha debe tratarse como una actividad con riesgos reales, no como un juego. Higiene: manos, superficies y recipientes limpios; materiales en contacto con el producto aptos para uso alimentario; nada de recipientes que hayan contenido sustancias químicas. Herramientas: usa solo equipamiento íntegro y adecuado al fin, no superes nunca la capacidad ni los límites nominales declarados por el fabricante, sigue el manual y haz mantenimiento (juntas, partes eléctricas, superficies calientes). Con prensas y partes calientes: guantes y protecciones adecuadas, manos siempre lejos de las zonas de compresión y de las superficies calientes, herramientas apagadas y frías antes de limpiarlas o moverlas. Ventilación: trabaja en ambientes ventilados, lejos de llamas libres, fogones, calderas y otras fuentes de ignición; los disolventes inflamables no pertenecen a los ambientes domésticos: en los laboratorios autorizados se usan sistemas cerrados certificados, detectores de gas e instalaciones antideflagrantes, condiciones que una casa no puede replicar. Conservación segura: productos y herramientas cerrados, etiquetados y fuera del alcance de menores y animales; nada de recipientes anónimos o intercambiables con alimentos. En caso de quemadura, inhalación o incidente con disolventes, aleja a las personas, ventila si es seguro hacerlo y llama a emergencias. Regla práctica: si una elaboración requiere improvisar en seguridad, ventilación o herramientas, detente.",
+   "sourceNote": "Advertencias de DabGuide (How Solvent Extraction Goes Wrong), CannIntel (Cannabis Extraction Safety) y datos clínicos sobre quemaduras por BHO reportados por Barneys Farm; buenas prácticas higiénicas y de seguridad de herramientas de la práctica técnica general."
+  },
+  {
+   "id": "ambiente-illuminazione",
+   "title": "Iluminación indoor: tablas operativas",
+   "level": "Intermedio",
+   "category": "Ambiente e luce",
+   "topic": "Illuminazione",
+   "text": "Cuánta luz dar, a qué distancia y con qué clima alrededor: las tablas operativas de la guía «Iluminación Indoor» de Zio Wu (IBLABS Genetics) recogen los valores ideales según la eficiencia de la lámpara, la potencia y la fase de la planta. En la app las encuentras en la herramienta «Iluminación: tablas operativas», conectada a la calculadora VPD y DLI.\n\n## Cómo se leen las tablas\n\nCada tabla parte de dos datos de tu lámpara: la eficiencia en µmol/J (cuánta luz útil produce por cada vatio: 2,2 gama estándar o equivalente HPS, 2,7 estándar LED moderno medio-alto, 3,1 gama alta) y la potencia en vatios (300, 400 o 600 W). Multiplicados dan el PPF total en µmol/s: por ejemplo 600 W × 3,1 µmol/J ≈ 1.860 µmol/s. A cada combinación corresponde un espacio ideal: la misma lámpara en un espacio más pequeño debe atenuarse o apoyarse con CO2, como señalan las notas de las tablas (por ejemplo la 400 W a 3,1 µmol/J en 100×100 cm solo atenuada o con CO2 sellado).\n\n## Las tres fases\n\n- **Emergencia / Esquejes**: PPFD bajo en todas las configuraciones, 150–250 µmol/m²/s, con dimmer al 15–40% y lámpara alta (60–105 cm según la potencia). VPD 0,6–0,8 kPa, 21–24 °C, humedad 65–75%, EC 0,6–0,8 mS/cm.\n- **Vegetativa**: PPFD 350–700 µmol/m²/s según la configuración, dimmer 35–75%, CO2 420–850 ppm, VPD 0,8–1,2 kPa, EC 1,0–1,7 mS/cm.\n- **Floración**: PPFD desde 600–750 µmol/m²/s (2,2 µmol/J, 300 W) hasta 1.000–1.350 (3,1 µmol/J, 600 W), dimmer 80–100% y lámpara más baja. Con la luz suben también el CO2 (hasta 1.200–1.500 ppm en las configuraciones más exigentes), el VPD (1,2–1,6 kPa) y la EC (hasta 2,1–2,6 mS/cm): más luz exige más CO2, más nutrición y un clima capaz de sostenerla.\n\nLa columna «Dieta aconsejada» resume por fase las familias de productos (estimulantes de raíz y microorganismos al inicio; base NPK, silicatos, enzimas y aminoácidos en vegetativa; PK y potenciadores al alza en floración, con NPK a la baja y cierre con agua sola en maduración). Para las dosis usa siempre las tablas de tu marca en la sección Marcas.\n\n## Dimmer y altura\n\nPrimero el dimmer, luego la altura: en las fases iniciales mantén la lámpara a una altura cómoda para la uniformidad y el recambio de aire sobre el dosel, regulando la intensidad con el dimmer; bájala progresivamente en floración para que la luz penetre sin superar los límites térmicos o de PPFD. Las lámparas con lentes focalizantes (90° o 120°) piden distancias algo mayores que las barras y paneles de emisión amplia, para evitar puntos calientes centrales y blanqueamiento apical.\n\n## Coherencia con la calculadora VPD y DLI\n\nLos objetivos VPD de las tablas (Emergencia 0,6–0,8; Vegetativa 0,8–1,2; Floración 1,2–1,6 kPa) son coherentes con las bandas de la calculadora Ambiente de la app. Desde la herramienta de iluminación puedes pasar a la calculadora con la fase ya seleccionada y el PPFD de la tabla: mide luego el PPFD real en el dosel en varios puntos y juzga por la respuesta de las plantas, subiendo la luz en pasos pequeños.\n\n## La guía visual completa de Zio Wu\nAdemás de las tablas operativas, la app incluye la «Guía completa de iluminación indoor» de Zio Wu (IBLABS Genetics) en 15 capítulos visuales: principio Over-PAR, cuellos de botella CO2/VPD, las 3 Vías del cultivador, espectro interactivo, formas de las lámparas, germinación, síntomas Over-PAR, luz en fase de estrés, medición de la luz, diodos, automatización, clasificaciones de marcas (opiniones del autor) y checklist final. Ábrela con el botón de abajo.",
+   "sourceNote": "Guía «Iluminación Indoor» de Zio Wu (IBLABS Genetics), Nota 5: tablas operativas por potencia, eficiencia y fase fenológica (páginas 21–28); valores reorganizados en la herramienta de la app, dietas en resúmenes fieles."
+  }
+ ],
+ "guidePath": [
+  "base-germinazione",
+  "base-substrato",
+  "base-irrigazione-phec",
+  "ambiente-basi-clima",
+  "nutr-npk-etichette",
+  "org-metodi-confronto",
+  "ls-basi",
+  "training-lst",
+  "diagnosi-segnali-base",
+  "raccolta-quando",
+  "raccolta-essiccazione"
+ ],
+ "guideCategoryNotes": {
+  "Estrazioni (panoramica)": "Solo panorama enciclopédico y seguridad: ningún nivel procedimental, ninguna instrucción operativa."
+ },
+ "deficiencyVisual": {
+  "warning": "Las imágenes orientan, no diagnostican: confirmar siempre con el pH y la EC de entrada y de drenaje, la temperatura radicular y el historial de abonado. Muchos cuadros «de carencia» son bloqueos de absorción por pH, sales o raíces. Juzgar el resultado en el crecimiento nuevo: las hojas ya necróticas no vuelven a verde.",
+  "entries": [
+   {
+    "id": "sana",
+    "name": "Hoja sana",
+    "img": "illustrazione-foglia-sana.webp",
+    "leavesKey": "riferimento",
+    "mobility": "Referencia: hojas sanas de todas las edades.",
+    "symptoms": "Verde uniforme, folíolos serrados intactos, crecimiento regular: es la referencia para comparar las hojas con síntomas.",
+    "causes": "",
+    "corrections": "",
+    "confusable": ""
+   },
+   {
+    "id": "n",
+    "name": "Nitrógeno (N) — carencia",
+    "img": "illustrazione-carenza-n.webp",
+    "leavesKey": "vecchie",
+    "mobility": "Móvil — hojas viejas abajo, luego sube",
+    "symptoms": "Amarilleamiento uniforme verde pálido → amarillo limón; hojas bajas que caen; crecimiento lento. El amarilleamiento gradual en las últimas ~2 semanas de floración puede ser senescencia normal.",
+    "causes": "Abonado insuficiente en crecimiento vegetativo/inicio de floración; maceta agotada; lavado.",
+    "corrections": "Controlar pH/EC y fase: al final de la floración no perseguir el verde. En caso contrario restablecer gradualmente el aporte de N del programa en uso.",
+    "confusable": "Azufre (pero afecta a las hojas jóvenes); senescencia natural al final de la floración."
+   },
+   {
+    "id": "p",
+    "name": "Fósforo (P) — carencia",
+    "img": "illustrazione-carenza-p.webp",
+    "leavesKey": "vecchie",
+    "mobility": "Móvil — hojas bajas/medias y tallos",
+    "symptoms": "Verde oscuro apagado o azul-verde; manchas bronce/violeta oscuro, márgenes secos vueltos hacia abajo; pecíolos rojo-violeta; desarrollo lento.",
+    "causes": "Zona radicular fría (por debajo de aprox. 15°C la absorción cae); pH fuera de rango; P bajo en floración.",
+    "corrections": "Medir temperatura radicular y pH antes de añadir P. Corregir frío/pH; luego aportar P gradualmente. El exceso de P puede obstaculizar Zn y Fe.",
+    "confusable": "Zona radicular fría (por debajo de unos 15 °C la absorción baja); variedades con tonos morados."
+   },
+   {
+    "id": "k",
+    "name": "Potasio (K) — carencia",
+    "img": "illustrazione-carenza-k.webp",
+    "leavesKey": "vecchie",
+    "mobility": "Móvil — hojas viejas/medias, márgenes",
+    "symptoms": "Amarilleamiento y luego quemadura marrón-óxido en márgenes y puntas, interior más verde; bordes secos/crujientes; tallos débiles.",
+    "causes": "Demanda alta en floración media; antagonismo por exceso de Ca/NH4 o desequilibrio catiónico; pH/EC fuera de rango.",
+    "corrections": "Verificar EC del runoff y relaciones Ca/K/Mg. Corregir pH/EC; aportar K gradualmente. No confundir con quemadura por sales.",
+    "confusable": "Exceso de sales (puntas quemadas más uniformes en toda la planta); viento y luz intensa."
+   },
+   {
+    "id": "ca",
+    "name": "Calcio (Ca) — carencia",
+    "img": "illustrazione-carenza-ca.webp",
+    "leavesKey": "giovani",
+    "mobility": "Inmóvil — hojas jóvenes y ápices",
+    "symptoms": "Pequeñas manchas óxido con borde oscuro en las hojas nuevas; ápices deformados/enganchados; tallos frágiles; puntas radiculares raquíticas.",
+    "causes": "Agua muy blanda/osmosis sin aportación; coco sin tamponar; pH radicular bajo; exceso de K; transpiración débil o irregular.",
+    "corrections": "Controlar agua de partida, pH y transpiración: el Ca viaja con el agua. Corregir pH y regularidad hídrica; aportar Ca (a menudo con Mg) según programa. El daño presente no se repara: valorar las hojas nuevas.",
+    "confusable": "Boro (deformaciones apicales); plagas foliares."
+   },
+   {
+    "id": "mg",
+    "name": "Magnesio (Mg) — carencia",
+    "img": "illustrazione-carenza-mg.webp",
+    "leavesKey": "vecchie",
+    "mobility": "Móvil — hojas bajas/medias",
+    "symptoms": "Clorosis internerval clásica: tejido entre las nervaduras amarillo, nervaduras claramente verdes; márgenes a veces rizados hacia arriba.",
+    "causes": "Agua blanda/osmosis; coco que retiene Mg; pH bajo; exceso de K o Ca que compite.",
+    "corrections": "Verificar pH, EC y agua. Corregir el pH; aportar Mg gradualmente. Distinguir del K: en el Mg el amarillo está entre las nervaduras, en el K domina el margen quemado.",
+    "confusable": "Hierro (mismo dibujo pero en las hojas jóvenes); manganeso (con pequeñas manchas necróticas)."
+   },
+   {
+    "id": "s",
+    "name": "Azufre (S) — carencia",
+    "img": "illustrazione-carenza-s.webp",
+    "leavesKey": "giovani",
+    "mobility": "Poco móvil en la práctica — hojas jóvenes",
+    "symptoms": "Amarilleamiento uniforme de las hojas jóvenes, nervaduras incluidas (se parece a carencia de N pero arriba); crecimiento lento.",
+    "causes": "Sustrato lavado; agua de osmosis y programa sin sulfatos; pH fuera de rango.",
+    "corrections": "Confirmar posición (arriba) y pH/EC. Restablecer un programa completo con sulfatos; no añadir N al azar si el síntoma está en las hojas jóvenes.",
+    "confusable": "Nitrógeno (pero parte de las hojas viejas)."
+   },
+   {
+    "id": "fe",
+    "name": "Hierro (Fe) — carencia",
+    "img": "illustrazione-carenza-fe.webp",
+    "leavesKey": "giovani",
+    "mobility": "Inmóvil — hojas más jóvenes",
+    "symptoms": "Crecimiento nuevo amarillo limón brillante desde la base de los foliolos hacia fuera, nervaduras finas inicialmente verdes; en casos graves hojas casi blancas.",
+    "causes": "Casi siempre pH radicular alto (en suelo por encima de ~7) o raíces frías/asfixiadas, más que falta de Fe en el abono.",
+    "corrections": "No añadir Fe a ciegas: medir y corregir el pH; controlar drenaje y temperatura radicular. Solo con el pH en su sitio valorar Fe quelado según programa.",
+    "confusable": "Magnesio (hojas viejas); manganeso; pH alto, causa frecuente."
+   },
+   {
+    "id": "mn",
+    "name": "Manganeso (Mn) — carencia",
+    "img": "illustrazione-carenza-mn.webp",
+    "leavesKey": "giovani",
+    "mobility": "Inmóvil — hojas jóvenes",
+    "symptoms": "Clorosis internerval más fina/manchada que la del Fe, con pequeñas puntuaciones necróticas marrones entre las nervaduras.",
+    "causes": "pH alto; exceso de Fe que compite; sustrato calcáreo/sobreencalado.",
+    "corrections": "Corregir el pH; verificar que no se dosifica Fe en exceso. Aportar Mn solo con el pH en su sitio y de forma gradual.",
+    "confusable": "Hierro y magnesio; exceso de manganeso con pH bajo."
+   },
+   {
+    "id": "zn",
+    "name": "Zinc (Zn) — carencia",
+    "img": "illustrazione-carenza-zn.webp",
+    "leavesKey": "giovani",
+    "mobility": "Poco móvil — hojas jóvenes",
+    "symptoms": "Foliolos nuevos pequeños, estrechos o deformados; entrenudos acortados; palidez internerval. Rara con programas equilibrados.",
+    "causes": "pH alto; exceso de P que reduce su absorción; sustrato lavado.",
+    "corrections": "Corregir pH y reducir posibles excesos de P. Valorar aportación micro solo si el cuadro persiste con pH/EC correctos.",
+    "confusable": "Boro; exceso de fósforo, que dificulta la absorción del zinc."
+   },
+   {
+    "id": "b",
+    "name": "Boro (B) — carencia",
+    "img": "illustrazione-carenza-b.webp",
+    "leavesKey": "giovani",
+    "mobility": "Inmóvil — meristemos y ápices",
+    "symptoms": "Ápices raquíticos o necróticos; crecimiento nuevo deformado/engrosado; tallos huecos o frágiles; floración perturbada. Margen entre carencia y exceso muy estrecho.",
+    "causes": "Sustrato muy seco (el B se mueve con el agua); agua de osmosis; pH alto; lavado.",
+    "corrections": "Restablecer riego regular y pH. Aportar B solo con extrema cautela y a las dosis mínimas del programa: el exceso de B es tóxico.",
+    "confusable": "Calcio; pH alto."
+   },
+   {
+    "id": "eccesso-n",
+    "name": "Nitrógeno — exceso",
+    "img": "illustrazione-eccesso-n.webp",
+    "leavesKey": "tutte",
+    "mobility": "Planta entera",
+    "symptoms": "Verde muy oscuro y brillante; puntas foliares enganchadas hacia abajo («garra»); hojas tiernas, crecimiento vegetativo excesivo, floración retrasada o alargada.",
+    "causes": "Programa demasiado rico en N para la fase; liberación lenta más aportaciones; EC alta.",
+    "corrections": "Suspender/reducir el N, verificar EC del runoff. No «compensar» añadiendo otros elementos. Observar el crecimiento nuevo.",
+    "confusable": "Exceso de riego (hojas pesadas, pero no oscuras ni en garra)."
+   },
+   {
+    "id": "sali",
+    "name": "Exceso de sales / EC alta",
+    "img": "illustrazione-eccesso-sali.webp",
+    "leavesKey": "tutte",
+    "mobility": "Puntas y márgenes en toda la planta",
+    "symptoms": "Puntas quemadas amarillo-marrones difusas; márgenes crujientes; crecimiento ralentizado; posible marchitamiento pese al sustrato húmedo (estrés osmótico).",
+    "causes": "Sobreabonado; runoff insuficiente; agua de partida salina; evaporación con acumulación en la maceta.",
+    "corrections": "Medir EC en entrada y runoff con instrumento calibrado. Si el runoff es claramente más alto: reducir el abonado y regar con runoff moderado; flush solo si la acumulación está confirmada, con cautela y nunca como rutina en suelo vivo. Luego retomar a EC más baja.",
+    "confusable": "Potasio (márgenes en las hojas más viejas, interior más verde)."
+   },
+   {
+    "id": "ph",
+    "name": "Bloqueo por pH (lockout)",
+    "img": "illustrazione-blocco-ph.webp",
+    "leavesKey": "misto",
+    "mobility": "Depende del elemento bloqueado",
+    "symptoms": "Síntomas mixtos o «de carencia» pese a un abonado adecuado; a menudo Fe/Mn/Zn arriba con pH alto, o Ca/Mg/P con pH bajo.",
+    "causes": "pH radicular fuera de rango; deriva por agua alcalina; sustrato sin tamponar; correcciones de pH excesivas.",
+    "corrections": "Medir pH en entrada y runoff (o slurry en el suelo). Devolver gradualmente el pH al rango del sistema (suelo 6,0–7,0; hidro/coco aprox. 5,5–6,5). Añadir elementos solo después: primero se desbloquea, luego se nutre.",
+    "confusable": "Carencias aisladas: se distinguen midiendo el pH y la EC del drenaje."
+   }
+  ],
+  "photo": {
+   "img": "foto-cannabis-carenze-generica.webp",
+   "name": "Ejemplo real (foto)",
+   "caption": "Ejemplo real de una planta con amarilleo de las hojas bajas por un desequilibrio nutritivo. Es un ejemplo genérico: no se atribuye a un solo elemento.",
+   "attribution": "Foto: Cannabis Training University, CC BY-SA 3.0 (Wikimedia Commons)"
+  }
+ },
+ "lighting": {
+  "title": "Iluminación: tablas operativas",
+  "intro": "Valores ideales según la eficiencia de la lámpara, la potencia y la fase de la planta: PPFD, dimmer y distancia, CO2, VPD con temperatura y humedad, EC y dieta aconsejada. Elige tu configuración y lee la fila de tu fase actual.",
+  "sourceNote": "Valores tomados de la guía «Iluminación Indoor» de Zio Wu (IBLABS Genetics), Nota 5: tablas operativas por potencia, eficiencia y fase fenológica (páginas 21–28). Tablas reorganizadas en la app; las dietas son resúmenes breves y fieles. Son referencias de partida: verifica siempre el PPFD en el dosel, la temperatura y la respuesta de las plantas.",
+  "vpdNote": "Coherencia VPD: los objetivos de la guía (Emergencia/Esquejes 0,6–0,8 kPa; Vegetativa 0,8–1,2 kPa; Floración 1,2–1,6 kPa) son coherentes con las bandas ya presentes en la calculadora VPD y DLI de la app (Germinación y esquejes 0,4–0,8; Vegetativa 0,8–1,2; Floración temprana 1,0–1,3; Floración tardía 1,2–1,6 kPa).",
+  "efficiencies": [
+   {
+    "id": "e22",
+    "eff": 2.2,
+    "effLabel": "Gama estándar / gama de entrada o equivalente HPS",
+    "powers": [
+     {
+      "w": 300,
+      "ppf": 660,
+      "space": "80×80 cm – 90×90 cm",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         25,
+         40
+        ],
+        "dist": [
+         60,
+         80
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         21,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         350,
+         500
+        ],
+        "dimmer": [
+         50,
+         75
+        ],
+        "dist": [
+         45,
+         60
+        ],
+        "co2": [
+         420,
+         600
+        ],
+        "vpd": [
+         0.8,
+         1.1
+        ],
+        "temp": [
+         23,
+         26
+        ],
+        "rh": [
+         60,
+         70
+        ],
+        "ec": [
+         1,
+         1.4
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         600,
+         750
+        ],
+        "dimmer": [
+         85,
+         100
+        ],
+        "dist": [
+         30,
+         45
+        ],
+        "co2": [
+         500,
+         750
+        ],
+        "vpd": [
+         1.2,
+         1.4
+        ],
+        "temp": [
+         24,
+         27
+        ],
+        "rh": [
+         50,
+         60
+        ],
+        "ec": [
+         1.5,
+         1.8
+        ]
+       }
+      }
+     },
+     {
+      "w": 400,
+      "ppf": 880,
+      "space": "100×100 cm",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         25,
+         35
+        ],
+        "dist": [
+         70,
+         90
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         21,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         400,
+         550
+        ],
+        "dimmer": [
+         50,
+         75
+        ],
+        "dist": [
+         50,
+         65
+        ],
+        "co2": [
+         420,
+         650
+        ],
+        "vpd": [
+         0.8,
+         1.1
+        ],
+        "temp": [
+         23,
+         26
+        ],
+        "rh": [
+         60,
+         70
+        ],
+        "ec": [
+         1.1,
+         1.5
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         650,
+         800
+        ],
+        "dimmer": [
+         90,
+         100
+        ],
+        "dist": [
+         35,
+         50
+        ],
+        "co2": [
+         600,
+         800
+        ],
+        "vpd": [
+         1.2,
+         1.5
+        ],
+        "temp": [
+         24,
+         27
+        ],
+        "rh": [
+         48,
+         60
+        ],
+        "ec": [
+         1.6,
+         1.9
+        ]
+       }
+      }
+     },
+     {
+      "w": 600,
+      "ppf": 1320,
+      "space": "120×120 cm",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         20,
+         30
+        ],
+        "dist": [
+         80,
+         100
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         21,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         400,
+         600
+        ],
+        "dimmer": [
+         40,
+         65
+        ],
+        "dist": [
+         60,
+         75
+        ],
+        "co2": [
+         450,
+         700
+        ],
+        "vpd": [
+         0.9,
+         1.1
+        ],
+        "temp": [
+         23,
+         26
+        ],
+        "rh": [
+         58,
+         68
+        ],
+        "ec": [
+         1.1,
+         1.5
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         700,
+         850
+        ],
+        "dimmer": [
+         85,
+         100
+        ],
+        "dist": [
+         45,
+         60
+        ],
+        "co2": [
+         650,
+         900
+        ],
+        "vpd": [
+         1.2,
+         1.5
+        ],
+        "temp": [
+         24,
+         28
+        ],
+        "rh": [
+         48,
+         60
+        ],
+        "ec": [
+         1.6,
+         2
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "e27",
+    "eff": 2.7,
+    "effLabel": "Estándar LED moderno medio-alto",
+    "powers": [
+     {
+      "w": 300,
+      "ppf": 810,
+      "space": "90×90 cm – 100×100 cm",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         25,
+         35
+        ],
+        "dist": [
+         65,
+         85
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         22,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         400,
+         600
+        ],
+        "dimmer": [
+         50,
+         75
+        ],
+        "dist": [
+         45,
+         60
+        ],
+        "co2": [
+         450,
+         700
+        ],
+        "vpd": [
+         0.9,
+         1.1
+        ],
+        "temp": [
+         24,
+         27
+        ],
+        "rh": [
+         58,
+         68
+        ],
+        "ec": [
+         1.1,
+         1.5
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         750,
+         900
+        ],
+        "dimmer": [
+         90,
+         100
+        ],
+        "dist": [
+         30,
+         45
+        ],
+        "co2": [
+         750,
+         950
+        ],
+        "vpd": [
+         1.2,
+         1.5
+        ],
+        "temp": [
+         25,
+         28
+        ],
+        "rh": [
+         50,
+         62
+        ],
+        "ec": [
+         1.7,
+         2.1
+        ]
+       }
+      }
+     },
+     {
+      "w": 400,
+      "ppf": 1080,
+      "space": "100×100 cm – 120×120 cm (en 100×100 empuja mucho)",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         20,
+         30
+        ],
+        "dist": [
+         70,
+         90
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         22,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         450,
+         650
+        ],
+        "dimmer": [
+         45,
+         70
+        ],
+        "dist": [
+         50,
+         65
+        ],
+        "co2": [
+         500,
+         750
+        ],
+        "vpd": [
+         0.9,
+         1.2
+        ],
+        "temp": [
+         24,
+         27
+        ],
+        "rh": [
+         55,
+         68
+        ],
+        "ec": [
+         1.2,
+         1.6
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         800,
+         1000
+        ],
+        "dimmer": [
+         85,
+         100
+        ],
+        "dist": [
+         35,
+         50
+        ],
+        "co2": [
+         850,
+         1100
+        ],
+        "vpd": [
+         1.3,
+         1.5
+        ],
+        "temp": [
+         26,
+         29
+        ],
+        "rh": [
+         50,
+         62
+        ],
+        "ec": [
+         1.8,
+         2.2
+        ]
+       }
+      }
+     },
+     {
+      "w": 600,
+      "ppf": 1620,
+      "space": "120×120 cm – 140×140 cm (en 120×120 requiere dimmer o CO2)",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         20,
+         25
+        ],
+        "dist": [
+         80,
+         100
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         22,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         450,
+         650
+        ],
+        "dimmer": [
+         40,
+         60
+        ],
+        "dist": [
+         55,
+         75
+        ],
+        "co2": [
+         550,
+         800
+        ],
+        "vpd": [
+         0.9,
+         1.2
+        ],
+        "temp": [
+         24,
+         27
+        ],
+        "rh": [
+         55,
+         68
+        ],
+        "ec": [
+         1.2,
+         1.6
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         850,
+         1100
+        ],
+        "dimmer": [
+         80,
+         100
+        ],
+        "dist": [
+         40,
+         55
+        ],
+        "co2": [
+         900,
+         1200
+        ],
+        "vpd": [
+         1.3,
+         1.6
+        ],
+        "temp": [
+         26,
+         29
+        ],
+        "rh": [
+         48,
+         62
+        ],
+        "ec": [
+         1.9,
+         2.3
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "e31",
+    "eff": 3.1,
+    "effLabel": "Gama alta de altísima eficiencia",
+    "powers": [
+     {
+      "w": 300,
+      "ppf": 930,
+      "space": "100×100 cm",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         20,
+         30
+        ],
+        "dist": [
+         70,
+         90
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         22,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         450,
+         650
+        ],
+        "dimmer": [
+         45,
+         70
+        ],
+        "dist": [
+         45,
+         65
+        ],
+        "co2": [
+         500,
+         750
+        ],
+        "vpd": [
+         0.9,
+         1.2
+        ],
+        "temp": [
+         24,
+         27
+        ],
+        "rh": [
+         55,
+         68
+        ],
+        "ec": [
+         1.2,
+         1.6
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         850,
+         1050
+        ],
+        "dimmer": [
+         85,
+         100
+        ],
+        "dist": [
+         35,
+         45
+        ],
+        "co2": [
+         900,
+         1150
+        ],
+        "vpd": [
+         1.3,
+         1.5
+        ],
+        "temp": [
+         26,
+         29
+        ],
+        "rh": [
+         50,
+         62
+        ],
+        "ec": [
+         1.8,
+         2.2
+        ]
+       }
+      }
+     },
+     {
+      "w": 400,
+      "ppf": 1240,
+      "space": "120×120 cm (en 100×100 solo atenuada o con CO2 sellado)",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         20,
+         25
+        ],
+        "dist": [
+         75,
+         95
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         22,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         450,
+         650
+        ],
+        "dimmer": [
+         40,
+         65
+        ],
+        "dist": [
+         50,
+         70
+        ],
+        "co2": [
+         550,
+         800
+        ],
+        "vpd": [
+         0.9,
+         1.2
+        ],
+        "temp": [
+         24,
+         28
+        ],
+        "rh": [
+         55,
+         68
+        ],
+        "ec": [
+         1.2,
+         1.6
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         900,
+         1150
+        ],
+        "dimmer": [
+         85,
+         100
+        ],
+        "dist": [
+         35,
+         50
+        ],
+        "co2": [
+         1000,
+         1300
+        ],
+        "vpd": [
+         1.3,
+         1.6
+        ],
+        "temp": [
+         26,
+         30
+        ],
+        "rh": [
+         50,
+         64
+        ],
+        "ec": [
+         2,
+         2.4
+        ]
+       }
+      }
+     },
+     {
+      "w": 600,
+      "ppf": 1860,
+      "space": "150×150 cm (en 120×120 sobredimensionada sin CO2 exigente)",
+      "phases": {
+       "emergenza": {
+        "ppfd": [
+         150,
+         250
+        ],
+        "dimmer": [
+         15,
+         25
+        ],
+        "dist": [
+         85,
+         105
+        ],
+        "co2": [
+         400,
+         450
+        ],
+        "vpd": [
+         0.6,
+         0.8
+        ],
+        "temp": [
+         22,
+         24
+        ],
+        "rh": [
+         65,
+         75
+        ],
+        "ec": [
+         0.6,
+         0.8
+        ]
+       },
+       "vegetativa": {
+        "ppfd": [
+         500,
+         700
+        ],
+        "dimmer": [
+         35,
+         60
+        ],
+        "dist": [
+         60,
+         80
+        ],
+        "co2": [
+         600,
+         850
+        ],
+        "vpd": [
+         1,
+         1.2
+        ],
+        "temp": [
+         25,
+         28
+        ],
+        "rh": [
+         55,
+         66
+        ],
+        "ec": [
+         1.3,
+         1.7
+        ]
+       },
+       "fioritura": {
+        "ppfd": [
+         1000,
+         1350
+        ],
+        "dimmer": [
+         80,
+         100
+        ],
+        "dist": [
+         40,
+         60
+        ],
+        "co2": [
+         1200,
+         1500
+        ],
+        "vpd": [
+         1.4,
+         1.6
+        ],
+        "temp": [
+         27,
+         30
+        ],
+        "rh": [
+         50,
+         64
+        ],
+        "ec": [
+         2.1,
+         2.6
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "diets": {
+   "emergenza": {
+    "text": "Emergencia: microorganismos + estimulante de raíz + aminoácidos ligeros. Esquejes: estimulante de raíz + microorganismos + aminoácidos ligeros."
+   },
+   "vegetativa": {
+    "text": "Base NPK + estimulante de raíz + microorganismos + silicatos + enzimas y aminoácidos + azúcares (moderados/opcionales)."
+   },
+   "fioritura": {
+    "text": "Transición: base NPK + base PK gradual + potenciador de floración ligero + microorganismos + silicatos (cierre) + enzimas/aminoácidos + azúcares. Plena floración: base NPK a la baja hasta retirarla, base PK y potenciador al alza, enzimas/aminoácidos + azúcares + microorganismos (si bio/orgánico). Maduración: enzimas al inicio de la fase, luego base PK, potenciador, azúcares y microorganismos a la baja hasta agua sola."
+   }
+  },
+  "notes": [
+   "Primero el dimmer, luego la altura: en las fases iniciales casi siempre es mejor mantener la lámpara a una altura cómoda para garantizar uniformidad luminosa y un buen recambio de aire sobre el dosel, modulando la intensidad con el dimmer; se baja progresivamente en floración para maximizar la penetración en el dosel sin superar los límites térmicos o de PPFD.",
+   "Lentes ópticas vs LED desnudos: las lámparas con ópticas focalizantes (ej. lentes de 90° o 120°) requieren distancias algo mayores que las barras o paneles de emisión amplia para evitar puntos calientes centrales y blanqueamiento apical."
+  ]
+ },
+ "lightGuide": {
+  "title": "Iluminación indoor: la guía de Zio Wu",
+  "intro": "La «Guía completa de iluminación indoor» de Zio Wu (IBLABS Genetics) reconstruida en la app: 15 capítulos visuales con espectro interactivo, síntomas Over-PAR, clasificaciones y checklist final. Los contenidos son síntesis fieles de las diapositivas recibidas, con los valores numéricos originales.",
+  "sourceNote": "Fuente: diapositivas de la «Guía completa de iluminación indoor» de Zio Wu – IBLABS Genetics (fotos facilitadas por el usuario). La app incluye las diapositivas introductorias y las secciones numeradas 11–19, 21 y 22; las secciones 1–10 y 20 no estaban en las fotos recibidas y no se han reconstruido. Textos reescritos en síntesis, valores numéricos exactos de las diapositivas; no se incluye ninguna imagen original. Las clasificaciones de marcas son opiniones de Zio Wu, no verificaciones independientes. Las tablas operativas completas (Nota 5) están en la herramienta «Iluminación: tablas operativas».",
+  "chapters": [
+   {
+    "id": "principio",
+    "title": "El principio: más potencia ≠ más rendimiento",
+    "summary": "Over-PAR, el equilibrio Luz / Aire CO2 / Clima VPD y el mito del 3,1 sin CO2.",
+    "text": "Comprar la lámpara LED más potente sin controlar el ambiente es perjudicial: genera «Over-PAR», un exceso de luz que la planta no puede usar.\n\n## El error\nLuz intensa con un ambiente pobre: la planta recibe más fotones de los que puede convertir en crecimiento.\n\n## La solución\nEl equilibrio entre los tres vértices: Luz, Aire (CO2) y Agua/Clima (VPD).\n\n## El gran mito\nUna lámpara de 3,1 µmol/J sin aporte de CO2 es como conducir un Ferrari solo en el aparcamiento de casa: el motor está, pero no puedes aprovecharlo.",
+    "rule": "Regla de oro: la luz debe ser siempre proporcional al aire (CO2), al agua y al clima (VPD).",
+    "balance": [
+     {
+      "label": "Luz",
+      "text": "El motor: proporciona la energía para la fotosíntesis."
+     },
+     {
+      "label": "Aire · CO2",
+      "text": "El ladrillo: el carbono con el que la planta construye los azúcares."
+     },
+     {
+      "label": "Agua / Clima · VPD",
+      "text": "El combustible y el ritmo: sin el agua y el clima adecuados, el metabolismo se bloquea."
+     }
+    ]
+   },
+   {
+    "id": "colli",
+    "title": "Los dos cuellos de botella",
+    "summary": "CO2 en casa 350–450 ppm frente a los 800–1.500 requeridos, VPD y la sinergia Luz–CO2 (Sec. 21).",
+    "text": "Dos cuellos de botella limitan al cultivador aficionado: el CO2 disponible y la gestión del clima. Cuando el embudo se bloquea, la luz en exceso se transforma en estrés térmico, no en flores nuevas.\n\n## Dióxido de carbono\nLas lámparas de gama alta requieren 800–1.500 ppm de CO2 para maximizar la fotosíntesis; en una habitación normal apenas hay 350–450 ppm (en casa unos 400 ppm).\n\n## Gestión ambiental (VPD)\nSin un control riguroso de temperatura y humedad, el metabolismo de la planta se bloquea para protegerse: crecimiento bloqueado.",
+    "homeCo2": [
+     350,
+     450
+    ],
+    "topCo2": [
+     800,
+     1500
+    ],
+    "synergy": [
+     {
+      "id": "base",
+      "label": "Setup Estándar (Base)",
+      "hardware": "HPS / LED base (~2,2 µmol/J)",
+      "effMin": 2.2,
+      "effMax": 2.2,
+      "effKind": "approx",
+      "co2": [
+       420,
+       600
+      ],
+      "text": "El aire pasivo de casa o el recambio normal de aire exterior basta para no limitar la fotosíntesis."
+     },
+     {
+      "id": "avanzato",
+      "label": "El Cuello de Botella (Avanzado)",
+      "hardware": "LED moderno (2,6–2,8 µmol/J)",
+      "effMin": 2.6,
+      "effMax": 2.8,
+      "effKind": "range",
+      "co2": [
+       800,
+       1100
+      ],
+      "text": "El aire normal empieza a hacer de tapón: hay que aportar CO2 para aprovechar todos los fotones emitidos."
+     },
+     {
+      "id": "estremo",
+      "label": "El Riesgo (Extremo)",
+      "hardware": "LED de gama alta (>3,1 µmol/J)",
+      "effMin": 3.1,
+      "effMax": 3.1,
+      "effKind": "gt",
+      "co2": [
+       1200,
+       1500
+      ],
+      "text": "Sin botellas o generadores sellados, forzar estas potencias solo causa estrés fotooxidativo y fotoblanqueo."
+     }
+    ]
+   },
+   {
+    "id": "vie",
+    "title": "Las 3 Vías del cultivador",
+    "summary": "Base ~2,5, Upgrade Inteligente 2,7 recomendada (primero el clima), Top 3,1+ con sistema de CO2.",
+    "text": "Tres caminos, según el presupuesto y la experiencia. La vía recomendada por Zio Wu es la segunda: primero el clima, después la lámpara.",
+    "paths": [
+     {
+      "id": "base",
+      "title": "Ruta 1 · Base (el principiante)",
+      "effMin": 2.5,
+      "effMax": 2.5,
+      "effKind": "approx",
+      "recommended": false,
+      "action": "Setup básico: confórmate con una lámpara LED media (ej. 2,5 µmol/J).",
+      "result": "Resultados honestos, cero estrés y gestión fácil."
+     },
+     {
+      "id": "upgrade",
+      "title": "Ruta 2 · Upgrade Inteligente",
+      "effMin": 2.7,
+      "effMax": 2.7,
+      "effKind": "approx",
+      "recommended": true,
+      "action": "Invierte primero en una gestión perfecta del clima (extractores, humidificadores, termómetros), después en un buen LED (ej. 2,7 µmol/J).",
+      "result": "Grandes cosechas en un ambiente en perfecto equilibrio."
+     },
+     {
+      "id": "top",
+      "title": "Ruta 3 · Gama Alta (para expertos)",
+      "effMin": 3.1,
+      "effMax": 3.1,
+      "effKind": "gt",
+      "recommended": false,
+      "action": "¿Quieres el LED «espacial» de 3,1+ µmol/J? Debes invertir obligatoriamente en un sistema de botellas de CO2.",
+      "result": "Rendimientos máximos, pero gestión extremadamente compleja."
+     }
+    ]
+   },
+   {
+    "id": "fabbrica",
+    "title": "La fábrica de la vida",
+    "summary": "Fotosíntesis, ciclo de Calvin y el problema Over-PAR (con síntesis Sec. 22).",
+    "text": "## Luz (el motor)\nLa luz rompe las moléculas de agua (fotólisis, con fotones 380–740 nm) y crea energía celular: ATP y NADPH, liberando oxígeno.\n\n## CO2 (el ladrillo)\nEl dióxido de carbono se une a la energía en el ciclo de Calvin (fase oscura) para crear azúcares: glucosa, luego celulosa, almidones, proteínas y lípidos.\n\n## El problema del Over-PAR\nSi el motor (la luz) gira al máximo pero faltan los ladrillos (el CO2), la fábrica entra en cortocircuito: la energía en exceso quema los tejidos (estrés oxidativo).",
+    "takeaway": "La lámpara es solo el acelerador: el agua, el CO2 y los nutrientes son el combustible. Si pisas el acelerador sin combustible, solo fundes el motor. (Síntesis Sec. 22)"
+   },
+   {
+    "id": "spettro",
+    "title": "El espectro interactivo",
+    "summary": "UV, Azul 400–500, Verde 500–600, Rojo 660 y Far-Red 730 nm: toca una banda.",
+    "text": "Cada banda del espectro tiene una tarea. Toca una banda de la barra para ver para qué sirve.",
+    "bands": [
+     {
+      "id": "uv",
+      "label": "UV · Ultravioleta",
+      "nm": "<400 nm",
+      "from": 380,
+      "to": 400,
+      "color": "#7c3aed",
+      "text": "Aumenta las defensas y estimula una mayor producción de resina y terpenos."
+     },
+     {
+      "id": "blu",
+      "label": "Azul",
+      "nm": "400–500 nm",
+      "from": 400,
+      "to": 500,
+      "color": "#2563eb",
+      "text": "Frena el estiramiento: crea una planta compacta, con entrenudos cortos y hojas gruesas."
+     },
+     {
+      "id": "verde",
+      "label": "Verde",
+      "nm": "500–600 nm",
+      "from": 500,
+      "to": 600,
+      "color": "#16a34a",
+      "text": "Es la luz que penetra en profundidad: esencial para iluminar las ramas bajas."
+     },
+     {
+      "id": "rosso",
+      "label": "Rojo",
+      "nm": "660 nm",
+      "from": 600,
+      "to": 700,
+      "color": "#dc2626",
+      "text": "El verdadero motor de la fotosíntesis: maximiza el engorde de las flores en floración."
+     },
+     {
+      "id": "farred",
+      "label": "Far-Red",
+      "nm": "730 nm",
+      "from": 700,
+      "to": 750,
+      "color": "#991b1b",
+      "text": "Despierta los fitocromos: ayuda al estiramiento y acelera la maduración final."
+     }
+    ]
+   },
+   {
+    "id": "forme",
+    "title": "Las formas de las lámparas",
+    "summary": "Quantum Board para espacios pequeños, barras desde 100×100 como estándar, COB para la penetración.",
+    "text": "La forma de la lámpara se elige según el espacio: dime qué espacio tienes y te diré qué forma elegir.",
+    "forms": [
+     {
+      "id": "qb",
+      "title": "Quantum Board (paneles)",
+      "space": "Espacios pequeños (ej. 60×60 / 80×80 cm)",
+      "text": "Luz bien difundida y coste contenido; retiene algo de aire caliente bajo sí."
+     },
+     {
+      "id": "barre",
+      "title": "De barras (bar-style) · el estándar",
+      "space": "Desde 100×100 cm en adelante",
+      "text": "Distribución perfecta hasta las esquinas, sin zonas de sombra y el calor fluye hacia arriba."
+     },
+     {
+      "id": "cob",
+      "title": "COB (Chip-on-Board) — lámparas",
+      "space": "Setups que requieren un profundo empuje vertical",
+      "text": "Haz hiperconcentrado con excelente penetración, pero riesgo de quemadura en el centro (hot spot) si se gestiona mal."
+     }
+    ]
+   },
+   {
+    "id": "germinazione",
+    "title": "Germinación: cuidado con los recién nacidos",
+    "summary": "PPFD 100–250, LED a 60–90 cm atenuado al 15–30 %, espectro azul.",
+    "text": "## El gran error\nDisparar 300 W sobre una plántula recién nacida la deshidrata y la mata en pocas horas.\n\n## La solución de Zio Wu\n- Potencia: luz delicadísima, PPFD 100–250 µmol/m²/s.\n- Gestión: LED principal muy alejado (60–90 cm) y atenuado al 15–30 % de potencia; en alternativa, barras de neón/LED débiles de 20–60 W.\n- Color: espectro frío (luz azul). Con luz roja intensa la plántula se estira de forma antinatural y se rompe.",
+    "ppfd": [
+     100,
+     250
+    ],
+    "dist": [
+     60,
+     90
+    ],
+    "dimmer": [
+     15,
+     30
+    ],
+    "altWatts": [
+     20,
+     60
+    ]
+   },
+   {
+    "id": "box",
+    "title": "Dentro de la box",
+    "summary": "Extracción activa, luz equilibrada, distancia de seguridad e instrumentos a la altura del dosel.",
+    "text": "El ecosistema perfecto dentro de la box: cuatro elementos que trabajan juntos.",
+    "items": [
+     {
+      "title": "Extracción activa",
+      "text": "El extractor superior descarga el calor y atrae constantemente aire nuevo (y CO2 nuevo)."
+     },
+     {
+      "title": "Luz equilibrada",
+      "text": "Un panel LED proporcionado (ej. 2,7 µmol/J) que ilumina uniformemente todo el dosel, sin hot-spots."
+     },
+     {
+      "title": "Distancia de seguridad",
+      "text": "Espacio vital entre la lámpara y los ápices de la planta."
+     },
+     {
+      "title": "Instrumentos a la vista",
+      "text": "Termómetro e higrómetro colgados a la altura del dosel, para mantener el VPD bajo control."
+     }
+    ]
+   },
+   {
+    "id": "overpar",
+    "title": "Over-PAR: síntomas y cronología",
+    "summary": "Corto, medio y largo plazo (Sec. 12), hojas en oración, fotoblanqueo, popcorn vs foxtailing (Sec. 13).",
+    "text": "La planta te habla: el Over-PAR se reconoce por sus síntomas, que empeoran con el tiempo.",
+    "timeline": [
+     {
+      "label": "Corto plazo",
+      "points": [
+       "Cierre de los estomas",
+       "Hojas en oración defensiva",
+       "Caída de la eficiencia (fotones desperdiciados)"
+      ]
+     },
+     {
+      "label": "Medio plazo",
+      "points": [
+       "Fotoblanqueo (blanqueamiento)",
+       "Deficiencias inducidas (magnesio/calcio)",
+       "Acumulación de radicales libres"
+      ]
+     },
+     {
+      "label": "Largo plazo",
+      "points": [
+       "Estancamiento del crecimiento",
+       "Cogollos ligeros y desiguales",
+       "Colapso del rendimiento final"
+      ]
+     }
+    ],
+    "insight": "Más luz no significa más rendimiento si no está equilibrada por el CO2, el VPD y un clima perfecto: la energía no absorbida destruye los tejidos.",
+    "symptoms": [
+     {
+      "title": "Hojas en oración",
+      "period": "Síntoma 1 · Corto plazo",
+      "see": "Los márgenes de las hojas superiores se rizan hacia arriba o se cierran en «V».",
+      "meaning": "La planta intenta reducir la superficie expuesta a la luz para no deshidratarse."
+     },
+     {
+      "title": "Fotoblanqueo (blanqueamiento por luz)",
+      "period": "Síntoma 2 · Medio plazo",
+      "see": "Los cogollos más altos se vuelven de repente blancos o amarillo pajizo.",
+      "meaning": "La luz ha quemado y destruido físicamente la clorofila (estrés oxidativo): daño irreversible."
+     },
+     {
+      "title": "Foxtailing y cogollos popcorn",
+      "period": "Síntoma 3 · Floración",
+      "see": "Flores superiores largas y en espiga («cola de zorro»); flores bajas vacías e inconsistentes («popcorn»).",
+      "meaning": "Arriba la luz cuece la planta, abajo no penetra: falta homogeneidad espacial."
+     }
+    ],
+    "versus": [
+     {
+      "title": "Cogollos popcorn (el sotobosque)",
+      "cause": "Escasa penetración luminosa y falta de ventilación entre las ramas inferiores.",
+      "solution": "Lollipopping (limpieza de las ramas bajas), barras LED under-canopy, mejor flujo de aire."
+     },
+     {
+      "title": "Foxtailing (los cogollos apicales)",
+      "cause": "Exceso de luz (Over-PAR), fuerte calor radiante apical o empuje tardío con nitrógeno.",
+      "solution": "Subir la lámpara o usar el dimmer, bajar las temperaturas, interrumpir los boosters inútiles al final del ciclo."
+     }
+    ]
+   },
+   {
+    "id": "stress",
+    "title": "Luz en fase de estrés",
+    "summary": "Sec. 11: potencia 30–60 %, PPFD 250–450, control ΔEC/ΔpH del runoff y dieta de convalecencia.",
+    "text": "",
+    "problem": "Cuando la planta está bloqueada deja de consumir energía: la luz en exceso se transforma en estrés fotooxidativo.",
+    "power": [
+     30,
+     60
+    ],
+    "ppfd": [
+     250,
+     450
+    ],
+    "actions": [
+     {
+      "title": "Acción inmediata",
+      "text": "Reduce la potencia al 30–60 % y sube la lámpara: objetivo PPFD suave 250–450 µmol/m²/s."
+     },
+     {
+      "title": "Enfoque en el runoff",
+      "text": "El runoff es el espejo de las raíces: controla el ΔEC y el ΔpH de entrada vs salida para detectar acumulaciones salinas."
+     },
+     {
+      "title": "Dieta de convalecencia",
+      "text": "EC baja, aminoácidos antiestrés y microorganismos beneficiosos: nada de cargas pesadas hasta que la planta vuelva a beber."
+     }
+    ]
+   },
+   {
+    "id": "misurare",
+    "title": "Medir la luz",
+    "summary": "Sec. 14: luxómetro inútil, sensores cuánticos PAR/ePAR 400–750 nm, Photone y Apogee.",
+    "text": "El luxómetro mide la luz para el ojo humano: para las plantas hace falta un sensor cuántico.",
+    "range": [
+     400,
+     750
+    ],
+    "cards": [
+     {
+      "kind": "bad",
+      "title": "El falso amigo: luxómetro",
+      "text": "Mide la luz para el ojo humano, sobreestima el verde e ignora las longitudes de onda vitales: inútil para las plantas."
+     },
+     {
+      "kind": "good",
+      "title": "El verdadero estándar: sensores PPFD / DLI",
+      "text": "Sensores cuánticos PAR/ePAR (400–750 nm): leen linealmente los fotones realmente absorbidos por el dosel."
+     },
+     {
+      "kind": "info",
+      "title": "Nivel aficionado",
+      "text": "Apps dedicadas (ej. Photone) con difusor de papel: una buena estimación económica para evitar errores graves."
+     },
+     {
+      "kind": "info",
+      "title": "Nivel pro",
+      "text": "Sensores cuánticos dedicados (ej. Apogee): lectura milimétrica de laboratorio, indispensables en setups de gama alta."
+     }
+    ],
+    "spiderNote": "Nota: el kit de sensores Spider Farmer Genius Grow System mide el PPFD: puedes introducir el valor leído en la calculadora VPD/DLI de la app."
+   },
+   {
+    "id": "diodi",
+    "title": "Diodos LED: la pirámide de la calidad",
+    "summary": "Sec. 15: LM301H/EVO y Osram Oslon por encima de 3,1; gama media 2,5–2,9; gama de entrada por debajo de 2,3.",
+    "text": "No todos los diodos son iguales: la pirámide de la calidad según Zio Wu.",
+    "tiers": [
+     {
+      "label": "Cima · Top Grade Horticulture",
+      "diodes": "Samsung LM301H / EVO · Osram Oslon",
+      "effMin": 3.1,
+      "effMax": 3.1,
+      "effKind": "gt",
+      "text": "Eficiencia extrema, cero degradación y espectro purísimo."
+     },
+     {
+      "label": "Centro · Gama media fiable",
+      "diodes": "Samsung LM301B · LM281B+ · Bridgelux",
+      "effMin": 2.5,
+      "effMax": 2.9,
+      "effKind": "range",
+      "text": "Eficiencia solidísima: excelente compromiso entre rendimiento real y gasto."
+     },
+     {
+      "label": "Base · Gama de entrada / económica",
+      "diodes": "Epistar · Sanan standard · SMD generici",
+      "effMin": 2.3,
+      "effMax": 2.3,
+      "effKind": "lt",
+      "text": "Degradación rápida y más calor: a evitar por fiabilidad."
+     }
+    ]
+   },
+   {
+    "id": "automazione",
+    "title": "Automatización: controladores y puertos RJ",
+    "summary": "Sec. 17: modulación del espectro, amanecer-atardecer 15–45 min, auto-dimming y thermal shutdown.",
+    "text": "Controladores y puertos RJ: la lámpara se programa como un instrumento.",
+    "ramp": [
+     15,
+     45
+    ],
+    "items": [
+     {
+      "title": "Modulación del espectro (daisy-chain)",
+      "text": "Más luz azul en vegetativo; empuje en Hyper Red (660 nm) y Far Red (730 nm) en floración para guiar el metabolismo."
+     },
+     {
+      "title": "Amanecer y atardecer",
+      "text": "Rampa gradual de 15–45 minutos: evita choques térmicos y previene picos de condensación en las flores al encender y apagar."
+     },
+     {
+      "title": "Auto-dimming y thermal shutdown",
+      "text": "Si la temperatura supera el límite, el controlador baja la luz o la apaga para salvar la cosecha."
+     }
+    ]
+   },
+   {
+    "id": "classifiche",
+    "title": "Clasificaciones de marcas de Zio Wu",
+    "summary": "Top Quality y Calidad/Precio (Sec. 16, 18 y 19): opiniones del autor con criterios declarados.",
+    "text": "Las clasificaciones de Zio Wu: valoraciones personales del autor, para leer como opiniones y no como verificaciones independientes.",
+    "rankings": [
+     {
+      "id": "top",
+      "title": "Top Quality Absoluta (Sec. 16 & 18)",
+      "criteria": "Ingeniería, componentes (Samsung LM301H), IP65, fiabilidad y uniformidad PPFD.",
+      "entries": [
+       {
+        "brand": "F.O.G. (Future of Grow)",
+        "score": 9.5,
+        "score2": null,
+        "text": "La cima pro: modularidad reparable, fotobiología avanzada, componentes insuperables."
+       },
+       {
+        "brand": "Lumatek & Photontek",
+        "score": 9.3,
+        "score2": 9.1,
+        "text": "El estándar absoluto en Europa/USA: ingeniería idéntica, drivers imbatibles y fiabilidad total."
+       },
+       {
+        "brand": "Gavita",
+        "score": 9.2,
+        "score2": null,
+        "text": "Construcción industrial heavy-duty, perfecta para invernaderos e instalaciones continuas."
+       }
+      ],
+      "mention": {
+       "brand": "Grow The Jungle",
+       "score": 8.2,
+       "text": "Mención honorífica por la transparencia técnica sobre los diodos empleados."
+      }
+     },
+     {
+      "id": "value",
+      "title": "Mejor Calidad / Precio (Sec. 16 & 19)",
+      "criteria": "El enfoque inteligente para el aficionado doméstico: la relación entre prestaciones y precio de compra.",
+      "entries": [
+       {
+        "brand": "Grow The Jungle",
+        "score": 9.2,
+        "score2": null,
+        "text": "Imbatible: combina diodos de gama alta (Samsung/Osram) con un precio de compra excepcional; diseño esencial."
+       },
+       {
+        "brand": "Cultilite",
+        "score": 8.8,
+        "score2": null,
+        "text": "Las series Quasar/Phoenix ofrecen altas potencias y eficiencias elevadas a precios extremadamente agresivos."
+       },
+       {
+        "brand": "Lumatek",
+        "score": 8.6,
+        "score2": null,
+        "text": "Cuesta más al comprarlo, pero la retención de valor en segunda mano y la duración lo convierten en una inversión garantizada."
+       },
+       {
+        "brand": "Ortoled · S-Line PRO",
+        "score": 8.3,
+        "score2": null,
+        "text": "Equilibrio perfecto para uso doméstico: chips Samsung, garantía 3 años y disipación silenciosa."
+       }
+      ],
+      "mention": null
+     }
+    ]
+   },
+   {
+    "id": "checklist",
+    "title": "Checklist: no des el paso más largo que la pierna",
+    "summary": "Clima, instrumentos pH/EC, plan de CO2 y espacio adecuado: casillas guardadas.",
+    "text": "Antes de comprar el LED definitivo, asegúrate de tener todo lo demás en orden. Marca los puntos a medida que los verificas: quedan guardados.",
+    "items": [
+     {
+      "id": "clima",
+      "title": "Control del clima",
+      "text": "Si no gestionas los 30 °C veraniegos o la humedad invernal, gasta el dinero en un extractor mejor antes que en una lámpara."
+     },
+     {
+      "id": "strumenti",
+      "title": "Instrumentos de medida",
+      "text": "Si das 1.000 µmol/m²/s de luz debes controlar la dieta: ¿tienes el medidor de pH y EC?"
+     },
+     {
+      "id": "co2",
+      "title": "Dióxido de carbono (CO2)",
+      "text": "¿Compras el LED de 3,1 µmol/J? Debes tener un plan para aportar CO2."
+     },
+     {
+      "id": "spazio",
+      "title": "El espacio adecuado",
+      "text": "Mide la altura útil, descontando el volumen de la maceta y del extractor."
+     }
+    ],
+    "conclusion": "Crece por grados: primero construye el motor y el chasis (clima, VPD, medidores), luego haz el upgrade a la máxima potencia luminosa."
+   }
+  ]
+ },
+ "space": {
+  "title": "Espacio y macetas",
+  "intro": "A partir de las medidas de tu grow box: cuántas macetas poner y de qué tamaño, según el método y el estilo de cultivo. Elige la box, el método y el estilo: las configuraciones se calculan con la geometría indicada abajo.",
+  "gapCm": 3,
+  "presets": [
+   {
+    "id": "60x60",
+    "w": 60,
+    "d": 60
+   },
+   {
+    "id": "80x80",
+    "w": 80,
+    "d": 80
+   },
+   {
+    "id": "100x100",
+    "w": 100,
+    "d": 100
+   },
+   {
+    "id": "120x120",
+    "w": 120,
+    "d": 120
+   },
+   {
+    "id": "120x60",
+    "w": 120,
+    "d": 60
+   },
+   {
+    "id": "150x150",
+    "w": 150,
+    "d": 150
+   },
+   {
+    "id": "240x120",
+    "w": 240,
+    "d": 120
+   }
+  ],
+  "pots": [
+   {
+    "liters": 3,
+    "diameterCm": 19,
+    "heightCm": 17
+   },
+   {
+    "liters": 5,
+    "diameterCm": 22,
+    "heightCm": 20
+   },
+   {
+    "liters": 7,
+    "diameterCm": 25,
+    "heightCm": 22
+   },
+   {
+    "liters": 11,
+    "diameterCm": 28,
+    "heightCm": 26
+   },
+   {
+    "liters": 15,
+    "diameterCm": 32,
+    "heightCm": 26
+   },
+   {
+    "liters": 20,
+    "diameterCm": 36,
+    "heightCm": 29
+   },
+   {
+    "liters": 25,
+    "diameterCm": 36,
+    "heightCm": 33
+   },
+   {
+    "liters": 30,
+    "diameterCm": 41,
+    "heightCm": 33
+   },
+   {
+    "liters": 40,
+    "diameterCm": 43,
+    "heightCm": 38
+   },
+   {
+    "liters": 56,
+    "diameterCm": 46,
+    "heightCm": 35
+   }
+  ],
+  "styles": [
+   {
+    "id": "grandi",
+    "name": "Plantas grandes / SCROG",
+    "densityMin": 1,
+    "densityMax": 4,
+    "potMin": 15,
+    "potMax": 56,
+    "vegLabel": "Crecimiento vegetativo 4–8 semanas",
+    "desc": "Pocas plantas grandes, también con red SCROG: macetas grandes y crecimiento vegetativo largo."
+   },
+   {
+    "id": "equilibrato",
+    "name": "Equilibrado",
+    "densityMin": 4,
+    "densityMax": 9,
+    "potMin": 7,
+    "potMax": 20,
+    "vegLabel": "Crecimiento vegetativo 3–6 semanas",
+    "desc": "Lo estándar: plantas medianas, copa de 35×35–50×50 cm al final de la floración."
+   },
+   {
+    "id": "sog",
+    "name": "SOG alta densidad",
+    "densityMin": 9,
+    "densityMax": 16,
+    "potMin": 3,
+    "potMax": 11,
+    "vegLabel": "Crecimiento vegetativo 0–2 semanas",
+    "desc": "Muchas plantas pequeñas de esquejes uniformes: ciclo breve, atención al aire y la humedad."
+   },
+   {
+    "id": "singola",
+    "name": "Planta única",
+    "densityMin": 0,
+    "densityMax": 1,
+    "potMin": 15,
+    "potMax": 56,
+    "vegLabel": "Crecimiento vegetativo largo",
+    "desc": "Una sola planta en la maceta más grande que quepa: llena la box por sí sola."
+   }
+  ],
+  "methodRules": [
+   {
+    "methodId": "living-soil",
+    "minLiters": 20,
+    "idealLiters": 40,
+    "note": "Living Soil: mínimo ~20 L por planta, ideal 40–60 L (Ecothrive oficial). Por debajo de 20 L es más honesto hablar de orgánico en tierra."
+   },
+   {
+    "methodId": "organico",
+    "minLiters": 7,
+    "idealLiters": 0,
+    "note": "Orgánico: ningún volumen mínimo oficial; en la práctica al menos 7–11 L para un ciclo fotoperiódico completo."
+   },
+   {
+    "methodId": "minerale",
+    "minLiters": 0,
+    "idealLiters": 0,
+    "note": "Mineral: ningún volumen mínimo; en coco con fertirrigación frecuente las macetas pequeñas son práctica consolidada."
+   },
+   {
+    "methodId": "organo-minerale",
+    "minLiters": 0,
+    "idealLiters": 0,
+    "note": "Orgánico-mineral: ningún volumen mínimo; las macetas pequeñas requieren riego frecuente y control del runoff."
+   }
+  ],
+  "declarations": [
+   "Los diámetros son típicos para macetas redondas: las cuadradas y de tela alta son más estrechas a igual volumen (una maceta cuadrada de 11 L y 24 cm cabe 4×4 en 100×100 tocándose).",
+   "Densidades y macetas por estilo: referencias de práctica de cultivo (fuentes: guías Royal Queen Seeds, Dutch Passion, GrowLab); el mínimo Living Soil de ~20 L es de Ecothrive oficial.",
+   "Cálculo geométrico: macetas en cuadrícula con 3 cm de aire entre ellas; las macetas pueden tocar las paredes.",
+   "Pasa a floración cuando las plantas cubran alrededor del 60–70% del área: en las primeras 2–3 semanas de floración aún crecen un 50–100% en altura y se ensanchan."
+  ],
+  "sourceNote": "Fuentes: diámetros de especificaciones de fabricantes y tiendas (Smart Pot, Greens Horticulture, Senkap, Feltpot) y tabla métrica diámetro–litros; medidas de box de catálogos de armarios (Spider Farmer); densidades de guías Royal Queen Seeds, Dutch Passion y GrowLab; mínimo living soil de Ecothrive. Son referencias de partida declaradas: mide tus macetas reales y adapta a la variedad y a la respuesta de las plantas."
+ },
+ "pestVisual": {
+  "warning": "Las imágenes orientan, no diagnostican: antes de tratar, confirma con una lupa 10–20× (envés de las hojas, ápices, superficie del sustrato) y con trampas cromáticas de monitoreo. Muchos signos se parecen entre plagas, enfermedades y carencias. En floración evita tratamientos sobre las inflorescencias; para depredadores, Bacillus thuringiensis y aceite de neem sigue la etiqueta, los tiempos y las normas locales.",
+  "entries": [
+   {
+    "id": "ragnetto-rosso",
+    "name": "Araña roja (Tetranychus urticae)",
+    "img": "foto-ragnetto-rosso.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: adultos rojos, huevos y punteado claro en el envés de una hoja de pepino.",
+    "attribution": "Foto: Toby Young, CC BY-SA 4.0 (Wikimedia Commons)",
+    "typeKey": "parassita",
+    "zoneKey": "foglie",
+    "recognition": "Mira el envés de las hojas con una lupa 10×: ácaros diminutos (unos 0,4 mm) rojos, amarillos o verdosos y huevos esféricos translúcidos, a menudo junto a los nervios. En el haz aparecen puntos claros densos (stippling); con infestaciones fuertes se forman telarañas finas entre hojas y ápices y las hojas amarillean o se broncean.",
+    "conditions": "Calor y aire seco: las poblaciones crecen rápido a 20–30 °C con humedad relativa del 30–50 %. De huevo a adulto: 7–21 días, unos 7 días por encima de 27 °C: el número puede explotar en pocos días.",
+    "prevention": "Inspecciona las plantas nuevas antes de unirlas a las demás (unos días de cuarentena), revisa regularmente el envés de las hojas, evita excesos de nitrógeno que ablandan los tejidos y retira hojas caídas y restos.",
+    "control": "Actúa pronto: retira las hojas más afectadas y sube la humedad alrededor de las plantas si la fase lo permite. En control biológico se usan ácaros depredadores: Phytoseiulus persimilis (eficaz con humedad superior al 60 %) y Neoseiulus californicus (más tolerante al calor y la sequedad); también el mosquito depredador Feltiella acarisuga. El aceite de neem es una categoría de productos de origen natural usada contra ácaros: sigue la etiqueta y las normas locales, prueba antes en pocas hojas y evita las inflorescencias en floración.",
+    "confusable": "Carencias y excesos (punteado similar pero sin ácaros ni huevos bajo la hoja) y trips (estrías plateadas con puntos oscuros). La confirmación es la observación directa con la lupa.",
+    "sources": "Fuentes: UConn Extension y RHS (araña roja en plantas de interior y en invernadero).",
+    "guideIds": [
+     "org-micorrize-ipm",
+     "diagnosi-carenze"
+    ]
+   },
+   {
+    "id": "tripidi",
+    "name": "Trips",
+    "img": "foto-tripidi.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: trips adulto (probable Frankliniella occidentalis) sobre una flor: cuerpo alargado de 1–2 mm y alas con flecos.",
+    "attribution": "Foto: Dave Kirkeby, CC BY-SA 4.0 (Wikimedia Commons)",
+    "typeKey": "parassita",
+    "zoneKey": "foglie",
+    "recognition": "Adultos alargados de 1–2 mm y larvas amarillentas, sobre todo en el envés de las hojas, ápices y flores. El daño se ve a menudo antes que el insecto: estrías plateadas o ásperas en las hojas, puntos oscuros (excrementos) y ápices deformados. Para confirmar, sacude hojas o flores sobre un papel blanco y observa los pequeños insectos en movimiento.",
+    "conditions": "Ambientes cálidos y protegidos con plantas en crecimiento continuo; las generaciones se suceden sin pausa en invernadero e interior. Los excesos de agua y nitrógeno hacen las plantas más susceptibles.",
+    "prevention": "Trampas cromáticas azules (o amarillas) para monitorear adultos, inspección de las plantas que llegan, retirada de flores y hojas muy afectadas, sin encharcamientos ni excesos de abono nitrogenado.",
+    "control": "Control biológico: ácaros depredadores Amblyseius/Neoseiulus cucumeris y Amblyseius swirskii (activo por encima de 20 °C) y chinches depredadoras Orius spp. El aceite de neem es una categoría usada también contra los trips: sigue la etiqueta y las normas locales, prueba antes en pocas hojas y nunca sobre las inflorescencias en floración.",
+    "confusable": "Araña roja (punteado sin estrías plateadas, con ácaros y huevos bajo la hoja) y daños por luz excesiva (Over-PAR: blanqueos en las partes más expuestas, sin insectos ni puntos oscuros). Algunos trips transmiten virus (tospovirus): si aparecen manchas en anillo o deformaciones fuertes, el diagnóstico requiere confirmación.",
+    "sources": "Fuentes: UC IPM (Quick Tips sobre trips) y MSU Extension (trips occidental de las flores).",
+    "guideIds": [
+     "org-micorrize-ipm",
+     "diagnosi-segnali-base"
+    ]
+   },
+   {
+    "id": "aleurodidi",
+    "name": "Mosca blanca (aleurodidos)",
+    "img": "foto-aleurodidi.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: dos moscas blancas adultas sobre una hoja: alas blancas cerosas pegadas al cuerpo.",
+    "attribution": "Foto: gaucho, CC BY-SA 3.0 (Wikimedia Commons)",
+    "typeKey": "parassita",
+    "zoneKey": "foglie",
+    "recognition": "Adultos de unos 1,5 mm con alas blancas pegadas al cuerpo, en el envés de las hojas: si mueves la planta vuelan en una pequeña nube blanca. Bajo las hojas, con lupa, se ven huevos y ninfas planas y ovaladas. Producen melaza pegajosa sobre la que crece negrilla negra; las hojas amarillean y el crecimiento se frena.",
+    "conditions": "Invernaderos e interiores cálidos: la mosca blanca de invernadero (Trialeurodes vaporariorum) es más activa en torno a 24 °C, Bemisia tabaci por encima de 27 °C. Ciclos continuos sin invierno.",
+    "prevention": "Trampas amarillas de monitoreo, inspección de plantas nuevas, retirada de hojas bajas muy infestadas, higiene del box y sin plantas hospedantes descuidadas cerca.",
+    "control": "Control biológico: avispas parasitoides Encarsia formosa (las ninfas parasitadas se vuelven negras: señal de que funciona) y Eretmocerus eremicus. Aspira o retira los adultos a mano en las trampas amarillas. El aceite de neem es una categoría usada contra la mosca blanca: etiqueta y normas locales, prueba previa, nada sobre las inflorescencias en floración.",
+    "confusable": "Pulgones (cuerpo en pera con sifones, colonias en los ápices, no vuelan en nube) y cochinillas harinosas (masas algodonosas inmóviles). La nube blanca al tocar es el signo más típico de la mosca blanca.",
+    "sources": "Fuentes: UNH Extension, Colorado State Extension y UMass Extension (mosca blanca en invernadero).",
+    "guideIds": [
+     "org-micorrize-ipm",
+     "diagnosi-segnali-base"
+    ]
+   },
+   {
+    "id": "afidi",
+    "name": "Pulgones",
+    "img": "foto-afidi.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: colonia de pulgones amarillos sobre un brote: se ven el cuerpo en pera y los sifones negros posteriores.",
+    "attribution": "Foto: Sanjay Acharya, CC BY-SA 3.0 (Wikimedia Commons)",
+    "typeKey": "parassita",
+    "zoneKey": "apici",
+    "recognition": "Insectos blandos en forma de pera de 1–2 mm, verdes, amarillos, negros o rosas, con dos tubos posteriores (sifones). Forman colonias en brotes, ápices y envés de hojas jóvenes. Melaza pegajosa, negrilla, hojas enrolladas y crecimiento frenado; a menudo hormigas que los «crían» por la melaza.",
+    "conditions": "Temperaturas suaves y tejidos tiernos: el pulgón verde del melocotonero (Myzus persicae) tiene su óptimo en torno a 24 °C. Una hembra puede producir hasta unas 12 crías vivas al día y la nueva generación se reproduce en 7–8 días con calor: las colonias crecen rápido.",
+    "prevention": "Inspecciona ápices y hojas jóvenes en cada revisión, evita excesos de nitrógeno que producen brotes tiernos, retira las primeras colonias a mano y limita las hormigas que protegen a los pulgones de los depredadores.",
+    "control": "Un chorro de agua firme desprende muchos pulgones; poda los ápices más afectados. Control biológico: mariquitas, larvas de crisopas y de sírfidos y avispas parasitoides (las «momias» tostadas, pulgones hinchados y secos, indican parasitismo en curso). El aceite de neem es una categoría usada contra pulgones: etiqueta y normas locales, prueba previa, nada sobre las inflorescencias en floración.",
+    "confusable": "Mosca blanca (adultos blancos voladores) y trips (daño plateado sin colonias visibles). Las mudas blancas dejadas tras la muda no son insectos vivos: busca los pulgones blandos y en movimiento.",
+    "sources": "Fuentes: UC IPM (pulgones) y UMass Extension (pulgón verde del melocotonero).",
+    "guideIds": [
+     "org-micorrize-ipm",
+     "diagnosi-segnali-base"
+    ]
+   },
+   {
+    "id": "sciaridi",
+    "name": "Sciáridos (mosquitos del sustrato)",
+    "img": "foto-sciaridi.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: sciárido adulto: cuerpo oscuro y esbelto como un mosquito pequeño, con la vena alar en Y.",
+    "attribution": "Foto: B. Schoenmakers, CC BY 3.0 (Wikimedia Commons, via Waarneming.nl)",
+    "typeKey": "parassita",
+    "zoneKey": "substrato",
+    "recognition": "Adultos oscuros de unos 3 mm, como mosquitos pequeños, que caminan sobre el sustrato y vuelan débilmente en zigzag alrededor de las macetas. Las larvas, translúcidas y de hasta 6 mm con la cabeza negra brillante, viven en los primeros 2,5–7,5 cm de sustrato húmedo: búscalas removiendo la superficie o con una rodaja de patata sobre el sustrato durante unas 48 horas.",
+    "conditions": "Sustrato constantemente húmedo y rico en materia orgánica: una hembra pone hasta unos 200 huevos en el sustrato mojado. El ciclo completo dura unos 17–28 días (unos 18 días a 25 °C).",
+    "prevention": "Deja secar los primeros 2,5–5 cm de sustrato entre riegos, cuida el drenaje, retira restos y agua estancada en los platos, usa trampas amarillas en la superficie para contar adultos.",
+    "control": "Las larvas se alimentan sobre todo de hongos y materia orgánica, pero en gran número pueden roer raíces tiernas de plántulas y esquejes. Controles biológicos: productos a base de Bacillus thuringiensis subsp. israelensis (Bti) en el riego, solo si la etiqueta prevé el uso contra sciáridos y repitiendo según la etiqueta; nematodos Steinernema feltiae; ácaros depredadores Stratiolaelaps scimitus. La primera medida sigue siendo una superficie de sustrato menos mojada.",
+    "confusable": "Mosquitos de la fruta (más rechonchos, ojos rojos, atraídos por fruta y fermentaciones) y shore flies (cuerpo más robusto, alas moteadas, ligadas a algas y superficies muy mojadas). Los adultos de sciárido no pican ni dañan directamente las hojas.",
+    "sources": "Fuentes: UConn Extension, Clemson Land-Grant Press y UF/IFAS (fungus gnats, Bradysia spp.).",
+    "guideIds": [
+     "org-micorrize-ipm",
+     "ambiente-basi-clima"
+    ]
+   },
+   {
+    "id": "minatori",
+    "name": "Minadores de hojas (Liriomyza)",
+    "img": "illustrazione-minatori.webp",
+    "imgKind": "illustrazione",
+    "imgCaption": "Ilustración: hoja con minas serpentinas claras que se ensanchan, línea oscura de excrementos y punteaduras blancas de alimentación.",
+    "typeKey": "parassita",
+    "zoneKey": "foglie",
+    "recognition": "Minas sinuosas claras dentro de la hoja: la galería es estrecha al principio y se ensancha a medida que la larva crece, a menudo con una línea oscura de excrementos en el centro. A contraluz se puede entrever la pequeña larva amarilla bajo la epidermis. En la hoja también punteaduras blancas redondas de alimentación y puesta de las hembras.",
+    "conditions": "Cultivos protegidos cálidos con hojas jóvenes y tiernas; generaciones continuas en interior. Para Liriomyza bryoniae, el desarrollo de huevo a adulto requiere unos 41 días a 15 °C, 26 días a 20 °C y 17 días a 25 °C.",
+    "prevention": "Trampas amarillas para monitorear adultos, inspección de hojas nuevas y plantas que llegan, retirada de hojas minadas antes de que la larva complete su desarrollo y pupe, sin excesos de nitrógeno.",
+    "control": "En plantas adultas el daño suele ser estético y rara vez letal: a menudo basta retirar las hojas afectadas. En control biológico importan las avispas parasitoides Diglyphus isaea y Dacnusa sibirica: los tratamientos de amplio espectro las matan y pueden causar recaídas peores que el ataque inicial.",
+    "confusable": "Daños por luz excesiva y carencias (manchas sin galería ni larva) y minas en mancha de otros insectos. La galería que se ensancha con la larva dentro es el signo distintivo.",
+    "sources": "Fuentes: UC IPM y UConn Extension (minadores), AGES/EPPO (moscas minadoras Liriomyza).",
+    "guideIds": [
+     "org-micorrize-ipm",
+     "diagnosi-segnali-base"
+    ]
+   },
+   {
+    "id": "oidio",
+    "name": "Oídio (mal blanco)",
+    "img": "foto-oidio.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: capa blanca polvorienta de oídio sobre hojas de cucurbitácea.",
+    "attribution": "Foto: Pollinator, CC BY-SA 3.0 (Wikimedia Commons)",
+    "typeKey": "malattia",
+    "zoneKey": "foglie",
+    "recognition": "Capa blanca y polvorienta, como harina, sobre las hojas: suele empezar en las hojas bajas y sombreadas, en el haz; en algunas especies empieza por el envés, con manchas amarillo pálido en el haz. Las manchas se ensanchan y se unen; las hojas afectadas amarillean y se secan.",
+    "conditions": "Temperaturas en torno a 22–27 °C, humedad alta de noche y más baja de día, doseles densos y aire quieto. Las esporas viajan por el aire y germinan en aire húmedo: el agua líquida sobre la hoja inhibe la mayoría de especies de oídio (a diferencia de muchos otros hongos).",
+    "prevention": "Espaciamiento y ventilación para mover el aire entre hojas, bajar la humedad nocturna (en invernadero: calentar y ventilar a última hora de la tarde), retirar y destruir las partes infectadas, revisión semanal de las hojas bajas.",
+    "control": "Retira pronto las hojas afectadas sin sacudirlas sobre plantas sanas (las esporas se dispersan) y corrige clima y espaciamiento: sin estas condiciones el oídio se frena mucho. Los posibles productos biológicos deben elegirse entre los registrados para oídio en plantas ornamentales o de interior, siguiendo la etiqueta y las normas locales y evitando las inflorescencias en floración.",
+    "confusable": "Residuos blancos de tratamientos o de agua dura (uniformes, sin crecimiento polvoriento que se expanda) y botritis (moho gris peludo sobre tejidos podridos, no una capa blanca seca).",
+    "sources": "Fuentes: Penn State Extension, PNW Plant Disease Handbooks y e-GRO (oídio en invernadero).",
+    "guideIds": [
+     "ambiente-basi-clima",
+     "ambiente-ottimizzare",
+     "diagnosi-segnali-base"
+    ]
+   },
+   {
+    "id": "botrite",
+    "name": "Botritis (moho gris)",
+    "img": "foto-botrite.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: moho gris de Botrytis cinerea sobre una fresa madura.",
+    "attribution": "Foto: Rasbak, CC BY-SA 3.0 (Wikimedia Commons)",
+    "typeKey": "malattia",
+    "zoneKey": "fiori",
+    "recognition": "Moho gris y peludo sobre tejidos que se pudren: parte de pétalos, hojas muertas o senescentes, heridas y partes densas y húmedas (en floración, el interior de las inflorescencias). Primero manchas acuosas y blandas, luego lesiones gris parduzcas con la típica pelusa gris que libera esporas al tocarla.",
+    "conditions": "Humedad relativa superior al 85 %, temperaturas frescas, aire quieto y mojado: la germinación de esporas es óptima a 22–25 °C y la infección ocurre tras unas 6 horas continuas de mojado o de humedad superior al 90 %.",
+    "prevention": "Higiene rigurosa: retira hojas muertas, flores marchitas y restos del sustrato; ventilación y espaciamiento; riega por la mañana al pie sin mojar el follaje; en floración revisa a menudo el interior de las puntas más densas.",
+    "control": "Corta y retira las partes afectadas con herramientas limpias, cerrándolas en una bolsa sin sacudirlas (las esporas se dispersan por el aire), y corrige humedad y ventilación: es la medida decisiva. Posibles productos biológicos solo si están registrados para botritis en plantas ornamentales o de interior, según etiqueta y normas locales; en las inflorescencias en floración evita tratamientos y retira el tejido infectado.",
+    "confusable": "Oídio (capa blanca seca sobre hojas vivas, sin podredumbre) y podredumbres por exceso de agua sin pelusa gris. La pelusa gris sobre tejido blando y podrido es el signo típico.",
+    "sources": "Fuentes: Ohio State University Extension (Ohioline HYG-3070) y Cornell University (podredumbre por Botrytis).",
+    "guideIds": [
+     "ambiente-basi-clima",
+     "ambiente-ottimizzare",
+     "raccolta-essiccazione"
+    ]
+   },
+   {
+    "id": "pythium",
+    "name": "Podredumbre radicular (Pythium)",
+    "img": "illustrazione-pytium.webp",
+    "imgKind": "illustrazione",
+    "imgCaption": "Ilustración: a la izquierda raíces sanas, blancas y densas; a la derecha raíces afectadas por Pythium: marrones, blandas y escasas, con la plántula marchita.",
+    "typeKey": "malattia",
+    "zoneKey": "radici",
+    "recognition": "Por encima parece una carencia: crecimiento frenado, amarilleamiento y marchitamiento al mediodía incluso con sustrato mojado. La confirmación está en las raíces: marrones, blandas y acuosas, con pocas raíces absorbentes; la parte externa marrón se desprende fácilmente dejando el cilindro central desnudo. Las raíces sanas son blancas o claras, firmes y con muchas raicillas.",
+    "conditions": "Sustrato saturado y mal drenado, poco oxígeno en las raíces, excesos de abono y sales. Pythium es un oomiceto (moho de agua), no un hongo verdadero: se difunde con el agua libre en el sustrato. En hidroponía las fuentes indican zona radicular de 20–24 °C y oxígeno disuelto superior a 6 ppm.",
+    "prevention": "Drenaje y aireación del sustrato, riegos sin encharcamiento permanente, sin excesos de abono, sustrato limpio no reutilizado para enraizar, herramientas y mesas desinfectadas entre ciclos.",
+    "control": "Una vez iniciada, la podredumbre es difícil de frenar: retira las plantas con raíces podridas, reduce los riegos y mejora drenaje y oxigenación; las plantas levemente afectadas pueden emitir raíces nuevas si el sustrato se seca. Las especies de Pythium no se distinguen a ojo: un diagnóstico seguro requiere laboratorio. Posibles productos biológicos solo si están registrados para podredumbres radiculares, según etiqueta y normas locales.",
+    "confusable": "Carencias verdaderas (raíces blancas y sanas, síntomas coherentes con pH, EC y abonados) y fusariosis (decoloración marrón de los vasos del tallo). Si la planta se marchita con sustrato mojado, revisa siempre las raíces antes de abonar.",
+    "sources": "Fuentes: UMass Extension, Penn State Extension y UC IPM (podredumbre radicular por Pythium).",
+    "guideIds": [
+     "diagnosi-carenze",
+     "diagnosi-avanzata",
+     "ambiente-basi-clima"
+    ]
+   },
+   {
+    "id": "fusariosi",
+    "name": "Fusariosis (Fusarium oxysporum)",
+    "img": "foto-fusariosi.webp",
+    "imgKind": "foto",
+    "imgCaption": "Foto: planta de tomate con fusariosis: tallo oscurecido y hojas marchitas.",
+    "attribution": "Foto: Victor M. Vicente Selvas, CC BY-SA 3.0 (Wikimedia Commons)",
+    "typeKey": "malattia",
+    "zoneKey": "radici",
+    "recognition": "Marchitamiento que al principio aparece con el calor y se recupera de noche, luego se vuelve permanente; amarilleamiento a menudo de un solo lado (una rama o media hoja), desde las hojas bajas. El signo clave está en el tallo: al cortarlo o pelarlo se ve una decoloración marrón o rojiza de los vasos, como un anillo marrón en sección.",
+    "conditions": "Hongo del suelo favorecido por suelo cálido (unos 25–30 °C), sustrato ácido (pH unos 5,0–5,5), heridas en las raíces y excesos de nitrógeno. Las formas de Fusarium oxysporum son específicas de hospedante: la del tomate no es necesariamente la de otras plantas.",
+    "prevention": "Sustrato limpio no reutilizado tras plantas enfermas, herramientas y macetas desinfectadas, sin heridas innecesarias en las raíces al trasplantar, plantas sanas y vigorosas sin excesos de nitrógeno.",
+    "control": "No existe cura para la planta ya infectada: retírala entera con su cepellón y destrúyela (no la compostes), luego sustituye o desinfecta sustrato y maceta y desinfecta las herramientas. La confirmación segura requiere un laboratorio diagnóstico: los síntomas solos pueden engañar.",
+    "confusable": "Verticilosis (síntomas similares pero favorecida por condiciones más frescas), podredumbre radicular por Pythium (raíces blandas y marrones sin anillo vascular) y simple sed (se recupera justo tras el riego, vasos limpios).",
+    "sources": "Fuentes: University of Minnesota Extension y NC State Extension (marchitamiento por Fusarium).",
+    "guideIds": [
+     "diagnosi-avanzata",
+     "diagnosi-carenze"
+    ]
+   }
+  ]
+ },
+ "co2": {
+  "title": "Calculadora CO2",
+  "intro": "Cuánto CO2 necesita tu box: nivel recomendado para tu lámpara, primer llenado, consumo para mantener el objetivo, duración de la bombona y cuántas bolsas tipo Exhale necesita el espacio. Cálculos transparentes, estimaciones declaradas.",
+  "densityGL": 1.83,
+  "baselinePpm": 420,
+  "uptakePer1000": 4,
+  "bands": [
+   {
+    "id": "base",
+    "effMax": 2.4,
+    "co2": [
+     420,
+     600
+    ],
+    "label": "LED básico / HPS (~2,2 µmol/J)"
+   },
+   {
+    "id": "avanzato",
+    "effMax": 2.95,
+    "co2": [
+     800,
+     1100
+    ],
+    "label": "LED moderno (2,6–2,8 µmol/J)"
+   },
+   {
+    "id": "estremo",
+    "effMax": 99,
+    "co2": [
+     1200,
+     1500
+    ],
+    "label": "LED de gama alta (>3,1 µmol/J)"
+   }
+  ],
+  "exchange": [
+   {
+    "id": "sigillata",
+    "ach": 0.25,
+    "label": "Box sellada (solo fugas)",
+    "note": "Hipótesis 0,25 recambios/hora: box bien cerrada, extractor apagado o mínimo durante el enriquecimiento."
+   },
+   {
+    "id": "moderata",
+    "ach": 5,
+    "label": "Extracción moderada o por ciclos",
+    "note": "Hipótesis 5 recambios/hora de media: extractor que se enciende por ciclos por temperatura/humedad."
+   },
+   {
+    "id": "forte",
+    "ach": 30,
+    "label": "Extracción fuerte continua",
+    "note": "Hipótesis 30 recambios/hora: extractor siempre encendido. Con recambio continuo el CO2 se expulsa: los consumos se disparan."
+   }
+  ],
+  "tanks": [
+   2,
+   5,
+   10
+  ],
+  "bags": {
+   "originalM3": 3.4,
+   "xlM3": 8.2,
+   "risePpm": 500,
+   "claimPpm": 1300,
+   "months": 6,
+   "months365": 9,
+   "peakMonths": 6,
+   "colonizeDays": [
+    30,
+    45
+   ],
+   "note": "Coberturas y duraciones declaradas por el fabricante ExHale (sitio oficial): Original y 365 para espacios 4×4 ft (120 ft³ ≈ 3,4 m³), XL para 6×6 ft (288 ft³ ≈ 8,2 m³). Duración: Original y XL 6 meses de producción; 365 hasta 9 meses en total (colonización 30–45 días, luego unos 6 meses de producción plena y descenso progresivo). El fabricante declara valores de hasta unos 1.300 ppm en el espacio cubierto; los vendedores reportan una subida media de unos +500 ppm sobre el aire ambiente. Son datos del fabricante, no verificados de forma independiente: producción continua 24/7, no regulable, máxima en la fase plena y decreciente con el tiempo, por lo que el nivel ppm real también baja con el tiempo y debe verificarse con un sensor."
+  },
+  "safety": [
+   "Límites oficiales de exposición humana (NIOSH/OSHA): 5.000 ppm de media en 8–10 horas; 30.000 ppm durante 15 minutos; 40.000 ppm (4%) inmediatamente peligroso. Los objetivos de cultivo (≤1.500 ppm) están muy por debajo, pero una bombona con fuga en un local cerrado puede subir rápido.",
+   "El CO2 es inodoro y unas 1,5 veces más pesado que el aire: se estanca abajo, cerca del suelo y dentro de la box.",
+   "Ventila siempre antes de entrar en una box enriquecida o de trabajar mucho tiempo con la cabeza dentro: abre la box y deja que el aire se renueve.",
+   "Un sensor de CO2 con alarma es muy recomendable con la bombona: medición real a altura del dosel, válvula que cierra por encima del objetivo.",
+   "Inyecta solo con las luces encendidas: de noche las plantas no consumen CO2. Con extracción fuerte el CO2 sale de la box: enriquecer solo tiene sentido en box sellada o con recambio controlado."
+  ],
+  "declarations": [
+   "Física: densidad del CO2 1,83 g/L a 20 °C y 1 atm (1 ppm = 1,83 mg/m³). Primer llenado: masa(g) = volumen(m³) × Δppm × 1,83 / 1000.",
+   "Niveles recomendados por la sinergia Luz–CO2 de la guía Zio Wu (Sec. 21): ~2,2 µmol/J → 420–600 ppm; 2,6–2,8 → 800–1.100; >3,1 → 1.200–1.500. Aire de partida 420 ppm (aire de casa 350–450 ppm según la guía), editable.",
+   "Consumo de mantenimiento = absorción de las plantas + pérdidas por recambio de aire. Absorción estimada: 4 g/m² de dosel/hora a PPFD 1000, escalada sobre el PPFD central de las tablas operativas (estimación de datos de asimilación foliar, no una medición). Pérdidas: volumen × recambios/hora × Δppm × 1,83 / 1000.",
+   "Los recambios/hora (ACH) de los preajustes son hipótesis declaradas: tus ACH reales = caudal del extractor (m³/h) ÷ volumen de la box (m³). El consumo real solo se verifica con un sensor de CO2.",
+   "Bolsas: número = volumen ÷ cobertura declarada por el fabricante, redondeado al alza. Nivel alcanzable estimado: en box sellada y cubierta, unos +500 ppm sobre la base hasta el valor declarado por el fabricante (~1.300 ppm), sin control alguno. Con extracción moderada o fuerte las bolsas son ineficaces.",
+   "Duración de la bombona = kg × 1000 ÷ consumo diario estimado (solo horas de luz). Costes calculados solo con los precios que introduces."
+  ],
+  "sourceNote": "Fuentes: densidad y conversiones ppm↔mg/m³ (Chemistry LibreTexts; fórmula del gas ideal M=44,01 g/mol); niveles objetivo de la guía Zio Wu/IBLABS (Sec. 21, en la app); modelo absorción/pérdidas e hipótesis box sellada 0,25 ACH (GenetixBay, \"Calculate it properly: CO2 for a grow tent or room\", estimaciones declaradas); límites de exposición NIOSH Pocket Guide y OSHA (5.000 ppm TWA, 30.000 ppm STEL, 40.000 ppm IDLH); coberturas de bolsas del sitio oficial ExHale (exhaleco2bags.com), datos del fabricante no verificados."
+ }
+}
